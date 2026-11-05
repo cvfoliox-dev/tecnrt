@@ -214,9 +214,27 @@ export default function DepartmentDetailPage() {
               <div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem', marginBottom: '2rem' }}>
                   <div style={{ background: '#f8fafc', padding: '1.75rem', borderRadius: '14px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
-                    <div style={{ width: '100px', height: '100px', borderRadius: '50%', background: '#0e2154', color: '#f59e0b', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: '2.5rem', margin: '0 auto 1rem', border: '3px solid #f59e0b' }}>
-                      {currentDept.hod.name.slice(3, 4)}
-                    </div>
+                    {currentDept.hod.image ? (
+                      <img
+                        src={currentDept.hod.image}
+                        alt={currentDept.hod.name}
+                        style={{
+                          width: '100px',
+                          height: '100px',
+                          borderRadius: '50%',
+                          objectFit: 'cover',
+                          objectPosition: 'top center',
+                          display: 'block',
+                          margin: '0 auto 1rem',
+                          border: '3px solid #f59e0b',
+                          boxShadow: '0 4px 12px rgba(0, 0, 0, 0.12)'
+                        }}
+                      />
+                    ) : (
+                      <div style={{ width: '100px', height: '100px', borderRadius: '50%', background: '#0e2154', color: '#f59e0b', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: '2.5rem', margin: '0 auto 1rem', border: '3px solid #f59e0b' }}>
+                        {currentDept.hod.name.slice(3, 4)}
+                      </div>
+                    )}
                     <h3 style={{ fontSize: '1.25rem', fontWeight: 900, color: '#0e2154' }}>
                       {currentDept.hod.name}
                     </h3>

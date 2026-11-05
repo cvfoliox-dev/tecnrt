@@ -142,7 +142,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "B.Tech, M.Tech, Ph.D, MIE, Sr.IEEE",
         email: "hod-cse@tecnrt.org",
         phone: "9290329777",
-        experience: "18+ Years of Academic and Research Excellence"
+        experience: "18+ Years of Academic and Research Excellence",
+        image: "/college_assets/hod/cse_hod.png"
       },
       vision: "To produce competent, innovative, and ethically grounded computer engineers capable of solving complex global problems and driving technological advancements.",
       mission: "To provide quality technical education in software and hardware architectures; promote cutting-edge research in artificial intelligence, cloud, and cybersecurity; and bridge the academia-industry gap through practical problem-solving.",
@@ -179,7 +180,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "B.Tech, M.Tech, Ph.D",
         email: "hod-aiml@tecnrt.org",
         phone: "9666576488",
-        experience: "15+ Years in Intelligent Systems & Image Processing"
+        experience: "15+ Years in Intelligent Systems & Image Processing",
+        image: "/college_assets/hod/aiml_hod.jpg"
       },
       vision: "To emerge as a premier centre of excellence in artificial intelligence, neural computing, and cognitive machine learning for societal progress.",
       mission: "To equip students with profound theoretical and hands-on skills in deep learning, natural language processing, predictive analytics, and ethical AI development.",
@@ -211,7 +213,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "Professor & HOD, M.Tech, Ph.D",
         email: "hod-ece@tecnrt.org",
         phone: "9248737444 / 8985298550",
-        experience: "20+ Years in VLSI Design, Antennas & Communications"
+        experience: "20+ Years in VLSI Design, Antennas & Communications",
+        image: "/college_assets/hod/ece_hod.jpg"
       },
       vision: "To impart top-notch technical education in electronics, embedded systems, and communication engineering, nurturing research and innovation.",
       mission: "To establish state-of-the-art laboratory infrastructure, foster industry-collaborative training, and prepare engineers capable of designing intelligent electronic systems.",
@@ -245,7 +248,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "B.Tech, M.Tech, Ph.D",
         email: "hod-eee@tecnrt.org",
         phone: "9985578967",
-        experience: "16+ Years in Power Systems & Renewable Energy"
+        experience: "16+ Years in Power Systems & Renewable Energy",
+        image: "/college_assets/hod/eee_hod.jpg"
       },
       vision: "To develop skilled electrical engineers committed to green energy, smart grid innovations, and industrial automation.",
       mission: "To provide robust theoretical foundations in power apparatus, control systems, and electronics, coupled with hands-on industrial projects.",
@@ -276,7 +280,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "B.Tech, M.Tech, Ph.D",
         email: "hod-mech@tecnrt.org",
         phone: "9440256996",
-        experience: "22+ Years in Thermal Engineering & CAD/CAM"
+        experience: "22+ Years in Thermal Engineering & CAD/CAM",
+        image: "/college_assets/hod/mech_hod.jpg"
       },
       vision: "To evolve into a centre of excellence producing innovative mechanical engineers skilled in sustainable design and automated manufacturing.",
       mission: "To impart thorough principles of thermal, design, and production engineering with heavy emphasis on CAD/CAM tools and robotics.",
@@ -307,7 +312,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "B.Tech (NIT Warangal), M.Tech (NIT Surathkal)",
         email: "hod-civil@tecnrt.org",
         phone: "6300438435",
-        experience: "NIT Alumnus with 12+ Years in Geotechnical & Structural Engineering"
+        experience: "NIT Alumnus with 12+ Years in Geotechnical & Structural Engineering",
+        image: "/college_assets/hod/civil_hod.jpeg"
       },
       vision: "To create competent civil engineers capable of designing resilient, eco-friendly infrastructure that enhances quality of life.",
       mission: "To provide quality education in structural analysis, geotechnical mechanics, environmental design, and modern surveying using Total Stations.",
@@ -338,7 +344,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "M.Tech, Ph.D",
         email: "hod-it@tecnrt.org",
         phone: "9490468680",
-        experience: "17+ Years in Distributed Systems & Web Technologies"
+        experience: "17+ Years in Distributed Systems & Web Technologies",
+        image: "/college_assets/hod/it_hod.jpg"
       },
       vision: "To produce IT professionals who architect secure, scalable, and intelligent software applications for global enterprises.",
       mission: "To impart strong fundamentals in full-stack engineering, cloud virtualization, network security, and real-time data pipelines.",
@@ -367,7 +374,8 @@ export const COLLEGE_AUDIT_DATA = {
         qual: "M.Sc, M.Phil",
         email: "hod-sh@tecnrt.org",
         phone: "9248413456 / 9989706744",
-        experience: "24+ Years in Applied Mathematics & Pedagogical Science"
+        experience: "24+ Years in Applied Mathematics & Pedagogical Science",
+        image: "/college_assets/hod/ash_hod.jpg"
       },
       vision: "To lay a solid bedrock of basic sciences, analytical mathematics, and effective communicative English for engineering excellence.",
       mission: "To inspire scientific inquiry, foster logical reasoning, and hone communication, leadership, and human values in aspiring engineers.",
