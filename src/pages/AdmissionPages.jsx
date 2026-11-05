@@ -181,23 +181,23 @@ export default function AdmissionPages() {
                   All programmes are approved by the All India Council for Technical Education (AICTE), New Delhi, and permanently affiliated to JNTUK Kakinada under autonomous regulations. Total engineering intake exceeds <strong>1,350 seats</strong>.
                 </p>
 
-                <div style={{ overflowX: 'auto', marginBottom: '2rem' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.9rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '620px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>Programme Name</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Branch Code</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Sanctioned Intake (2025-26)</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Duration</th>
+                      <tr>
+                        <th>Programme Name</th>
+                        <th style={{ textAlign: 'center', width: '130px' }}>Branch Code</th>
+                        <th style={{ textAlign: 'center', width: '220px' }}>Sanctioned Intake (2025-26)</th>
+                        <th style={{ width: '120px' }}>Duration</th>
                       </tr>
                     </thead>
                     <tbody>
                       {admissions.seatsMatrix.map((item, i) => (
-                        <tr key={i} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>{item.course}</td>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#d97706' }}>{item.code}</td>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 800, color: '#2563eb' }}>{item.intake2025} Seats</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#64748b' }}>{item.duration}</td>
+                        <tr key={i}>
+                          <td style={{ fontWeight: 700, color: '#0e2154' }}>{item.course}</td>
+                          <td style={{ textAlign: 'center', fontWeight: 700, color: '#d97706' }}>{item.code}</td>
+                          <td style={{ textAlign: 'center', fontWeight: 800, color: '#2563eb' }}>{item.intake2025} Seats</td>
+                          <td style={{ color: '#64748b' }}>{item.duration}</td>
                         </tr>
                       ))}
                     </tbody>

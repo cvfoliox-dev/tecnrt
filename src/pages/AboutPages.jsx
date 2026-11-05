@@ -225,23 +225,23 @@ export default function AboutPages() {
                 <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#0e2154', marginBottom: '1rem' }}>
                   Governing Management Council Members
                 </h3>
-                <div style={{ overflowX: 'auto' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.9rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '650px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>S.No</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Name</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Designation</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Contact</th>
+                      <tr>
+                        <th style={{ width: '70px', textAlign: 'center' }}>S.No</th>
+                        <th>Name</th>
+                        <th>Designation</th>
+                        <th>Contact</th>
                       </tr>
                     </thead>
                     <tbody>
                       {founders.map((f, i) => (
-                        <tr key={i} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>{i + 1}</td>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>{f.name}</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#d97706', fontWeight: 600 }}>{f.role}</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#64748b' }}>{f.phone} | {f.email}</td>
+                        <tr key={i}>
+                          <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>{i + 1}</td>
+                          <td style={{ fontWeight: 700, color: '#0e2154' }}>{f.name}</td>
+                          <td style={{ color: '#d97706', fontWeight: 600 }}>{f.role}</td>
+                          <td style={{ color: '#64748b' }}>{f.phone} | {f.email}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -267,35 +267,35 @@ export default function AboutPages() {
                 <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#0e2154', marginBottom: '1rem' }}>
                   1. Management Trustees
                 </h3>
-                <div style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.88rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '600px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.65rem 1rem' }}>Name</th>
-                        <th style={{ padding: '0.65rem 1rem' }}>Designation in Board</th>
-                        <th style={{ padding: '0.65rem 1rem' }}>Organization</th>
+                      <tr>
+                        <th>Name</th>
+                        <th>Designation in Board</th>
+                        <th>Organization</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.65rem 1rem', fontWeight: 700 }}>Sri. B. Brahma Naidu</td>
-                        <td style={{ padding: '0.65rem 1rem', color: '#d97706', fontWeight: 600 }}>Chairman</td>
-                        <td style={{ padding: '0.65rem 1rem' }}>Tirumala Engineering College</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri. B. Brahma Naidu</td>
+                        <td style={{ color: '#d97706', fontWeight: 600 }}>Chairman</td>
+                        <td>Tirumala Engineering College</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.65rem 1rem', fontWeight: 700 }}>Sri. B. Nageswara Rao</td>
-                        <td style={{ padding: '0.65rem 1rem', color: '#d97706', fontWeight: 600 }}>Vice Chairman</td>
-                        <td style={{ padding: '0.65rem 1rem' }}>Tirumala Engineering College</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri. B. Nageswara Rao</td>
+                        <td style={{ color: '#d97706', fontWeight: 600 }}>Vice Chairman</td>
+                        <td>Tirumala Engineering College</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.65rem 1rem', fontWeight: 700 }}>Sri. R. Satyanarayana</td>
-                        <td style={{ padding: '0.65rem 1rem', color: '#d97706', fontWeight: 600 }}>Secretary & Correspondent</td>
-                        <td style={{ padding: '0.65rem 1rem' }}>Tirumala Engineering College</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri. R. Satyanarayana</td>
+                        <td style={{ color: '#d97706', fontWeight: 600 }}>Secretary & Correspondent</td>
+                        <td>Tirumala Engineering College</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.65rem 1rem', fontWeight: 700 }}>Sri. D. Brahmanandam</td>
-                        <td style={{ padding: '0.65rem 1rem', color: '#d97706', fontWeight: 600 }}>Treasurer</td>
-                        <td style={{ padding: '0.65rem 1rem' }}>Tirumala Engineering College</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri. D. Brahmanandam</td>
+                        <td style={{ color: '#d97706', fontWeight: 600 }}>Treasurer</td>
+                        <td>Tirumala Engineering College</td>
                       </tr>
                     </tbody>
                   </table>
@@ -464,64 +464,64 @@ export default function AboutPages() {
                   </h2>
                 </div>
 
-                <div style={{ overflowX: 'auto' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.9rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '680px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>S.No</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Name & Designation</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Phone Number</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Official Email</th>
+                      <tr>
+                        <th style={{ width: '70px', textAlign: 'center' }}>S.No</th>
+                        <th>Name & Designation</th>
+                        <th>Phone Number</th>
+                        <th>Official Email</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>1</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Sri Bolla Brahma Naidu (Chairman)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9848157536</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>tecnrt@gmail.com</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>1</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri Bolla Brahma Naidu (Chairman)</td>
+                        <td>9848157536</td>
+                        <td style={{ color: '#2563eb' }}>tecnrt@gmail.com</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>2</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Sri B. Nageswara Rao (Vice Chairman)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9347101064</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>tecnrt@gmail.com</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>2</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri B. Nageswara Rao (Vice Chairman)</td>
+                        <td>9347101064</td>
+                        <td style={{ color: '#2563eb' }}>tecnrt@gmail.com</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>3</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Sri R. Satyanarayana (Secretary & Correspondent)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9848157583</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>sectec@tecnrt.org</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>3</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri R. Satyanarayana (Secretary & Correspondent)</td>
+                        <td>9848157583</td>
+                        <td style={{ color: '#2563eb' }}>sectec@tecnrt.org</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>4</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Dr. N. Venkata Rao (Joint Secretary)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9440273798</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>tecnrt@gmail.com</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>4</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Dr. N. Venkata Rao (Joint Secretary)</td>
+                        <td>9440273798</td>
+                        <td style={{ color: '#2563eb' }}>tecnrt@gmail.com</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>5</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Sri D. Brahmanandam (Treasurer)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9440263636</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>tecnrt@gmail.com</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>5</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri D. Brahmanandam (Treasurer)</td>
+                        <td>9440263636</td>
+                        <td style={{ color: '#2563eb' }}>tecnrt@gmail.com</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>6</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Dr. Y. V. Narayana (Principal)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>08647-218164 / 9248752999</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>principal@tecnrt.org</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>6</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Dr. Y. V. Narayana (Principal)</td>
+                        <td>08647-218164 / 9248752999</td>
+                        <td style={{ color: '#2563eb' }}>principal@tecnrt.org</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>7</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Administrative Officer (AO)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9133300228 / 9849803585</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>tec-ao@tecnrt.org</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>7</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Administrative Officer (AO)</td>
+                        <td>9133300228 / 9849803585</td>
+                        <td style={{ color: '#2563eb' }}>tec-ao@tecnrt.org</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>8</td>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>Controller of Examinations (CE)</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>9121214725 / 9705518818</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb' }}>tec-ce@tecnrt.org</td>
+                      <tr>
+                        <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>8</td>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Controller of Examinations (CE)</td>
+                        <td>9121214725 / 9705518818</td>
+                        <td style={{ color: '#2563eb' }}>tec-ce@tecnrt.org</td>
                       </tr>
                     </tbody>
                   </table>

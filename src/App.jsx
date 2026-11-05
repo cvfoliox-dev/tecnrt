@@ -181,6 +181,7 @@ export default function App() {
               <Route path="/placement_summary.php" element={<Navigate to="/placements/statistics" replace />} />
               <Route path="/ourrecruiters.html" element={<Navigate to="/placements/recruiters" replace />} />
               <Route path="/placement_gallery.html" element={<Navigate to="/placements/gallery" replace />} />
+              <Route path="/placement_gallery.php" element={<Navigate to="/placements/gallery" replace />} />
               <Route path="/testimonials.html" element={<Navigate to="/placements/testimonials" replace />} />
               <Route path="/infrasture.html" element={<Navigate to="/placements/infrastructure" replace />} />
               <Route path="/tpccontact.html" element={<Navigate to="/placements/contact" replace />} />

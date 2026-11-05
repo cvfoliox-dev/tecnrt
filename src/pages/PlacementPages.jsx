@@ -2,18 +2,10 @@ import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
 import { 
-  Briefcase, 
-  Users, 
-  Award, 
-  Building2, 
-  CheckCircle2, 
-  PhoneCall, 
-  Mail, 
-  ExternalLink,
   Sparkles,
-  TrendingUp,
-  Image as ImageIcon
+  ArrowLeft
 } from 'lucide-react';
+import PlacementGalleryFull from '../components/placements/PlacementGalleryFull';
 
 export default function PlacementPages() {
   const location = useLocation();
@@ -37,11 +29,104 @@ export default function PlacementPages() {
     { id: 'training', label: 'Training & CRT Activities', path: '/placements/training' },
     { id: 'statistics', label: 'Year-on-Year Statistics', path: '/placements/statistics' },
     { id: 'recruiters', label: 'Our Recruiters & Partners', path: '/placements/recruiters' },
-    { id: 'gallery', label: 'Placement Success Gallery', path: '/placements/gallery' },
+    { id: 'gallery', label: 'Placement Photographs Gallery', path: '/placements/gallery' },
     { id: 'testimonials', label: 'Student Testimonials', path: '/placements/testimonials' },
     { id: 'infrastructure', label: 'T&P Infrastructure', path: '/placements/infrastructure' },
     { id: 'contact', label: 'Contact Placement Cell', path: '/placements/contact' }
   ];
+
+  // Dedicated Placement Photographs Gallery Page (Spacious dark navy presentation with all 215 verified drives)
+  if (currentSection === 'gallery') {
+    return (
+      <div style={{ background: '#0a1d37', minHeight: '90vh', paddingBottom: '4rem', color: '#ffffff' }}>
+        {/* Dedicated Gallery Header Banner */}
+        <div style={{ background: 'linear-gradient(135deg, #07162c 0%, #0e2154 50%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem', borderBottom: '1px solid #1c355e' }}>
+          <div className="container" style={{ maxWidth: '1360px', margin: '0 auto' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', marginBottom: '1.25rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase' }}>
+                <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
+                <span>/</span>
+                <Link to="/#placements-section" style={{ color: '#93c5fd', textDecoration: 'none' }}>Placement Achievements</Link>
+                <span>/</span>
+                <span>Placement Photographs Gallery</span>
+              </div>
+
+              {/* Simple return button to return to the homepage / placements section */}
+              <Link 
+                to="/#placements-section" 
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.45rem',
+                  backgroundColor: 'rgba(255, 255, 255, 0.08)',
+                  border: '1px solid rgba(255, 255, 255, 0.18)',
+                  color: '#ffffff',
+                  padding: '0.45rem 0.95rem',
+                  borderRadius: '8px',
+                  fontSize: '0.82rem',
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                  transition: 'all 0.15s ease'
+                }}
+              >
+                <ArrowLeft size={16} />
+                <span>Return to Placement Achievements</span>
+              </Link>
+            </div>
+
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', backgroundColor: '#f59e0b', color: '#071739', padding: '0.2rem 0.75rem', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '0.6rem' }}>
+              <Sparkles size={13} />
+              <span>Official Institutional Archive</span>
+            </div>
+
+            <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2rem, 3.8vw, 2.85rem)', fontWeight: 900, color: '#ffffff', margin: '0 0 0.6rem 0', letterSpacing: '-0.02em' }}>
+              Placement Photographs Gallery
+            </h1>
+            <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '850px', margin: 0, lineHeight: 1.6 }}>
+              The complete institutional photographic archive of campus recruitment drives at Tirumala Engineering College. Preserving 215 verified photographs across 7 academic sessions from 2018–19 to 2024–25.
+            </p>
+          </div>
+        </div>
+
+        {/* Quick T&P Subpages Navigation Bar */}
+        <div style={{ backgroundColor: '#07162c', borderBottom: '1px solid #1c355e', padding: '0.75rem 1rem' }}>
+          <div className="container" style={{ maxWidth: '1360px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: '0.5rem', overflowX: 'auto', scrollbarWidth: 'thin' }}>
+            <span style={{ fontSize: '0.72rem', color: '#94a3b8', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', marginRight: '0.35rem', whiteSpace: 'nowrap' }}>
+              Placements Menu:
+            </span>
+            {navItems.map((item) => {
+              const isActive = item.id === 'gallery';
+              return (
+                <Link
+                  key={item.id}
+                  to={item.path}
+                  style={{
+                    padding: '0.4rem 0.8rem',
+                    borderRadius: '6px',
+                    fontSize: '0.78rem',
+                    fontWeight: isActive ? 800 : 600,
+                    color: isActive ? '#071739' : '#cbd5e1',
+                    backgroundColor: isActive ? '#f59e0b' : 'rgba(255, 255, 255, 0.05)',
+                    border: isActive ? '1px solid #f59e0b' : '1px solid rgba(255, 255, 255, 0.1)',
+                    whiteSpace: 'nowrap',
+                    textDecoration: 'none',
+                    transition: 'all 0.15s ease'
+                  }}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Dedicated Spacious Gallery Container */}
+        <div className="container" style={{ maxWidth: '1360px', margin: '2rem auto 0', padding: '0 1rem' }}>
+          <PlacementGalleryFull />
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
@@ -238,21 +323,21 @@ export default function PlacementPages() {
                   </h2>
                 </div>
 
-                <div style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.9rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '640px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>Academic Year</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Selected Technocrats</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Highlights & Milestones</th>
+                      <tr>
+                        <th style={{ width: '160px' }}>Academic Year</th>
+                        <th style={{ textAlign: 'center', width: '200px' }}>Selected Technocrats</th>
+                        <th>Highlights & Milestones</th>
                       </tr>
                     </thead>
                     <tbody>
                       {placements.yearOnYear.map((item, idx) => (
-                        <tr key={idx} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>{item.year}</td>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 800, color: '#16a34a', fontSize: '1.05rem' }}>{item.count}</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#475569' }}>{item.highlight}</td>
+                        <tr key={idx}>
+                          <td style={{ fontWeight: 700, color: '#0e2154' }}>{item.year}</td>
+                          <td style={{ textAlign: 'center', fontWeight: 800, color: '#16a34a', fontSize: '1.05rem' }}>{item.count}</td>
+                          <td style={{ color: '#475569' }}>{item.highlight}</td>
                         </tr>
                       ))}
                     </tbody>

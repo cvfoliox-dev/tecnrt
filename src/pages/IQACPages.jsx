@@ -37,19 +37,63 @@ export default function IQACPages() {
   return (
     <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
       {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>IQAC & Accreditation</span>
+      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '2.5rem 1.5rem 2rem' }}>
+        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1.75rem' }}>
+          
+          {/* Left Column: Title & Subtitle */}
+          <div style={{ flex: '1 1 520px', maxWidth: '700px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
+              <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
+              <span>/</span>
+              <span>IQAC & Accreditation</span>
+            </div>
+            <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2rem, 3.5vw, 2.6rem)', fontWeight: 900, color: '#ffffff', margin: '0 0 0.5rem 0', lineHeight: 1.2 }}>
+              Internal Quality Assurance Cell (IQAC)
+            </h1>
+            <p style={{ color: '#cbd5e1', fontSize: '1rem', lineHeight: 1.6, margin: 0 }}>
+              Upholding NAAC 'A+' Grade, NBA Accreditation, Autonomous Rigor, and Academic Quality.
+            </p>
           </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Internal Quality Assurance Cell (IQAC)
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            Upholding NAAC 'A' Grade, NBA Accreditation, Autonomous Rigor, and Academic Quality.
-          </p>
+
+          {/* Right Column: Coordinator Profile Card */}
+          <div 
+            style={{
+              background: 'rgba(255, 255, 255, 0.08)',
+              border: '1px solid rgba(251, 191, 36, 0.45)',
+              borderRadius: '14px',
+              padding: '1.25rem 1.5rem',
+              backdropFilter: 'blur(10px)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '1.25rem',
+              maxWidth: '460px',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.25)',
+              boxSizing: 'border-box'
+            }}
+          >
+            <div style={{ position: 'relative', width: '84px', height: '84px', borderRadius: '12px', overflow: 'hidden', border: '2px solid #fbbf24', flexShrink: 0, backgroundColor: '#0e2154' }}>
+              <img 
+                src="/sathish.png" 
+                alt="Dr. Kuppani Sathish - IQAC Coordinator" 
+                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+              />
+            </div>
+            <div>
+              <div style={{ fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#fbbf24' }}>
+                IQAC Coordinator
+              </div>
+              <div style={{ fontSize: '1.15rem', fontWeight: 900, color: '#ffffff', margin: '0.15rem 0 0.25rem 0' }}>
+                Dr. Kuppani Sathish
+              </div>
+              <div style={{ fontSize: '0.8rem', color: '#e2e8f0', fontWeight: 600, lineHeight: 1.35 }}>
+                B.Tech., M.Tech., Ph.D. | MIE | Senior Member, IEEE
+              </div>
+              <div style={{ fontSize: '0.74rem', color: '#93c5fd', marginTop: '0.3rem' }}>
+                Department of Computer Science & Engineering
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
 
@@ -161,55 +205,72 @@ export default function IQACPages() {
                   </h2>
                 </div>
 
-                <div style={{ background: '#eff6ff', padding: '1.5rem', borderRadius: '12px', border: '1px solid #bfdbfe', marginBottom: '2rem' }}>
-                  <div style={{ fontWeight: 800, color: '#1e40af', fontSize: '1.15rem' }}>IQAC Coordinator: Dr. P. V. Ramana</div>
-                  <div style={{ color: '#1e3a8a', fontSize: '0.9rem', marginTop: '0.3rem' }}>
-                    Professor, Department of Applied Science & Humanities • Phone: 9248443456 • Email: iqac@tecnrt.org
+                <div style={{ background: '#eff6ff', padding: '1.25rem 1.5rem', borderRadius: '12px', border: '1px solid #bfdbfe', marginBottom: '2rem', display: 'flex', alignItems: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
+                  <div style={{ width: '72px', height: '72px', borderRadius: '10px', overflow: 'hidden', border: '2px solid #2563eb', flexShrink: 0, backgroundColor: '#0e2154' }}>
+                    <img 
+                      src="/sathish.png" 
+                      alt="Dr. Kuppani Sathish - IQAC Coordinator" 
+                      style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                    />
+                  </div>
+                  <div>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#2563eb', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                      IQAC Coordinator & Member Secretary
+                    </div>
+                    <div style={{ fontWeight: 800, color: '#1e40af', fontSize: '1.18rem', margin: '0.1rem 0' }}>
+                      Dr. Kuppani Sathish
+                    </div>
+                    <div style={{ color: '#1e3a8a', fontSize: '0.85rem', fontWeight: 600 }}>
+                      B.Tech., M.Tech., Ph.D. | MIE | Senior Member, IEEE
+                    </div>
+                    <div style={{ color: '#475569', fontSize: '0.82rem', marginTop: '0.2rem' }}>
+                      Professor & Head, Department of Computer Science & Engineering • Email: iqac@tecnrt.org
+                    </div>
                   </div>
                 </div>
 
                 <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#0e2154', marginBottom: '1rem' }}>
                   IQAC Executive Members
                 </h3>
-                <div style={{ overflowX: 'auto' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.88rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '620px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>Name</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Category</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Designation</th>
+                      <tr>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Designation</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>Dr. Y. V. Narayana</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#d97706', fontWeight: 600 }}>Chairperson</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>Principal, TEC</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Dr. Y. V. Narayana</td>
+                        <td style={{ color: '#d97706', fontWeight: 600 }}>Chairperson</td>
+                        <td>Principal, TEC</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>Sri. R. Satyanarayana</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#2563eb', fontWeight: 600 }}>Management Representative</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>Secretary & Correspondent</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Sri. R. Satyanarayana</td>
+                        <td style={{ color: '#2563eb', fontWeight: 600 }}>Management Representative</td>
+                        <td>Secretary & Correspondent</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>Dr. K. Satish</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#475569' }}>Senior Faculty</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>Professor & HOD, CSE</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Dr. Kuppani Sathish</td>
+                        <td style={{ color: '#2563eb', fontWeight: 700 }}>Coordinator & Member Secretary</td>
+                        <td>Professor & HOD, CSE</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>Dr. Jagadeesh Thati</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#475569' }}>Senior Faculty</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>Professor & HOD, ECE</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Dr. Jagadeesh Thati</td>
+                        <td style={{ color: '#475569' }}>Senior Faculty</td>
+                        <td>Professor & HOD, ECE</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>Mr. Ch. Nageswara Rao</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#475569' }}>Administrative Officer</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>Associate Professor, CSE</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Mr. Ch. Nageswara Rao</td>
+                        <td style={{ color: '#475569' }}>Administrative Officer</td>
+                        <td>Associate Professor, CSE</td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>Alumni Nominee</td>
-                        <td style={{ padding: '0.75rem 1rem', color: '#16a34a', fontWeight: 600 }}>Alumni Representative</td>
-                        <td style={{ padding: '0.75rem 1rem' }}>Senior Software Engineer, TCS</td>
+                      <tr>
+                        <td style={{ fontWeight: 700, color: '#0e2154' }}>Alumni Nominee</td>
+                        <td style={{ color: '#16a34a', fontWeight: 600 }}>Alumni Representative</td>
+                        <td>Senior Software Engineer, TCS</td>
                       </tr>
                     </tbody>
                   </table>

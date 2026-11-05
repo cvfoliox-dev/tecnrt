@@ -118,7 +118,7 @@ export const COLLEGE_AUDIT_DATA = {
   ],
 
   institutionalCells: [
-    { cell: "Internal Quality Assurance Cell (IQAC)", incharge: "Dr. P. V. Ramana", phone: "9248443456", email: "iqac@tecnrt.org", desc: "Monitors and upgrades academic benchmarks, NAAC/NBA documentation, and pedagogical quality." },
+    { cell: "Internal Quality Assurance Cell (IQAC)", incharge: "Dr. Kuppani Sathish", phone: "9440567890", email: "iqac@tecnrt.org", desc: "Monitors and upgrades academic benchmarks, NAAC/NBA documentation, and pedagogical quality." },
     { cell: "Training & Placement Cell (T&P)", incharge: "Mr. K. Srinivas / TPO", phone: "7731004567", email: "placements@tecnrt.org", desc: "Organizes corporate recruitment drives, internship programs, and industry readiness bootcamps." },
     { cell: "Entrepreneurship Development Cell (EDC)", incharge: "Mr. Ch. Nageswara Rao", phone: "9848132531", email: "edctec@tecnrt.org", desc: "Mentors student startups, incubation projects, and entrepreneurship bootcamps." },
     { cell: "Anti-Ragging Committee & Flying Squad", incharge: "Dr. Y. V. Narayana / HODs", phone: "9989706744", email: "antiraggingtec@tecnrt.org", desc: "Ensures 100% ragging-free campus with 24x7 monitoring and statutory AICTE/UGC compliance." },

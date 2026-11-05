@@ -266,23 +266,23 @@ export default function DepartmentDetailPage() {
                   </span>
                 </div>
 
-                <div style={{ overflowX: 'auto' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.9rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '600px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>S.No</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Faculty Name</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Designation</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Qualification</th>
+                      <tr>
+                        <th style={{ width: '70px', textAlign: 'center' }}>S.No</th>
+                        <th>Faculty Name</th>
+                        <th>Designation</th>
+                        <th>Qualification</th>
                       </tr>
                     </thead>
                     <tbody>
                       {currentDept.facultyHighlights.map((fac, idx) => (
-                        <tr key={idx} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>{idx + 1}</td>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>{fac.name}</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#2563eb', fontWeight: 600 }}>{fac.desig}</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#64748b' }}>{fac.qual}</td>
+                        <tr key={idx}>
+                          <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>{idx + 1}</td>
+                          <td style={{ fontWeight: 700, color: '#0e2154' }}>{fac.name}</td>
+                          <td style={{ color: '#2563eb', fontWeight: 600 }}>{fac.desig}</td>
+                          <td style={{ color: '#64748b' }}>{fac.qual}</td>
                         </tr>
                       ))}
                     </tbody>

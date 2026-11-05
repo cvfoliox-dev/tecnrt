@@ -318,46 +318,156 @@ input, select, textarea {
   border-color: var(--color-border-hover);
 }
 
-/* Data Table Styles */
+/* ==========================================================================
+   Table Design System — Refined, Minimal & Professional Academic Tables
+   ========================================================================== */
 .table-responsive {
   width: 100%;
   overflow-x: auto;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
+  -webkit-overflow-scrolling: touch;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
   background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-bottom: 1.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
 }
 
-.data-table {
+.table-responsive::-webkit-scrollbar {
+  height: 6px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Remove duplicate borders when table-responsive is inside a card */
+.card > .table-responsive,
+.card-body > .table-responsive {
+  border: none;
+  box-shadow: none;
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+/* Shared Core Table Styles (.data-table & .table) */
+.data-table,
+.table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   text-align: left;
   font-size: 0.875rem;
+  line-height: 1.5;
+  color: #1e293b;
+  margin: 0;
 }
 
-.data-table th {
-  background-color: var(--color-bg-subtle);
-  color: var(--color-text-muted);
-  font-weight: 600;
+/* Table Header */
+.data-table thead,
+.table thead {
+  background: #f8fafc;
+}
+
+.data-table th,
+.table th {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-weight: 700;
   text-transform: uppercase;
-  font-size: 0.75rem;
+  font-size: 0.76rem;
   letter-spacing: 0.05em;
-  padding: 0.85rem 1rem;
-  border-bottom: 1px solid var(--color-border);
+  padding: 0.85rem 1.15rem;
+  border-bottom: 1.5px solid #e2e8f0;
+  border-top: none;
+  border-left: none;
+  border-right: none;
   white-space: nowrap;
+  vertical-align: middle;
 }
 
-.data-table td {
-  padding: 0.85rem 1rem;
-  border-bottom: 1px solid var(--color-border);
-  color: var(--color-text-main);
+/* Table Body Cells */
+.data-table td,
+.table td {
+  padding: 0.85rem 1.15rem;
+  border-bottom: 1px solid #f1f5f9;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  color: #334155;
+  font-size: 0.875rem;
+  vertical-align: middle;
+  background-color: transparent;
 }
 
-.data-table tr:last-child td {
+/* Remove bottom border on last row */
+.data-table tr:last-child td,
+.table tr:last-child td {
   border-bottom: none;
 }
 
-.data-table tr:hover td {
-  background-color: #faf9f6;
+/* Subtle Alternating Row Backgrounds (Zebra) */
+.data-table tbody tr:nth-child(even),
+.table tbody tr:nth-child(even) {
+  background-color: #fbfcfd;
+}
+
+/* Subtle Row Hover Highlight */
+.data-table tbody tr:hover,
+.table tbody tr:hover {
+  background-color: #f1f5f9 !important;
+  transition: background-color 0.15s ease;
+}
+
+.data-table tbody tr:hover td,
+.table tbody tr:hover td {
+  color: #0f172a;
+}
+
+/* Alignment Helper Classes */
+.data-table .text-center,
+.table .text-center {
+  text-align: center;
+}
+
+.data-table .text-right,
+.table .text-right {
+  text-align: right;
+}
+
+/* Mobile Table Rules */
+@media (max-width: 768px) {
+  .table-responsive {
+    border-radius: 8px;
+    margin-bottom: 1.25rem;
+  }
+
+  .data-table,
+  .table {
+    min-width: 580px;
+  }
+
+  .data-table th,
+  .table th {
+    padding: 0.75rem 0.95rem;
+    font-size: 0.72rem;
+  }
+
+  .data-table td,
+  .table td {
+    padding: 0.75rem 0.95rem;
+    font-size: 0.82rem;
+  }
 }
 
 /* Attendance Ring & Progress Bar */

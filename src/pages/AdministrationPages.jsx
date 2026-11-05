@@ -139,30 +139,31 @@ export default function AdministrationPages() {
                   The Governing Body of Tirumala Engineering College functions under the statutes of UGC Autonomous Colleges and JNTUK. It oversees financial budgets, infrastructural expansions, academic regulations, faculty appointments, and strategic growth.
                 </p>
 
-                <div style={{ overflowX: 'auto', marginBottom: '2rem' }}>
-                  <table className="table" style={{ width: '100%', fontSize: '0.9rem' }}>
+                <div className="table-responsive">
+                  <table className="table" style={{ minWidth: '650px' }}>
                     <thead>
-                      <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                        <th style={{ padding: '0.75rem 1rem' }}>S.No</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Name of Member</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Designation & Organization</th>
-                        <th style={{ padding: '0.75rem 1rem' }}>Position in GB</th>
+                      <tr>
+                        <th style={{ width: '70px', textAlign: 'center' }}>S.No</th>
+                        <th>Name of Member</th>
+                        <th>Designation & Organization</th>
+                        <th>Position in GB</th>
                       </tr>
                     </thead>
                     <tbody>
                       {governingBody.map((gb, i) => (
-                        <tr key={i} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700 }}>{gb.sno}</td>
-                          <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>{gb.name}</td>
-                          <td style={{ padding: '0.75rem 1rem', color: '#475569' }}>{gb.role}</td>
-                          <td style={{ padding: '0.75rem 1rem' }}>
+                        <tr key={i}>
+                          <td style={{ textAlign: 'center', fontWeight: 600, color: '#64748b' }}>{gb.sno}</td>
+                          <td style={{ fontWeight: 700, color: '#0e2154' }}>{gb.name}</td>
+                          <td style={{ color: '#475569' }}>{gb.role}</td>
+                          <td>
                             <span style={{ 
                               background: gb.position === 'Chairperson' ? '#eff6ff' : gb.position === 'Member Secretary' ? '#f0fdf4' : '#f8fafc',
                               color: gb.position === 'Chairperson' ? '#1e40af' : gb.position === 'Member Secretary' ? '#166534' : '#475569',
                               fontWeight: 700,
                               fontSize: '0.75rem',
                               padding: '0.2rem 0.6rem',
-                              borderRadius: '999px'
+                              borderRadius: '999px',
+                              border: gb.position === 'Chairperson' ? '1px solid #bfdbfe' : gb.position === 'Member Secretary' ? '1px solid #bbf7d0' : '1px solid #e2e8f0'
                             }}>
                               {gb.position}
                             </span>

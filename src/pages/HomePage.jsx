@@ -1,8 +1,47 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronDown, Award } from 'lucide-react';
+import { ArrowRight, ChevronDown, Award, Play, ExternalLink } from 'lucide-react';
 import PlacementsSection from '../components/home/PlacementsSection';
 import LatestNewsSection from '../components/home/LatestNewsSection';
+
+// Custom YouTube Icon
+const YoutubeIcon = ({ size = 16, color = 'currentColor' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill={color} style={{ display: 'inline-block', verticalAlign: 'middle' }}>
+    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+  </svg>
+);
+
+// Verified video lectures and playlists from Dr. Y. V. Narayana's Engineering Academy
+const YVN_ACADEMY_LESSONS = [
+  {
+    title: 'Electronic Devices & Circuits',
+    type: 'Course Playlist • 21 Lessons',
+    url: 'https://www.youtube.com/playlist?list=PL09L5n_6QEGqK_FoBGGZX7bDhLCfmtta8',
+    thumbnail: '/college_assets/yvn_academy/edc-course.jpg',
+    badge: '21 Lessons'
+  },
+  {
+    title: 'Antennas & Wave Propagation',
+    type: 'Course Playlist • 8 Lessons',
+    url: 'https://www.youtube.com/playlist?list=PL09L5n_6QEGoZbvq98nW83YSaGzMJOnHZ',
+    thumbnail: '/college_assets/yvn_academy/awp-course.jpg',
+    badge: '8 Lessons'
+  },
+  {
+    title: 'h-Parameters & Hybrid Model',
+    type: 'Core Lecture • 35 Mins',
+    url: 'https://www.youtube.com/watch?v=_iP7wz7QGeY',
+    thumbnail: '/college_assets/yvn_academy/h-parameters.jpg',
+    badge: '35:47'
+  },
+  {
+    title: 'Transmission Lines',
+    type: 'Course Playlist • 7 Lessons',
+    url: 'https://www.youtube.com/playlist?list=PL09L5n_6QEGpaI9o_SF-zO0af-zWvx4Qu',
+    thumbnail: '/college_assets/yvn_academy/transmission-lines.jpg',
+    badge: '7 Lessons'
+  }
+];
 
 export default function HomePage() {
   const [heroAnimated, setHeroAnimated] = useState(false);
@@ -86,7 +125,7 @@ export default function HomePage() {
           className="tec-hero-panorama-bg"
         />
 
-        {/* Single primary campus panorama image */}
+        {/* Single primary campus panorama image with balanced framing & clarity */}
         <img
           ref={heroImgRef}
           src="/campus_panorama.png"
@@ -98,7 +137,7 @@ export default function HomePage() {
             width: '100%',
             height: '100%',
             objectFit: 'cover',
-            objectPosition: '35% 28%',
+            objectPosition: '38% 30%',
             display: 'block',
             margin: 0,
             padding: 0,
@@ -126,15 +165,18 @@ export default function HomePage() {
             position: 'relative',
             zIndex: 10,
             display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'center',
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: '2rem',
             paddingTop: 'clamp(1.5rem, 4vh, 3.5rem)',
             paddingBottom: 'clamp(1.5rem, 4vh, 3.5rem)',
             width: '100%',
             boxSizing: 'border-box'
           }}
         >
-          <div style={{ maxWidth: '640px', color: '#ffffff' }}>
+          <div style={{ maxWidth: '620px', color: '#ffffff', flex: '1 1 520px' }}>
             {/* Top Pill Badge */}
             <div 
               className="hero-anim-eyebrow"
@@ -225,7 +267,7 @@ export default function HomePage() {
             >
               {/* Primary CTA */}
               <Link
-                to="/departments/cse"
+                to="/admissions/courses"
                 className="tec-btn-primary"
                 style={{
                   display: 'inline-flex',
@@ -275,6 +317,227 @@ export default function HomePage() {
               </button>
             </div>
           </div>
+
+          {/* Right: Three Accreditation Badges - Large, High-Prominence Institutional Recognition Display */}
+          <div 
+            className="tec-hero-badges-wrapper"
+            style={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'flex-end',
+              justifyContent: 'center',
+              zIndex: 10,
+              flex: '0 0 auto'
+            }}
+            aria-label="Accreditation Badges"
+          >
+            <div 
+              style={{
+                fontSize: '0.78rem',
+                fontWeight: 800,
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                color: '#fbbf24',
+                marginBottom: '0.75rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.45rem',
+                textShadow: '0 2px 6px rgba(0, 0, 0, 0.9)',
+                background: 'rgba(5, 29, 59, 0.75)',
+                padding: '0.35rem 0.85rem',
+                borderRadius: '9999px',
+                border: '1px solid rgba(245, 158, 11, 0.45)'
+              }}
+            >
+              <Award size={15} style={{ color: '#f59e0b' }} />
+              <span>National Accreditations & Recognitions</span>
+            </div>
+
+            <div 
+              className="tec-hero-badges-row"
+              style={{
+                display: 'flex',
+                alignItems: 'stretch',
+                gap: '1.15rem'
+              }}
+            >
+              {/* Badge 1: NAAC Accreditation */}
+              <div 
+                className="tec-hero-badge-card"
+                style={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  textAlign: 'center',
+                  background: 'rgba(5, 29, 59, 0.88)',
+                  border: '1.5px solid rgba(255, 255, 255, 0.25)',
+                  backdropFilter: 'blur(12px)',
+                  borderRadius: '14px',
+                  padding: '1.25rem 1.15rem',
+                  minWidth: '160px',
+                  boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
+                  transition: 'transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease'
+                }}
+                title="NAAC Accredited Institution"
+              >
+                <div 
+                  className="tec-hero-badge-img-box"
+                  style={{ 
+                    width: '78px', 
+                    height: '78px', 
+                    background: '#ffffff', 
+                    borderRadius: '12px', 
+                    display: 'flex', 
+                    alignItems: 'center', 
+                    justifyContent: 'center', 
+                    padding: '6px', 
+                    marginBottom: '0.75rem',
+                    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.25)' 
+                  }}
+                >
+                  <img 
+                    src="/college_assets/logos/NAAC_LOGO.png" 
+                    alt="NAAC Accreditation" 
+                    style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
+                    onError={(e) => { e.currentTarget.src = '/college_assets/logos/logo_naac.png'; }}
+                  />
+                </div>
+                <div style={{ fontWeight: 900, fontSize: '1.15rem', color: '#ffffff', letterSpacing: '0.04em', lineHeight: 1.2 }}>
+                  NAAC
+                </div>
+                <div style={{ fontSize: '0.8rem', color: '#cbd5e1', fontWeight: 700, marginTop: '0.2rem' }}>
+                  Accredited
+                </div>
+                <div style={{ fontSize: '0.68rem', color: '#94a3b8', fontWeight: 600, marginTop: '0.15rem' }}>
+                  Autonomous Institution
+                </div>
+              </div>
+
+              {/* Badge 2: NAAC A+ (Prominent Centerpiece) */}
+              <div 
+                className="tec-hero-badge-card tec-hero-badge-card-highlight"
+                style={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  textAlign: 'center',
+                  background: 'rgba(5, 29, 59, 0.94)',
+                  border: '2px solid #f59e0b',
+                  backdropFilter: 'blur(12px)',
+                  borderRadius: '14px',
+                  padding: '1.25rem 1.15rem',
+                  minWidth: '175px',
+                  boxShadow: '0 8px 30px rgba(245, 158, 11, 0.35)',
+                  position: 'relative',
+                  transition: 'transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease'
+                }}
+                title="NAAC Grade 'A+' Accreditation"
+              >
+                <div 
+                  style={{
+                    position: 'absolute',
+                    top: '-10px',
+                    backgroundColor: '#f59e0b',
+                    color: '#071739',
+                    fontSize: '0.62rem',
+                    fontWeight: 900,
+                    letterSpacing: '0.06em',
+                    textTransform: 'uppercase',
+                    padding: '0.2rem 0.6rem',
+                    borderRadius: '9999px',
+                    boxShadow: '0 2px 8px rgba(0,0,0,0.3)'
+                  }}
+                >
+                  Premier Grade
+                </div>
+                <div 
+                  className="tec-hero-badge-img-box"
+                  style={{ 
+                    width: '84px', 
+                    height: '84px', 
+                    background: '#ffffff', 
+                    borderRadius: '12px', 
+                    display: 'flex', 
+                    alignItems: 'center', 
+                    justifyContent: 'center', 
+                    padding: '6px', 
+                    marginBottom: '0.75rem',
+                    boxShadow: '0 4px 14px rgba(0, 0, 0, 0.3)' 
+                  }}
+                >
+                  <img 
+                    src="/college_assets/logos/images.jpg" 
+                    alt="NAAC A+ Badge" 
+                    style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
+                    onError={(e) => { e.currentTarget.src = '/college_assets/logos/logo_naac.png'; }}
+                  />
+                </div>
+                <div style={{ fontWeight: 900, fontSize: '1.35rem', color: '#fbbf24', letterSpacing: '0.02em', lineHeight: 1.15 }}>
+                  NAAC A+
+                </div>
+                <div style={{ fontSize: '0.82rem', color: '#fef3c7', fontWeight: 800, marginTop: '0.2rem' }}>
+                  Grade 'A+'
+                </div>
+                <div style={{ fontSize: '0.68rem', color: '#fcd34d', fontWeight: 600, marginTop: '0.15rem' }}>
+                  Institutional Excellence
+                </div>
+              </div>
+
+              {/* Badge 3: NBA Accreditation */}
+              <div 
+                className="tec-hero-badge-card"
+                style={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  textAlign: 'center',
+                  background: 'rgba(5, 29, 59, 0.88)',
+                  border: '1.5px solid rgba(255, 255, 255, 0.25)',
+                  backdropFilter: 'blur(12px)',
+                  borderRadius: '14px',
+                  padding: '1.25rem 1.15rem',
+                  minWidth: '160px',
+                  boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
+                  transition: 'transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease'
+                }}
+                title="NBA Accredited Programs"
+              >
+                <div 
+                  className="tec-hero-badge-img-box"
+                  style={{ 
+                    width: '78px', 
+                    height: '78px', 
+                    background: '#ffffff', 
+                    borderRadius: '12px', 
+                    display: 'flex', 
+                    alignItems: 'center', 
+                    justifyContent: 'center', 
+                    padding: '6px', 
+                    marginBottom: '0.75rem',
+                    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.25)' 
+                  }}
+                >
+                  <img 
+                    src="/college_assets/logos/logo_nba.png" 
+                    alt="NBA Accreditation" 
+                    style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
+                  />
+                </div>
+                <div style={{ fontWeight: 900, fontSize: '1.15rem', color: '#ffffff', letterSpacing: '0.04em', lineHeight: 1.2 }}>
+                  NBA
+                </div>
+                <div style={{ fontSize: '0.8rem', color: '#cbd5e1', fontWeight: 700, marginTop: '0.2rem' }}>
+                  Accredited
+                </div>
+                <div style={{ fontSize: '0.68rem', color: '#94a3b8', fontWeight: 600, marginTop: '0.15rem' }}>
+                  Tier-II Engineering Programs
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -307,6 +570,7 @@ export default function HomePage() {
           </div>
 
           <div className="tec-quicklinks-grid">
+            {/* 1. Admissions 2026 */}
             <Link
               to="/admissions/procedure"
               className="tec-quicklink-btn"
@@ -314,27 +578,38 @@ export default function HomePage() {
               <span>Admissions 2026</span>
             </Link>
 
+            {/* 2. UG Programs */}
             <Link
-              to="/departments/cse"
+              to="/admissions/courses"
               className="tec-quicklink-btn"
             >
-              <span>B.Tech Programs</span>
+              <span>UG Programs</span>
             </Link>
 
+            {/* 3. PG Programs */}
+            <Link
+              to="/admissions/courses"
+              className="tec-quicklink-btn"
+            >
+              <span>PG Programs</span>
+            </Link>
+
+            {/* 4. Examination Portal */}
             <a
               href="http://www.tecnrt.ac.in/"
               target="_blank"
               rel="noopener noreferrer"
               className="tec-quicklink-btn tec-quicklink-btn-accent"
             >
-              <span>Exam Portal (tecnrt.ac.in)</span>
+              <span>Examination Portal</span>
             </a>
 
+            {/* 5. Placement Achievements */}
             <Link
               to="/placements/statistics"
               className="tec-quicklink-btn"
             >
-              <span>Placement Records</span>
+              <span>Placement Achievements</span>
             </Link>
           </div>
         </div>
@@ -476,70 +751,188 @@ export default function HomePage() {
                     <Award size={13} style={{ color: '#f59e0b' }} />
                     <span>Founder Principal • UGC Autonomous</span>
                   </div>
-
-                  {/* Direct link to dedicated Principal Desk page */}
-                  <div style={{ marginTop: '0.75rem' }}>
-                    <Link
-                      to="/about/principal"
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        padding: '0.42rem 0.9rem',
-                        backgroundColor: '#0a3d78',
-                        color: '#fbbf24',
-                        borderRadius: '6px',
-                        fontSize: '0.78rem',
-                        fontWeight: 700,
-                        textDecoration: 'none',
-                        transition: 'all 0.15s ease',
-                        width: '100%',
-                        boxSizing: 'border-box'
-                      }}
-                      className="tec-principal-view-full-btn"
-                    >
-                      <span>Read Full Message & Profile</span>
-                    </Link>
-                  </div>
                 </div>
               </div>
             </div>
 
-            {/* COLUMN 3: Right Editorial Content */}
+            {/* COLUMN 3: Right Teaching & Learning Showcase (Y.V.N. Engineering Academy) */}
             <div className="tec-principal-col">
-              {/* Practical Training and Student Life */}
-              <div className="tec-content-card">
-                <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0a3d78', margin: '0 0 0.45rem 0', lineHeight: 1.25 }}>
-                  Practical Training and Student Life
-                </h3>
-                <p style={{ fontSize: '0.92rem', color: '#524f49', lineHeight: 1.65, margin: 0 }}>
-                  Engineering education at TEC goes beyond textbooks. Students participate in hands-on technical workshops, department symposiums, sports, and soft-skills training designed to build real workplace readiness, team cooperation, and personal discipline.
-                </p>
-              </div>
+              <div 
+                style={{
+                  backgroundColor: '#ffffff',
+                  borderRadius: '16px',
+                  padding: 'clamp(0.9rem, 1.8vw, 1.15rem)',
+                  boxShadow: '0 4px 20px rgba(0, 0, 0, 0.07)',
+                  border: '1px solid #e5e2dc',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  justifyContent: 'space-between',
+                  boxSizing: 'border-box'
+                }}
+              >
+                {/* Showcase Header */}
+                <div>
+                  <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: '#dc2626', fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '0.2rem' }}>
+                    <YoutubeIcon size={14} color="#dc2626" />
+                    <span>Y.V.N. Engineering Academy</span>
+                  </div>
+                  <h3 style={{
+                    fontFamily: 'var(--font-heading)',
+                    fontSize: '1.2rem',
+                    fontWeight: 800,
+                    color: '#0a3d78',
+                    margin: '0 0 0.3rem 0',
+                    lineHeight: 1.25
+                  }}>
+                    Learn with Dr. Y. V. Narayana
+                  </h3>
+                  <p style={{
+                    fontSize: '0.84rem',
+                    color: '#524f49',
+                    lineHeight: 1.48,
+                    margin: 0
+                  }}>
+                    Explore engineering concepts through practical explanations, subject-focused lessons, and educational videos from Dr. Y. V. Narayana's Engineering Academy.
+                  </p>
+                </div>
 
-              {/* Thin Neutral Divider */}
-              <div className="tec-card-divider" />
+                {/* 2x2 Thumbnail Grid */}
+                <div 
+                  className="tec-yvn-grid"
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: 'repeat(2, 1fr)',
+                    gap: '0.6rem',
+                    margin: '0.65rem 0'
+                  }}
+                >
+                  {YVN_ACADEMY_LESSONS.map((item, idx) => (
+                    <a
+                      key={idx}
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="tec-yvn-thumb-card"
+                      title={`${item.title} (${item.type})`}
+                      style={{
+                        display: 'flex',
+                        flexDirection: 'column',
+                        textDecoration: 'none',
+                        backgroundColor: '#fbfaf8',
+                        border: '1px solid #e5e2dc',
+                        borderRadius: '8px',
+                        overflow: 'hidden',
+                        transition: 'all 0.18s ease'
+                      }}
+                    >
+                      {/* Thumbnail wrapper */}
+                      <div style={{ position: 'relative', width: '100%', aspectRatio: '16/9', backgroundColor: '#0a3d78', overflow: 'hidden' }}>
+                        <img 
+                          src={item.thumbnail} 
+                          alt={item.title}
+                          loading="lazy"
+                          style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transition: 'transform 0.25s ease' }}
+                        />
+                        {/* Play Icon Overlay */}
+                        <div 
+                          className="tec-yvn-play-overlay"
+                          style={{
+                            position: 'absolute',
+                            inset: 0,
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            backgroundColor: 'rgba(0, 0, 0, 0.22)',
+                            transition: 'background-color 0.15s ease'
+                          }}
+                        >
+                          <div style={{
+                            width: '24px',
+                            height: '24px',
+                            borderRadius: '50%',
+                            backgroundColor: 'rgba(220, 38, 38, 0.92)',
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            boxShadow: '0 2px 6px rgba(0,0,0,0.35)'
+                          }}>
+                            <Play size={11} fill="#ffffff" color="#ffffff" style={{ marginLeft: '1px' }} />
+                          </div>
+                        </div>
 
-              {/* Advice to Students */}
-              <div className="tec-content-card">
-                <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0a3d78', margin: '0 0 0.45rem 0', lineHeight: 1.25 }}>
-                  Advice to Students
-                </h3>
-                <blockquote style={{
-                  margin: '0 0 0.65rem 0',
-                  paddingLeft: '0.85rem',
-                  borderLeft: '3px solid #f59e0b',
-                  fontStyle: 'italic',
-                  fontSize: '0.92rem',
-                  color: '#211f1c',
-                  fontWeight: 600,
-                  lineHeight: 1.55
-                }}>
-                  "The only place where success comes before work is in the dictionary."
-                </blockquote>
-                <p style={{ fontSize: '0.92rem', color: '#524f49', lineHeight: 1.65, margin: 0 }}>
-                  We advise our students to stay curious, attend classes regularly, and make full use of our campus labs and campus placement training. With consistent practice, honest effort, and respectful conduct, every student can achieve their career goals.
-                </p>
+                        {/* Duration / Lesson Count Badge */}
+                        <div 
+                          className="tec-yvn-badge"
+                          style={{
+                            position: 'absolute',
+                            bottom: '0.25rem',
+                            right: '0.25rem',
+                            backgroundColor: 'rgba(7, 23, 57, 0.88)',
+                            color: '#ffffff',
+                            fontSize: '0.62rem',
+                            fontWeight: 700,
+                            padding: '0.1rem 0.35rem',
+                            borderRadius: '4px',
+                            letterSpacing: '0.02em'
+                          }}
+                        >
+                          {item.badge}
+                        </div>
+                      </div>
+
+                      {/* Card Caption */}
+                      <div style={{ padding: '0.35rem 0.45rem', display: 'flex', flexDirection: 'column', gap: '0.12rem' }}>
+                        <div 
+                          className="tec-yvn-card-title"
+                          style={{
+                            fontSize: '0.75rem',
+                            fontWeight: 700,
+                            color: '#0a3d78',
+                            lineHeight: 1.25,
+                            overflow: 'hidden',
+                            textOverflow: 'ellipsis',
+                            display: '-webkit-box',
+                            WebkitLineClamp: 2,
+                            WebkitBoxOrient: 'vertical'
+                          }}
+                        >
+                          {item.title}
+                        </div>
+                        <div className="tec-yvn-card-type" style={{ fontSize: '0.65rem', color: '#6e6a62', fontWeight: 600 }}>
+                          {item.type}
+                        </div>
+                      </div>
+                    </a>
+                  ))}
+                </div>
+
+                {/* Bottom Call-To-Action aligned toward the right */}
+                <div style={{ display: 'flex', justifyContent: 'flex-end', paddingTop: '0.2rem' }}>
+                  <a
+                    href="https://www.youtube.com/@YVNEngineeringAcademy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="tec-yvn-channel-btn"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.45rem',
+                      backgroundColor: '#dc2626',
+                      color: '#ffffff',
+                      padding: '0.45rem 0.95rem',
+                      borderRadius: '6px',
+                      fontSize: '0.78rem',
+                      fontWeight: 700,
+                      textDecoration: 'none',
+                      boxShadow: '0 2px 6px rgba(220, 38, 38, 0.25)',
+                      transition: 'all 0.15s ease'
+                    }}
+                  >
+                    <YoutubeIcon size={15} color="#ffffff" />
+                    <span>Explore All Lessons on YouTube</span>
+                    <ExternalLink size={12} />
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -631,6 +1024,62 @@ export default function HomePage() {
           outline-offset: 3px;
         }
 
+        /* Accreditation Badges on Desktop Hero */
+        .tec-hero-badge-card:hover {
+          transform: translateY(-4px) scale(1.02);
+          border-color: rgba(251, 191, 36, 0.8) !important;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55) !important;
+        }
+        .tec-hero-badge-card-highlight:hover {
+          transform: translateY(-4px) scale(1.03);
+          border-color: #fbbf24 !important;
+          box-shadow: 0 12px 36px rgba(245, 158, 11, 0.5) !important;
+        }
+
+        @media (max-width: 992px) {
+          .tec-hero-content-wrapper {
+            flex-direction: column !important;
+            align-items: flex-start !important;
+          }
+          .tec-hero-badges-wrapper {
+            align-items: flex-start !important;
+            margin-top: 2rem !important;
+            width: 100% !important;
+          }
+          .tec-hero-badges-row {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            gap: 1rem !important;
+            width: 100% !important;
+          }
+          .tec-hero-badge-card {
+            flex: 1 1 160px !important;
+          }
+        }
+
+        @media (max-width: 640px) {
+          .tec-hero-badges-row {
+            flex-direction: column !important;
+            gap: 0.75rem !important;
+          }
+          .tec-hero-badge-card {
+            flex-direction: row !important;
+            justify-content: flex-start !important;
+            text-align: left !important;
+            gap: 1rem !important;
+            padding: 0.85rem 1rem !important;
+            min-width: 0 !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+          }
+          .tec-hero-badge-img-box {
+            width: 64px !important;
+            height: 64px !important;
+            margin-bottom: 0 !important;
+            flex-shrink: 0 !important;
+          }
+        }
+
         /* Principal Grid: 3-column desktop layout with centered portrait */
         .tec-principal-grid {
           display: grid;
@@ -710,6 +1159,24 @@ export default function HomePage() {
           transform: translateY(-1px);
         }
 
+        /* YVN Engineering Academy Showcase Styles */
+        .tec-yvn-thumb-card:hover {
+          transform: translateY(-2px);
+          border-color: #0a3d78 !important;
+          box-shadow: 0 4px 14px rgba(10, 61, 120, 0.12) !important;
+        }
+        .tec-yvn-thumb-card:hover .tec-yvn-play-overlay {
+          background-color: rgba(0, 0, 0, 0.05) !important;
+        }
+        .tec-yvn-thumb-card:hover img {
+          transform: scale(1.04);
+        }
+        .tec-yvn-channel-btn:hover {
+          background-color: #b91c1c !important;
+          box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4) !important;
+          transform: translateY(-1px);
+        }
+
         /* Desktop: Section fills viewport perfectly with vertical centering */
         @media (min-width: 861px) {
           #principal-section {
@@ -740,9 +1207,21 @@ export default function HomePage() {
         }
 
         @media (max-width: 768px) {
-          /* Remove Quick Links on mobile as requested */
           .tec-quicklinks-section {
+            padding: 0.65rem 0 !important;
+          }
+          .tec-quicklinks-desc {
             display: none !important;
+          }
+          .tec-quicklinks-grid {
+            flex-wrap: wrap !important;
+            gap: 0.35rem !important;
+            justify-content: flex-start !important;
+          }
+          .tec-quicklink-btn {
+            font-size: 0.76rem !important;
+            padding: 0.35rem 0.65rem !important;
+            min-height: 36px !important;
           }
 
           .tec-hero-pill-text-desktop {

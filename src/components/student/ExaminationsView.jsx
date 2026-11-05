@@ -298,26 +298,28 @@ export default function ExaminationsView() {
                 </div>
 
                 {/* Subjects Registered */}
-                <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', marginBottom: '1.5rem' }}>
-                  <thead>
-                    <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', textAlign: 'left' }}>
-                      <th style={{ padding: '0.5rem' }}>Date</th>
-                      <th style={{ padding: '0.5rem' }}>Time</th>
-                      <th style={{ padding: '0.5rem' }}>Subject Code & Title</th>
-                      <th style={{ padding: '0.5rem' }}>Invigilator Sign</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {activeRegularSchedule.map((ex, i) => (
-                      <tr key={i} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                        <td style={{ padding: '0.5rem' }}>{ex.date}</td>
-                        <td style={{ padding: '0.5rem' }}>{ex.time}</td>
-                        <td style={{ padding: '0.5rem' }}><strong>{ex.code}</strong> - {ex.subject}</td>
-                        <td style={{ padding: '0.5rem', color: '#94a3b8' }}>_______________</td>
+                <div className="table-responsive" style={{ marginBottom: '1.5rem', boxShadow: 'none' }}>
+                  <table className="data-table" style={{ fontSize: '0.82rem', margin: 0 }}>
+                    <thead>
+                      <tr>
+                        <th style={{ padding: '0.65rem 0.85rem' }}>Date</th>
+                        <th style={{ padding: '0.65rem 0.85rem' }}>Time</th>
+                        <th style={{ padding: '0.65rem 0.85rem' }}>Subject Code & Title</th>
+                        <th style={{ padding: '0.65rem 0.85rem' }}>Invigilator Sign</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {activeRegularSchedule.map((ex, i) => (
+                        <tr key={i}>
+                          <td style={{ padding: '0.65rem 0.85rem' }}>{ex.date}</td>
+                          <td style={{ padding: '0.65rem 0.85rem' }}>{ex.time}</td>
+                          <td style={{ padding: '0.65rem 0.85rem' }}><strong>{ex.code}</strong> - {ex.subject}</td>
+                          <td style={{ padding: '0.65rem 0.85rem', color: '#94a3b8' }}>_______________</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
 
                 {/* Signatures */}
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', paddingTop: '1.5rem', fontSize: '0.78rem', color: '#475569' }}>

@@ -1436,7 +1436,7 @@ export default function HODStudentsAndClasses() {
                     </div>
 
                     {/* Monthly table */}
-                    <div style={{ border: '1px solid #e2e8f0', borderRadius: '8px', overflow: 'hidden' }}>
+                    <div className="table-responsive" style={{ margin: 0 }}>
                       <table className="data-table" style={{ margin: 0, fontSize: '0.8rem' }}>
                         <thead>
                           <tr style={{ background: '#f8fafc' }}>

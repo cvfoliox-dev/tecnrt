@@ -154,23 +154,23 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div style={{ overflowX: 'auto' }}>
-            <table className="table" style={{ width: '100%', fontSize: '0.88rem' }}>
+          <div className="table-responsive">
+            <table className="table" style={{ minWidth: '680px' }}>
               <thead>
-                <tr style={{ background: '#0e2154', color: '#ffffff' }}>
-                  <th style={{ padding: '0.75rem 1rem' }}>Department / Cell</th>
-                  <th style={{ padding: '0.75rem 1rem' }}>Key Person / HOD</th>
-                  <th style={{ padding: '0.75rem 1rem' }}>Phone Numbers</th>
-                  <th style={{ padding: '0.75rem 1rem' }}>Official Email</th>
+                <tr>
+                  <th>Department / Cell</th>
+                  <th>Key Person / HOD</th>
+                  <th>Phone Numbers</th>
+                  <th>Official Email</th>
                 </tr>
               </thead>
               <tbody>
                 {filteredDirectory.map((item, idx) => (
-                  <tr key={idx} style={{ borderBottom: '1px solid #e2e8f0' }}>
-                    <td style={{ padding: '0.75rem 1rem', fontWeight: 700, color: '#0e2154' }}>{item.dept}</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#2563eb', fontWeight: 600 }}>{item.person}</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#475569' }}>{item.phone}</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#059669', fontWeight: 500 }}>{item.email}</td>
+                  <tr key={idx}>
+                    <td style={{ fontWeight: 700, color: '#0e2154' }}>{item.dept}</td>
+                    <td style={{ color: '#2563eb', fontWeight: 600 }}>{item.person}</td>
+                    <td style={{ color: '#475569' }}>{item.phone}</td>
+                    <td style={{ color: '#059669', fontWeight: 500 }}>{item.email}</td>
                   </tr>
                 ))}
               </tbody>
