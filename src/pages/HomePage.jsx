@@ -57,8 +57,9 @@ export default function HomePage() {
     // 2. Automatic mobile campus reveal animation
     // On mobile phone load or reload, begins zoomed in on the white college building
     // and smoothly, automatically pulls back to reveal the complete campus.
-    const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+    const prefersReducedMotion = typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
     if (prefersReducedMotion) {
+      setCampusRevealed(true);
       return () => clearTimeout(textTimer);
     }
 
@@ -117,14 +118,6 @@ export default function HomePage() {
         }}
         aria-label="Tirumala Engineering College Campus Panorama"
       >
-        {/* Ambient background blur layer for mobile portrait composition */}
-        <img
-          src="/campus_panorama.png"
-          alt=""
-          aria-hidden="true"
-          className="tec-hero-panorama-bg"
-        />
-
         {/* Single primary campus panorama image with balanced framing & clarity */}
         <img
           ref={heroImgRef}
@@ -332,6 +325,7 @@ export default function HomePage() {
             aria-label="Accreditation Badges"
           >
             <div 
+              className="tec-hero-badges-label"
               style={{
                 fontSize: '0.78rem',
                 fontWeight: 800,
@@ -399,17 +393,18 @@ export default function HomePage() {
                   <img 
                     src="/college_assets/logos/NAAC_LOGO.png" 
                     alt="NAAC Accreditation" 
+                    className="tec-hero-badge-img"
                     style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
                     onError={(e) => { e.currentTarget.src = '/college_assets/logos/logo_naac.png'; }}
                   />
                 </div>
-                <div style={{ fontWeight: 900, fontSize: '1.15rem', color: '#ffffff', letterSpacing: '0.04em', lineHeight: 1.2 }}>
+                <div className="tec-hero-badge-title" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#ffffff', letterSpacing: '0.04em', lineHeight: 1.2 }}>
                   NAAC
                 </div>
-                <div style={{ fontSize: '0.8rem', color: '#cbd5e1', fontWeight: 700, marginTop: '0.2rem' }}>
+                <div className="tec-hero-badge-sub" style={{ fontSize: '0.8rem', color: '#cbd5e1', fontWeight: 700, marginTop: '0.2rem' }}>
                   Accredited
                 </div>
-                <div style={{ fontSize: '0.68rem', color: '#94a3b8', fontWeight: 600, marginTop: '0.15rem' }}>
+                <div className="tec-hero-badge-desc" style={{ fontSize: '0.68rem', color: '#94a3b8', fontWeight: 600, marginTop: '0.15rem' }}>
                   Autonomous Institution
                 </div>
               </div>
@@ -436,6 +431,7 @@ export default function HomePage() {
                 title="NAAC Grade 'A+' Accreditation"
               >
                 <div 
+                  className="tec-hero-badge-pill-tag"
                   style={{
                     position: 'absolute',
                     top: '-10px',
@@ -470,17 +466,18 @@ export default function HomePage() {
                   <img 
                     src="/college_assets/logos/images.jpg" 
                     alt="NAAC A+ Badge" 
+                    className="tec-hero-badge-img"
                     style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
                     onError={(e) => { e.currentTarget.src = '/college_assets/logos/logo_naac.png'; }}
                   />
                 </div>
-                <div style={{ fontWeight: 900, fontSize: '1.35rem', color: '#fbbf24', letterSpacing: '0.02em', lineHeight: 1.15 }}>
+                <div className="tec-hero-badge-title" style={{ fontWeight: 900, fontSize: '1.35rem', color: '#fbbf24', letterSpacing: '0.02em', lineHeight: 1.15 }}>
                   NAAC A+
                 </div>
-                <div style={{ fontSize: '0.82rem', color: '#fef3c7', fontWeight: 800, marginTop: '0.2rem' }}>
+                <div className="tec-hero-badge-sub" style={{ fontSize: '0.82rem', color: '#fef3c7', fontWeight: 800, marginTop: '0.2rem' }}>
                   Grade 'A+'
                 </div>
-                <div style={{ fontSize: '0.68rem', color: '#fcd34d', fontWeight: 600, marginTop: '0.15rem' }}>
+                <div className="tec-hero-badge-desc" style={{ fontSize: '0.68rem', color: '#fcd34d', fontWeight: 600, marginTop: '0.15rem' }}>
                   Institutional Excellence
                 </div>
               </div>
@@ -523,16 +520,17 @@ export default function HomePage() {
                   <img 
                     src="/college_assets/logos/logo_nba.png" 
                     alt="NBA Accreditation" 
+                    className="tec-hero-badge-img"
                     style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }}
                   />
                 </div>
-                <div style={{ fontWeight: 900, fontSize: '1.15rem', color: '#ffffff', letterSpacing: '0.04em', lineHeight: 1.2 }}>
+                <div className="tec-hero-badge-title" style={{ fontWeight: 900, fontSize: '1.15rem', color: '#ffffff', letterSpacing: '0.04em', lineHeight: 1.2 }}>
                   NBA
                 </div>
-                <div style={{ fontSize: '0.8rem', color: '#cbd5e1', fontWeight: 700, marginTop: '0.2rem' }}>
+                <div className="tec-hero-badge-sub" style={{ fontSize: '0.8rem', color: '#cbd5e1', fontWeight: 700, marginTop: '0.2rem' }}>
                   Accredited
                 </div>
-                <div style={{ fontSize: '0.68rem', color: '#94a3b8', fontWeight: 600, marginTop: '0.15rem' }}>
+                <div className="tec-hero-badge-desc" style={{ fontSize: '0.68rem', color: '#94a3b8', fontWeight: 600, marginTop: '0.15rem' }}>
                   Tier-II Engineering Programs
                 </div>
               </div>
@@ -1036,7 +1034,7 @@ export default function HomePage() {
           box-shadow: 0 12px 36px rgba(245, 158, 11, 0.5) !important;
         }
 
-        @media (max-width: 992px) {
+        @media (max-width: 992px) and (min-width: 769px) {
           .tec-hero-content-wrapper {
             flex-direction: column !important;
             align-items: flex-start !important;
@@ -1054,29 +1052,6 @@ export default function HomePage() {
           }
           .tec-hero-badge-card {
             flex: 1 1 160px !important;
-          }
-        }
-
-        @media (max-width: 640px) {
-          .tec-hero-badges-row {
-            flex-direction: column !important;
-            gap: 0.75rem !important;
-          }
-          .tec-hero-badge-card {
-            flex-direction: row !important;
-            justify-content: flex-start !important;
-            text-align: left !important;
-            gap: 1rem !important;
-            padding: 0.85rem 1rem !important;
-            min-width: 0 !important;
-            width: 100% !important;
-            box-sizing: border-box !important;
-          }
-          .tec-hero-badge-img-box {
-            width: 64px !important;
-            height: 64px !important;
-            margin-bottom: 0 !important;
-            flex-shrink: 0 !important;
           }
         }
 
@@ -1231,74 +1206,155 @@ export default function HomePage() {
             display: inline !important;
           }
 
-          /* Ambient background layer: synchronized subtle pullback to unify the entire scene */
+          /* Ambient background layer: completely hidden to avoid blurred mess */
           .tec-hero-panorama-bg {
-            display: block !important;
-            position: absolute !important;
-            inset: 0 !important;
-            width: 100% !important;
-            height: 100% !important;
-            object-fit: cover !important;
-            object-position: 45.3% 35% !important;
-            filter: blur(10px) brightness(0.72) saturate(1.1) !important;
-            transform-origin: 45.3% 70% !important;
-            transform: scale(1.22) !important;
-            transition: transform 2.4s cubic-bezier(0.25, 0.1, 0.25, 1) !important;
-            z-index: 1 !important;
-            pointer-events: none !important;
-          }
-          .campus-revealed .tec-hero-panorama-bg {
-            transform: scale(1.06) !important;
+            display: none !important;
           }
 
-          /* Dynamic mobile hero: displays the complete college panorama in natural aspect ratio */
+          /* Dynamic mobile hero: balanced height to keep full page structure compact & accessible */
           .tec-homepage-fullwidth-hero {
             position: relative !important;
             height: auto !important;
-            min-height: clamp(420px, calc(240px + 45.3vw), 530px) !important;
+            min-height: clamp(520px, 86vh, 640px) !important;
             display: flex !important;
             flex-direction: column !important;
-            justify-content: flex-start !important;
+            justify-content: center !important;
             padding: 0 !important;
             margin: 0 !important;
             overflow: hidden !important;
           }
 
-          /* Sharp foreground panorama: starts with exact reference image composition (close-up building + courts) and pulls back to full panorama */
+          /* Sharp primary campus panorama: starts zoomed in on the white college building, then smoothly pulls back to reveal the full campus */
           .tec-hero-panorama-img {
             position: absolute !important;
-            top: auto !important;
-            left: 0 !important;
-            right: 0 !important;
-            bottom: 0 !important;
+            inset: 0 !important;
             width: 100% !important;
-            height: auto !important;
-            aspect-ratio: 1864 / 844 !important;
-            object-fit: fill !important;
-            z-index: 2 !important;
-            transform-origin: 45.3% 90% !important;
-            transform: scale(2.30) !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            object-position: 38% 35% !important;
+            z-index: 1 !important;
+            transform-origin: 38% 45% !important;
+            transform: scale(1.28) translate3d(0, 0, 0) !important;
             will-change: transform;
-            transition: transform 2.4s cubic-bezier(0.25, 0.1, 0.25, 1) !important;
-            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.15) 12%, rgba(0,0,0,0.8) 32%, black 48%, black 100%) !important;
-            mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.15) 12%, rgba(0,0,0,0.8) 32%, black 48%, black 100%) !important;
+            transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1) !important;
           }
 
           .campus-revealed .tec-hero-panorama-img {
-            transform: scale(1.0) !important;
+            transform: scale(1.0) translate3d(0, 0, 0) !important;
           }
 
-          /* Seamless gradient overlay ensuring text contrast without layer seam */
+          /* Seamless gradient overlay ensuring text contrast without obscuring the campus architecture */
           .tec-hero-gradient-overlay {
             position: absolute !important;
             inset: 0 !important;
-            z-index: 3 !important;
+            z-index: 2 !important;
             pointer-events: none !important;
             background: linear-gradient(180deg, 
-              rgba(5, 29, 59, 0.82) 0%, 
-              rgba(5, 29, 59, 0.45) 38%, 
-              rgba(5, 29, 59, 0.10) 68%, 
-              transparent 88%) !important;
+              rgba(5, 29, 59, 0.85) 0%, 
+              rgba(5, 29, 59, 0.60) 42%, 
+              rgba(5, 29, 59, 0.35) 75%, 
+              rgba(5, 29, 59, 0.70) 100%) !important;
+          }
+
+          /* Mobile Accreditation Display: sleek, genuine institutional recognition strip */
+          .tec-hero-badges-wrapper {
+            align-items: stretch !important;
+            margin-top: 1.15rem !important;
+            width: 100% !important;
+          }
+
+          .tec-hero-badges-label {
+            align-self: center !important;
+            font-size: 0.68rem !important;
+            padding: 0.22rem 0.65rem !important;
+            margin-bottom: 0.5rem !important;
+            letter-spacing: 0.05em !important;
+          }
+
+          .tec-hero-badges-row {
+            display: grid !important;
+            grid-template-columns: repeat(3, 1fr) !important;
+            gap: 0.45rem !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+          }
+
+          .tec-hero-badge-card {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+            background: rgba(5, 29, 59, 0.72) !important;
+            border: 1px solid rgba(255, 255, 255, 0.16) !important;
+            backdrop-filter: blur(8px) !important;
+            border-radius: 10px !important;
+            padding: 0.55rem 0.25rem !important;
+            min-width: 0 !important;
+            width: 100% !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+            box-sizing: border-box !important;
+            transition: none !important;
+          }
+
+          .tec-hero-badge-card-highlight {
+            background: rgba(5, 29, 59, 0.85) !important;
+            border: 1.5px solid #f59e0b !important;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.25) !important;
+          }
+
+          .tec-hero-badge-img-box {
+            width: 48px !important;
+            height: 48px !important;
+            background: #ffffff !important;
+            border-radius: 8px !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            padding: 4px !important;
+            margin-bottom: 0.35rem !important;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
+            flex-shrink: 0 !important;
+          }
+
+          .tec-hero-badge-img {
+            max-width: 100% !important;
+            max-height: 100% !important;
+            object-fit: contain !important;
+          }
+
+          .tec-hero-badge-title {
+            font-size: 0.82rem !important;
+            font-weight: 800 !important;
+            line-height: 1.15 !important;
+            color: #ffffff !important;
+            letter-spacing: 0.02em !important;
+          }
+
+          .tec-hero-badge-card-highlight .tec-hero-badge-title {
+            color: #fbbf24 !important;
+          }
+
+          .tec-hero-badge-sub {
+            font-size: 0.65rem !important;
+            font-weight: 700 !important;
+            margin-top: 0.15rem !important;
+            color: #cbd5e1 !important;
+            line-height: 1.1 !important;
+          }
+
+          .tec-hero-badge-card-highlight .tec-hero-badge-sub {
+            color: #fef3c7 !important;
+          }
+
+          .tec-hero-badge-desc {
+            display: none !important;
+          }
+
+          .tec-hero-badge-pill-tag {
+            top: -7px !important;
+            font-size: 0.52rem !important;
+            padding: 0.1rem 0.45rem !important;
           }
 
           /* Ensure Principal's section does not overlap */
@@ -1349,6 +1405,26 @@ export default function HomePage() {
         @media (max-width: 440px) {
           .hero-anim-eyebrow {
             white-space: normal !important;
+          }
+        }
+
+        @media (max-width: 360px) {
+          .tec-hero-badges-row {
+            gap: 0.3rem !important;
+          }
+          .tec-hero-badge-card {
+            padding: 0.45rem 0.15rem !important;
+          }
+          .tec-hero-badge-img-box {
+            width: 42px !important;
+            height: 42px !important;
+            padding: 3px !important;
+          }
+          .tec-hero-badge-title {
+            font-size: 0.74rem !important;
+          }
+          .tec-hero-badge-sub {
+            font-size: 0.58rem !important;
           }
         }
 
