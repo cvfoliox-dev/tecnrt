@@ -314,7 +314,7 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
               key={bIdx}
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(230px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(min(230px, 100%), 1fr))',
                 gap: '1rem',
               }}
             >
@@ -491,7 +491,7 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
                 display: 'grid',
                 gridTemplateColumns: singleWide
                   ? 'minmax(0, 1fr)'
-                  : 'repeat(auto-fill, minmax(220px, 1fr))',
+                  : 'repeat(auto-fill, minmax(min(220px, 100%), 1fr))',
                 gap: '0.9rem',
               }}
             >
@@ -598,7 +598,7 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
               key={bIdx}
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(min(260px, 100%), 1fr))',
                 gap: '0.75rem',
               }}
             >
@@ -686,7 +686,7 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
               key={bIdx}
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
                 gap: '1rem',
               }}
             >
@@ -736,7 +736,7 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
               key={bIdx}
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))',
                 gap: '1rem',
               }}
             >
@@ -845,12 +845,13 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '8px',
-                  width: '32px',
-                  height: '32px',
+                  width: '40px',
+                  height: '40px',
                   display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   cursor: 'pointer',
+                  flexShrink: 0,
                 }}
               >
                 <X size={18} />
@@ -863,8 +864,8 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
                 alignItems: 'center',
                 justifyContent: 'center',
                 position: 'relative',
-                minHeight: '300px',
-                maxHeight: '78vh',
+                minHeight: '260px',
+                maxHeight: '78dvh',
               }}
             >
               <img
@@ -872,7 +873,7 @@ export default function DepartmentSectionRenderer({ blocks = [], sourceNote = ''
                 alt={lightboxState.items[lightboxState.index]?.alt || 'Preview'}
                 style={{
                   maxWidth: '100%',
-                  maxHeight: '76vh',
+                  maxHeight: '76dvh',
                   objectFit: 'contain',
                   display: 'block',
                 }}

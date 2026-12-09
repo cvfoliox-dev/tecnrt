@@ -99,18 +99,17 @@ export default function HomePage() {
   };
 
   return (
-    <div className="tec-homepage-root" style={{ width: '100%', overflowX: 'hidden' }}>
+    <div className="tec-homepage-root" style={{ width: '100%', overflowX: 'clip' }}>
       {/* 1. CAMPUS HERO WITH INTEGRATED RESPONSIVE CONTENT OVERLAY */}
       <section 
         className={`tec-homepage-fullwidth-hero ${heroAnimated ? 'hero-animated' : ''} ${campusRevealed ? 'campus-revealed' : ''}`}
         style={{
           position: 'relative',
           width: '100%',
-          height: 'calc(100vh - 135px)',
-          minHeight: '540px',
+          minHeight: 'clamp(520px, calc(100svh - 138px), 780px)',
           margin: 0,
           padding: 0,
-          overflow: 'hidden',
+          overflow: 'clip',
           backgroundColor: '#0a1d37',
           display: 'flex',
           flexDirection: 'column',
@@ -145,7 +144,7 @@ export default function HomePage() {
           style={{
             position: 'absolute',
             inset: 0,
-            background: 'linear-gradient(to right, rgba(5, 20, 45, 0.72) 0%, rgba(5, 20, 45, 0.45) 45%, rgba(5, 20, 45, 0.05) 85%)',
+            background: 'linear-gradient(96deg, rgba(4, 21, 46, 0.62) 0%, rgba(4, 21, 46, 0.28) 44%, rgba(4, 21, 46, 0.03) 76%)',
             pointerEvents: 'none',
             zIndex: 2
           }}
@@ -219,7 +218,7 @@ export default function HomePage() {
               className="hero-anim-heading"
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.65rem, 3.8vw, 3rem)',
+                fontSize: 'var(--text-hero-title)',
                 fontWeight: 900,
                 lineHeight: 1.15,
                 letterSpacing: '-0.025em',
@@ -236,7 +235,7 @@ export default function HomePage() {
             <p 
               className="hero-anim-desc"
               style={{
-                fontSize: 'clamp(0.85rem, 1.25vw, 0.98rem)',
+                fontSize: 'clamp(0.88rem, 0.82rem + 0.35vw, 1.02rem)',
                 lineHeight: 1.55,
                 color: '#faf9f6',
                 margin: '0 0 1.35rem 0',
@@ -619,11 +618,11 @@ export default function HomePage() {
         style={{
           width: '100%',
           backgroundColor: '#fbfaf8',
-          padding: 'clamp(1.5rem, 3vh, 2.5rem) 0',
+          padding: 'var(--space-section) 0',
           borderTop: '1px solid #e5e2dc',
           borderBottom: '1px solid #e5e2dc',
           position: 'relative',
-          scrollMarginTop: '135px'
+          scrollMarginTop: 'var(--tec-sticky-offset)'
         }}
         aria-label="Principal's Message"
       >
@@ -632,7 +631,7 @@ export default function HomePage() {
           <div style={{ textAlign: 'center', marginBottom: 'clamp(1.25rem, 2.5vh, 2rem)' }}>
             <h2 style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(1.75rem, 3.5vw, 2.6rem)',
+              fontSize: 'var(--text-section-title)',
               fontWeight: 800,
               color: '#0a3d78',
               letterSpacing: '-0.02em',
@@ -905,7 +904,7 @@ export default function HomePage() {
                 </div>
 
                 {/* Bottom Call-To-Action aligned toward the right */}
-                <div style={{ display: 'flex', justifyContent: 'flex-end', paddingTop: '0.2rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'flex-end', paddingTop: '0.25rem' }}>
                   <a
                     href="https://www.youtube.com/@YVNEngineeringAcademy"
                     target="_blank"
@@ -917,9 +916,10 @@ export default function HomePage() {
                       gap: '0.45rem',
                       backgroundColor: '#dc2626',
                       color: '#ffffff',
-                      padding: '0.45rem 0.95rem',
-                      borderRadius: '6px',
-                      fontSize: '0.78rem',
+                      padding: '0.55rem 1.05rem',
+                      minHeight: '42px',
+                      borderRadius: '8px',
+                      fontSize: '0.8rem',
                       fontWeight: 700,
                       textDecoration: 'none',
                       boxShadow: '0 2px 6px rgba(220, 38, 38, 0.25)',
@@ -1080,9 +1080,19 @@ export default function HomePage() {
           margin: 1.25rem 0;
         }
 
-        /* Hero Dynamic Gradient Overlay */
+        /* Desktop Campus Panorama Clarity & Contrast */
+        .tec-hero-panorama-img {
+          filter: contrast(1.06) saturate(1.07) brightness(1.03);
+        }
+
+        /* Hero Dynamic Gradient Overlay — lighter on desktop to preserve sky & building clarity */
         .tec-hero-gradient-overlay {
-          background: linear-gradient(135deg, rgba(5, 29, 59, 0.9) 0%, rgba(5, 29, 59, 0.65) 48%, rgba(5, 29, 59, 0.12) 80%);
+          background: linear-gradient(96deg, rgba(4, 21, 46, 0.64) 0%, rgba(4, 21, 46, 0.34) 44%, rgba(4, 21, 46, 0.04) 76%);
+        }
+
+        .hero-anim-heading,
+        .hero-anim-desc {
+          text-shadow: 0 2px 14px rgba(2, 12, 28, 0.45);
         }
 
         /* Ambient mobile background layer hidden on desktop */
@@ -1152,10 +1162,10 @@ export default function HomePage() {
           transform: translateY(-1px);
         }
 
-        /* Desktop: Section fills viewport perfectly with vertical centering */
-        @media (min-width: 861px) {
+        /* Desktop: Section balances cleanly inside viewport */
+        @media (min-width: 960px) {
           #principal-section {
-            min-height: 100vh;
+            min-height: min(88svh, 760px);
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -1164,11 +1174,10 @@ export default function HomePage() {
         }
 
         /* Responsive Breakpoints */
-        /* Maintain 3-column desktop layout; only collapse on tablet/mobile <= 860px */
-        @media (max-width: 860px) {
+        @media (max-width: 959px) {
           .tec-principal-grid {
-            grid-template-columns: 1fr;
-            gap: 1.75rem;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.5rem;
           }
           .tec-principal-portrait-col {
             order: -1;
@@ -1183,20 +1192,20 @@ export default function HomePage() {
 
         @media (max-width: 768px) {
           .tec-quicklinks-section {
-            padding: 0.65rem 0 !important;
+            padding: 0.7rem 0 !important;
           }
           .tec-quicklinks-desc {
             display: none !important;
           }
           .tec-quicklinks-grid {
             flex-wrap: wrap !important;
-            gap: 0.35rem !important;
+            gap: 0.4rem !important;
             justify-content: flex-start !important;
           }
           .tec-quicklink-btn {
             font-size: 0.76rem !important;
-            padding: 0.35rem 0.65rem !important;
-            min-height: 36px !important;
+            padding: 0.45rem 0.72rem !important;
+            min-height: 40px !important;
           }
 
           .tec-hero-pill-text-desktop {
@@ -1211,55 +1220,60 @@ export default function HomePage() {
             display: none !important;
           }
 
-          /* Dynamic mobile hero: balanced height to keep full page structure compact & accessible */
+          /* Full-bleed mobile hero: entire campus background visible behind content, zero dark cutoff */
           .tec-homepage-fullwidth-hero {
             position: relative !important;
             height: auto !important;
-            min-height: clamp(520px, 86vh, 640px) !important;
+            min-height: clamp(500px, 76svh, 620px) !important;
             display: flex !important;
             flex-direction: column !important;
             justify-content: center !important;
             padding: 0 !important;
             margin: 0 !important;
-            overflow: hidden !important;
+            background: #071933 !important;
+            overflow: clip !important;
           }
 
-          /* Sharp primary campus panorama: starts zoomed in on the white college building, then smoothly pulls back to reveal the full campus */
+          /* Full-background campus panorama on mobile: starts zoomed into main white building and smoothly zooms out */
           .tec-hero-panorama-img {
             position: absolute !important;
             inset: 0 !important;
             width: 100% !important;
             height: 100% !important;
+            max-height: none !important;
             object-fit: cover !important;
-            object-position: 38% 35% !important;
+            object-position: 42% 36% !important;
+            display: block !important;
             z-index: 1 !important;
-            transform-origin: 38% 45% !important;
-            transform: scale(1.28) translate3d(0, 0, 0) !important;
+            filter: contrast(1.06) saturate(1.06) brightness(1.02) !important;
+            transform-origin: 42% 38% !important;
+            transform: scale(1.68) translate3d(0, 0, 0) !important;
             will-change: transform;
-            transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1) !important;
+            transition: transform 2s cubic-bezier(0.22, 1, 0.36, 1) !important;
+            -webkit-mask-image: none !important;
+            mask-image: none !important;
           }
 
           .campus-revealed .tec-hero-panorama-img {
             transform: scale(1.0) translate3d(0, 0, 0) !important;
           }
 
-          /* Seamless gradient overlay ensuring text contrast without obscuring the campus architecture */
+          /* Translucent scrim across entire hero so the whole college campus stays visible underneath */
           .tec-hero-gradient-overlay {
             position: absolute !important;
             inset: 0 !important;
             z-index: 2 !important;
             pointer-events: none !important;
             background: linear-gradient(180deg, 
-              rgba(5, 29, 59, 0.85) 0%, 
-              rgba(5, 29, 59, 0.60) 42%, 
-              rgba(5, 29, 59, 0.35) 75%, 
-              rgba(5, 29, 59, 0.70) 100%) !important;
+              rgba(4, 20, 44, 0.52) 0%, 
+              rgba(4, 20, 44, 0.32) 45%, 
+              rgba(4, 20, 44, 0.64) 100%) !important;
           }
 
-          /* Mobile Accreditation Display: sleek, genuine institutional recognition strip */
+          /* Mobile Accreditation Display: sleek, compact institutional recognition strip */
           .tec-hero-badges-wrapper {
             align-items: stretch !important;
-            margin-top: 1.15rem !important;
+            margin-top: 0.25rem !important;
             width: 100% !important;
           }
 
@@ -1364,41 +1378,48 @@ export default function HomePage() {
             clear: both !important;
           }
           .tec-hero-content-wrapper {
-            padding-top: clamp(0.75rem, 2.2vh, 1.15rem) !important;
-            padding-bottom: clamp(0.75rem, 2.2vh, 1.15rem) !important;
-            padding-left: clamp(0.65rem, 3.5vw, 1rem) !important;
-            padding-right: clamp(0.65rem, 3.5vw, 1rem) !important;
+            margin-top: 0 !important;
+            padding-top: 1.35rem !important;
+            padding-bottom: 1.35rem !important;
+            padding-left: clamp(0.8rem, 3.5vw, 1.1rem) !important;
+            padding-right: clamp(0.8rem, 3.5vw, 1.1rem) !important;
+            gap: 0.9rem !important;
             box-sizing: border-box !important;
+          }
+          .hero-anim-heading,
+          .hero-anim-desc {
+            text-shadow: 0 2px 10px rgba(2, 10, 24, 0.65) !important;
           }
           .hero-anim-eyebrow {
             margin-bottom: 0.4rem !important;
             padding: 0.22rem 0.6rem !important;
           }
           .hero-anim-heading {
-            font-size: clamp(1.22rem, 5vw, 1.5rem) !important;
+            font-size: clamp(1.38rem, 1.05rem + 1.8vw, 1.7rem) !important;
             line-height: 1.18 !important;
-            margin-bottom: 0.4rem !important;
+            margin-bottom: 0.45rem !important;
           }
           .hero-anim-desc {
-            font-size: clamp(0.76rem, 2.6vw, 0.84rem) !important;
-            line-height: 1.38 !important;
-            margin-bottom: 0.7rem !important;
+            font-size: clamp(0.82rem, 0.78rem + 0.25vw, 0.9rem) !important;
+            line-height: 1.45 !important;
+            margin-bottom: 0.85rem !important;
             max-width: 480px !important;
           }
           .hero-anim-actions {
             display: flex !important;
             flex-direction: row !important;
             flex-wrap: wrap !important;
-            gap: 0.45rem !important;
+            gap: 0.5rem !important;
             width: 100% !important;
           }
           .tec-btn-primary, .tec-btn-secondary {
-            flex: 1 1 135px !important;
+            flex: 1 1 165px !important;
             justify-content: center !important;
-            padding: 0.5rem 0.75rem !important;
-            font-size: 0.8rem !important;
-            min-height: 38px !important;
-            border-radius: 7px !important;
+            white-space: nowrap !important;
+            padding: 0.55rem 0.85rem !important;
+            font-size: 0.82rem !important;
+            min-height: 44px !important;
+            border-radius: 8px !important;
           }
         }
 

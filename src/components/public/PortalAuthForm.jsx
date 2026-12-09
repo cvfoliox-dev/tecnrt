@@ -170,6 +170,7 @@ export default function PortalAuthForm({
           <input
             id={`portal-username-${role}`}
             type="text"
+            autoComplete={role === 'student' ? 'username' : 'email'}
             className="form-input tec-light-input"
             required
             value={username}
@@ -212,6 +213,7 @@ export default function PortalAuthForm({
           <input
             id={`portal-password-${role}`}
             type="password"
+            autoComplete="current-password"
             className="form-input tec-light-input"
             required
             value={password}
@@ -349,6 +351,8 @@ export default function PortalAuthForm({
           background: #ffffff !important;
           color: #0f172a !important;
           border-radius: 8px !important;
+          font-size: max(16px, 0.92rem) !important;
+          min-height: 44px;
           transition: border-color 0.15s ease, box-shadow 0.15s ease;
         }
         .tec-light-input:focus {
@@ -376,7 +380,8 @@ export default function PortalAuthForm({
           align-items: center;
           justify-content: center;
           gap: 0.4rem;
-          padding: 0.6rem 1.15rem;
+          padding: 0.65rem 1.15rem;
+          min-height: 44px;
           border-radius: 8px;
           border: 1px solid #cbd5e1;
           background: #ffffff;
@@ -396,6 +401,7 @@ export default function PortalAuthForm({
           justify-content: center;
           gap: 0.45rem;
           padding: 0.65rem 1.45rem;
+          min-height: 44px;
           border-radius: 8px;
           border: 1.5px solid #0e2154;
           background: #0e2154;

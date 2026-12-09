@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   Building2, 
   Users, 
@@ -50,81 +51,22 @@ export default function AdministrationPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>Administration</span>
-          </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Institutional Governance & Administration
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            Democratic, autonomous, and transparent administrative framework aligned with UGC, AICTE, and JNTUK guidelines.
-          </p>
+    <InstitutionalLayout
+      breadcrumb="Administration"
+      title="Institutional Governance & Administration"
+      subtitle="Democratic, autonomous, and transparent administrative framework aligned with UGC, AICTE, and JNTUK guidelines."
+      sidebarTitle="Governance Submenus"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>GOVERNING BODY MINUTES</div>
+          <a href="/college_assets/docs/GB 2025-26 1 & 2.pdf" target="_blank" rel="noreferrer" style={{ fontSize: '0.85rem', fontWeight: 800, color: '#2563eb', display: 'inline-flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.4rem', textDecoration: 'none' }}>
+            <Download size={14} /> Download Minutes PDF
+          </a>
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="admin-layout-grid">
-          {/* Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              Governance Submenus
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>GOVERNING BODY MINUTES</div>
-              <a href="/college_assets/docs/GB 2025-26 1 & 2.pdf" target="_blank" rel="noreferrer" style={{ fontSize: '0.85rem', fontWeight: 800, color: '#2563eb', display: 'inline-flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.4rem', textDecoration: 'none' }}>
-                <Download size={14} /> Download Minutes PDF
-              </a>
-            </div>
-          </aside>
-
-          {/* Main Content Area */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+    >
             {/* 1. Governing Body */}
             {currentSection === 'governing' && (
               <div>
@@ -234,7 +176,7 @@ export default function AdministrationPages() {
                   In accordance with the Right to Information Act 2005 (Section 4(1)(b)) and AICTE/UGC guidelines, Tirumala Engineering College has designated statutory public information officers to facilitate public scrutiny and transparency.
                 </p>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', marginBottom: '2rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.25rem', marginBottom: '2rem' }}>
                   <div style={{ padding: '1.5rem', background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
                     <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1.1rem', marginBottom: '0.3rem' }}>
                       First Appellate Authority (FAA)
@@ -280,7 +222,7 @@ export default function AdministrationPages() {
                   </h2>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.25rem' }}>
                   {committeesList.map((c, i) => (
                     <div key={i} style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem', background: '#ffffff', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                       <div>
@@ -402,15 +344,6 @@ export default function AdministrationPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .admin-layout-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }

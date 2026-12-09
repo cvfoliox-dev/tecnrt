@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "responsive-craft": {
+      "commit": "4863701762d243d0517b38cb36473b9a70861b72",
+      "computedHash": "4be387da5577bc86e5aac475a8d192dcc24968a61cc1a1d73f7ae3f056ce6f0f",
+      "skillPath": "SKILL.md",
+      "source": "kylezantos/responsive-craft",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

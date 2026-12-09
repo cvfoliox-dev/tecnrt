@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   Award, 
   ShieldCheck, 
@@ -35,124 +36,60 @@ export default function IQACPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '2.5rem 1.5rem 2rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1.75rem' }}>
-          
-          {/* Left Column: Title & Subtitle */}
-          <div style={{ flex: '1 1 520px', maxWidth: '700px' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-              <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-              <span>/</span>
-              <span>IQAC & Accreditation</span>
-            </div>
-            <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2rem, 3.5vw, 2.6rem)', fontWeight: 900, color: '#ffffff', margin: '0 0 0.5rem 0', lineHeight: 1.2 }}>
-              Internal Quality Assurance Cell (IQAC)
-            </h1>
-            <p style={{ color: '#cbd5e1', fontSize: '1rem', lineHeight: 1.6, margin: 0 }}>
-              Upholding NAAC 'A+' Grade, NBA Accreditation, Autonomous Rigor, and Academic Quality.
-            </p>
+    <InstitutionalLayout
+      breadcrumb="IQAC & Accreditation"
+      title="Internal Quality Assurance Cell (IQAC)"
+      subtitle="Upholding NAAC 'A+' Grade, NBA Accreditation, Autonomous Rigor, and Academic Quality."
+      heroRight={
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.08)',
+            border: '1px solid rgba(251, 191, 36, 0.45)',
+            borderRadius: '14px',
+            padding: '1rem 1.25rem',
+            backdropFilter: 'blur(10px)',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '1rem',
+            maxWidth: '440px',
+            boxShadow: '0 8px 24px rgba(0, 0, 0, 0.25)',
+            boxSizing: 'border-box',
+          }}
+        >
+          <div style={{ position: 'relative', width: '76px', height: '76px', borderRadius: '12px', overflow: 'hidden', border: '2px solid #fbbf24', flexShrink: 0, backgroundColor: '#0e2154' }}>
+            <img
+              src="/sathish.png"
+              alt="Dr. Kuppani Sathish - IQAC Coordinator"
+              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            />
           </div>
-
-          {/* Right Column: Coordinator Profile Card */}
-          <div 
-            style={{
-              background: 'rgba(255, 255, 255, 0.08)',
-              border: '1px solid rgba(251, 191, 36, 0.45)',
-              borderRadius: '14px',
-              padding: '1.25rem 1.5rem',
-              backdropFilter: 'blur(10px)',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '1.25rem',
-              maxWidth: '460px',
-              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.25)',
-              boxSizing: 'border-box'
-            }}
-          >
-            <div style={{ position: 'relative', width: '84px', height: '84px', borderRadius: '12px', overflow: 'hidden', border: '2px solid #fbbf24', flexShrink: 0, backgroundColor: '#0e2154' }}>
-              <img 
-                src="/sathish.png" 
-                alt="Dr. Kuppani Sathish - IQAC Coordinator" 
-                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              />
+          <div style={{ minWidth: 0 }}>
+            <div style={{ fontSize: '0.7rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#fbbf24' }}>
+              IQAC Coordinator
             </div>
-            <div>
-              <div style={{ fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#fbbf24' }}>
-                IQAC Coordinator
-              </div>
-              <div style={{ fontSize: '1.15rem', fontWeight: 900, color: '#ffffff', margin: '0.15rem 0 0.25rem 0' }}>
-                Dr. Kuppani Sathish
-              </div>
-              <div style={{ fontSize: '0.8rem', color: '#e2e8f0', fontWeight: 600, lineHeight: 1.35 }}>
-                B.Tech., M.Tech., Ph.D. | MIE | Senior Member, IEEE
-              </div>
-              <div style={{ fontSize: '0.74rem', color: '#93c5fd', marginTop: '0.3rem' }}>
-                Department of Computer Science & Engineering
-              </div>
+            <div style={{ fontSize: 'clamp(1rem, 2.2vw, 1.15rem)', fontWeight: 900, color: '#ffffff', margin: '0.12rem 0 0.2rem' }}>
+              Dr. Kuppani Sathish
+            </div>
+            <div style={{ fontSize: '0.78rem', color: '#e2e8f0', fontWeight: 600, lineHeight: 1.35 }}>
+              B.Tech., M.Tech., Ph.D. | MIE | Senior Member, IEEE
+            </div>
+            <div style={{ fontSize: '0.72rem', color: '#93c5fd', marginTop: '0.25rem' }}>
+              Department of Computer Science &amp; Engineering
             </div>
           </div>
-
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="iqac-layout-grid">
-          {/* Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              IQAC Submenus
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#eff6ff', borderRadius: '10px', textAlign: 'center', border: '1px solid #bfdbfe' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#1e40af' }}>NAAC ACCREDITATION</div>
-              <div style={{ fontSize: '1.3rem', fontWeight: 900, color: '#0e2154' }}>'A' GRADE</div>
-              <div style={{ fontSize: '0.7rem', color: '#10b981', fontWeight: 700, marginTop: '0.2rem' }}>Valid up to 2027</div>
-            </div>
-          </aside>
-
-          {/* Main Content */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+      sidebarTitle="IQAC Submenus"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#eff6ff', borderRadius: '10px', textAlign: 'center', border: '1px solid #bfdbfe' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#1e40af' }}>NAAC ACCREDITATION</div>
+          <div style={{ fontSize: '1.3rem', fontWeight: 900, color: '#0e2154' }}>'A' GRADE</div>
+          <div style={{ fontSize: '0.7rem', color: '#10b981', fontWeight: 700, marginTop: '0.2rem' }}>Valid up to 2027</div>
+        </div>
+      }
+    >
             {/* 1. About IQAC */}
             {currentSection === 'about' && (
               <div>
@@ -289,7 +226,7 @@ export default function IQACPages() {
                 </div>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Annual Quality Assurance Report (AQAR) 2023-2024</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Submitted to NAAC portal covering all 7 criteria</div>
@@ -299,7 +236,7 @@ export default function IQACPages() {
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Academic Audit Report (2022-2023)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>External peer committee evaluation of teaching learning</div>
@@ -365,7 +302,7 @@ export default function IQACPages() {
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>AICTE Extension of Approval (EOA 2025-2026)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Sanctioned strength of 1,350+ seats</div>
@@ -421,15 +358,6 @@ export default function IQACPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .iqac-layout-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }

@@ -47,27 +47,27 @@ export default function ContactPage() {
   );
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
+    <div className="tec-page-shell">
       {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
+      <div className="tec-page-hero">
+        <div className="tec-page-hero-inner">
+          <div className="tec-page-hero-crumb">
+            <Link to="/">Home</Link>
             <span>/</span>
             <span>Contact Us</span>
           </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Contact & Department Directory
+          <h1 className="tec-page-hero-title">
+            Contact &amp; Department Directory
           </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
+          <p className="tec-page-hero-sub">
             Reach out to our administrative, admission, academic, and department heads. EAPCET Code: <strong>TMLN</strong>.
           </p>
         </div>
       </div>
 
-      <div className="container" style={{ maxWidth: '1200px', margin: '2.5rem auto 0', padding: '0 1.5rem' }}>
+      <div className="tec-page-body">
         {/* Top 3 Quick Info Cards */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', marginBottom: '3rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.25rem', marginBottom: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
           <div style={{ background: '#ffffff', padding: '1.75rem', borderRadius: '14px', border: '1px solid #e2e8f0', boxShadow: '0 4px 15px rgba(0,0,0,0.03)' }}>
             <div style={{ width: '44px', height: '44px', borderRadius: '10px', background: 'rgba(37, 99, 235, 0.1)', color: '#2563eb', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
               <MapPin size={22} />
@@ -130,10 +130,10 @@ export default function ContactPage() {
         </div>
 
         {/* Master Contact Directory Table */}
-        <div style={{ background: '#ffffff', borderRadius: '16px', padding: '2.5rem', border: '1px solid #e2e8f0', boxShadow: '0 4px 20px rgba(0,0,0,0.03)', marginBottom: '3rem' }}>
+        <div className="tec-subpage-content" style={{ marginBottom: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1.5rem' }}>
-            <div>
-              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.8rem', fontWeight: 800, color: '#0e2154', margin: 0 }}>
+            <div style={{ minWidth: 'min(240px, 100%)', flex: '1 1 280px' }}>
+              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: 'var(--text-sub-title)', fontWeight: 800, color: '#0e2154', margin: 0 }}>
                 Comprehensive Institutional Directory
               </h2>
               <p style={{ color: '#64748b', fontSize: '0.9rem', margin: '0.2rem 0 0' }}>
@@ -142,14 +142,15 @@ export default function ContactPage() {
             </div>
 
             {/* Directory Search */}
-            <div style={{ position: 'relative', width: '280px' }}>
+            <div style={{ position: 'relative', width: 'min(100%, 300px)' }}>
               <Search size={16} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: '#94a3b8' }} />
               <input 
                 type="text"
+                aria-label="Search institutional directory"
                 placeholder="Search department, name, phone..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                style={{ width: '100%', padding: '0.55rem 0.85rem 0.55rem 2.25rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
+                style={{ width: '100%', minHeight: '44px', padding: '0.55rem 0.85rem 0.55rem 2.25rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: 'max(16px, 0.9rem)' }}
               />
             </div>
           </div>
@@ -179,15 +180,15 @@ export default function ContactPage() {
         </div>
 
         {/* Contact Enquiry Form */}
-        <div style={{ background: '#ffffff', borderRadius: '16px', padding: '2.5rem', border: '1px solid #e2e8f0', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-          <h3 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#0e2154', marginBottom: '0.5rem' }}>
+        <div className="tec-subpage-content">
+          <h3 style={{ fontSize: 'var(--text-sub-title)', fontWeight: 800, color: '#0e2154', marginBottom: '0.5rem' }}>
             Send an Enquiry to Administrative Office
           </h3>
           <p style={{ color: '#64748b', fontSize: '0.9rem', marginBottom: '1.5rem' }}>
             Fill out the form below and our counseling and administrative team will respond within 24 hours.
           </p>
 
-          <form onSubmit={handleSendMessage} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.25rem' }}>
+          <form onSubmit={handleSendMessage} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.25rem' }}>
             <div>
               <label htmlFor="contact-name" style={{ display: 'block', fontSize: '0.85rem', fontWeight: 700, color: '#334155', marginBottom: '0.3rem' }}>
                 Your Name *
@@ -199,7 +200,8 @@ export default function ContactPage() {
                 placeholder="Full Name"
                 value={formState.name}
                 onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                style={{ width: '100%', padding: '0.65rem 0.85rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.9rem' }}
+                className="form-input"
+                style={{ fontSize: 'max(16px, 0.95rem)' }}
               />
             </div>
 
@@ -214,7 +216,8 @@ export default function ContactPage() {
                 placeholder="name@example.com"
                 value={formState.email}
                 onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                style={{ width: '100%', padding: '0.65rem 0.85rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.9rem' }}
+                className="form-input"
+                style={{ fontSize: 'max(16px, 0.95rem)' }}
               />
             </div>
 
@@ -229,7 +232,8 @@ export default function ContactPage() {
                 placeholder="10-digit mobile number"
                 value={formState.phone}
                 onChange={(e) => setFormState({ ...formState, phone: e.target.value })}
-                style={{ width: '100%', padding: '0.65rem 0.85rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.9rem' }}
+                className="form-input"
+                style={{ fontSize: 'max(16px, 0.95rem)' }}
               />
             </div>
 
@@ -241,7 +245,8 @@ export default function ContactPage() {
                 id="contact-subject"
                 value={formState.subject}
                 onChange={(e) => setFormState({ ...formState, subject: e.target.value })}
-                style={{ width: '100%', padding: '0.65rem 0.85rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.9rem' }}
+                className="form-select"
+                style={{ fontSize: 'max(16px, 0.95rem)' }}
               >
                 <option value="Admissions Enquiry">B.Tech Admissions 2026</option>
                 <option value="Category-B Management Quota">Category-B / NRI Quota</option>
@@ -262,7 +267,8 @@ export default function ContactPage() {
                 placeholder="Write your message or inquiry here..."
                 value={formState.message}
                 onChange={(e) => setFormState({ ...formState, message: e.target.value })}
-                style={{ width: '100%', padding: '0.75rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.9rem', resize: 'vertical' }}
+                className="form-textarea"
+                style={{ fontSize: 'max(16px, 0.95rem)', resize: 'vertical' }}
               />
             </div>
 

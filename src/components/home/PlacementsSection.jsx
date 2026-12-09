@@ -122,7 +122,8 @@ export default function PlacementsSection() {
         backgroundColor: '#0a1d37',
         borderTop: '1px solid #142847',
         color: '#ffffff',
-        overflow: 'hidden'
+        overflowX: 'clip',
+        scrollMarginTop: 'var(--tec-sticky-offset)'
       }}
       aria-label="Campus Placements Statistics and Drives"
     >
@@ -201,7 +202,7 @@ export default function PlacementsSection() {
           <h2
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(1.85rem, 3.4vw, 2.5rem)',
+              fontSize: 'var(--text-section-title)',
               fontWeight: 800,
               color: '#ffffff',
               letterSpacing: '-0.02em',
@@ -656,8 +657,9 @@ export default function PlacementsSection() {
           background-color: #f59e0b;
           color: #071739;
           font-weight: 800;
-          font-size: 0.82rem;
-          padding: 0.65rem 0.85rem;
+          font-size: 0.84rem;
+          padding: 0.7rem 0.9rem;
+          min-height: 44px;
           border-radius: 8px;
           text-decoration: none;
           box-shadow: 0 3px 12px rgba(245, 158, 11, 0.25);

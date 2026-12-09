@@ -55,10 +55,11 @@ export default function LoginModal() {
             color: '#0e2154',
             borderBottom: '1px solid #e2e8f0',
             borderTop: '4px solid #d97706',
-            padding: '1.1rem 1.4rem',
+            padding: '1rem 1.25rem',
+            gap: '0.75rem',
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', minWidth: 0, flex: 1 }}>
             <div
               style={{
                 width: '46px',
@@ -89,15 +90,16 @@ export default function LoginModal() {
                 />
               )}
             </div>
-            <div>
+            <div style={{ minWidth: 0, flex: 1 }}>
               <h3
                 id="login-modal-title"
                 style={{
                   fontFamily: 'var(--font-heading)',
-                  fontSize: '1.08rem',
+                  fontSize: 'clamp(0.95rem, 3.6vw, 1.08rem)',
                   fontWeight: 800,
                   color: '#0e2154',
                   margin: 0,
+                  lineHeight: 1.2,
                 }}
               >
                 {activeRole === 'hod' ? 'HOD Portal Authentication' : 'Student Portal Authentication'}
@@ -131,12 +133,13 @@ export default function LoginModal() {
               border: '1px solid #e2e8f0',
               color: '#475569',
               cursor: 'pointer',
-              width: '34px',
-              height: '34px',
+              width: '40px',
+              height: '40px',
               borderRadius: '8px',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
+              flexShrink: 0,
               transition: 'background 0.15s ease, color 0.15s ease',
             }}
             onMouseEnter={(e) => {

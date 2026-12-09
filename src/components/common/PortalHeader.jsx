@@ -74,9 +74,9 @@ export default function PortalHeader() {
       )}
 
       {/* Main Header Bar */}
-      <div className="container-wide" style={{ padding: '0.85rem 1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem' }}>
+      <div className="container-wide" style={{ padding: '0.75rem clamp(0.85rem, 2.5vw, 1.5rem)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
         {/* Left: Branding & Role */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', minWidth: 0 }}>
           <div style={{ 
             width: '40px', 
             height: '40px', 
@@ -105,13 +105,15 @@ export default function PortalHeader() {
         </div>
 
         {/* Right: User Information & Actions */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '0.55rem' }}>
           {/* Notifications Dropdown Toggle */}
           <div style={{ position: 'relative' }}>
             <button 
+              type="button"
               onClick={() => setShowNotifMenu(!showNotifMenu)}
-              style={{ background: '#f1f5f9', border: '1px solid #e2e8f0', width: '38px', height: '38px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#475569', position: 'relative' }}
+              style={{ background: '#f1f5f9', border: '1px solid #e2e8f0', width: '40px', height: '40px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#475569', position: 'relative' }}
               title="Notifications"
+              aria-label="Toggle system notifications"
             >
               <Bell size={18} />
               <span style={{ position: 'absolute', top: '-2px', right: '-2px', width: '10px', height: '10px', borderRadius: '50%', background: '#ef4444', border: '2px solid #ffffff' }}></span>
@@ -122,7 +124,7 @@ export default function PortalHeader() {
                 position: 'absolute', 
                 right: 0, 
                 top: '46px', 
-                width: '320px', 
+                width: 'min(320px, calc(100vw - 2rem))', 
                 background: '#ffffff', 
                 borderRadius: '12px', 
                 boxShadow: 'var(--shadow-xl)', 

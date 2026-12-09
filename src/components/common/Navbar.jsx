@@ -282,20 +282,20 @@ export default function Navbar() {
               <div 
                 className="tec-brand-subtitle"
                 style={{ 
-                  fontSize: 'clamp(0.6rem, 1.1vw, 0.72rem)', 
+                  fontSize: 'clamp(0.56rem, 1.1vw, 0.72rem)', 
                   color: '#64748b', 
                   fontWeight: 700, 
                   display: 'flex', 
                   alignItems: 'center', 
-                  gap: '0.35rem', 
+                  gap: '0.32rem', 
                   marginTop: '0.12rem',
                   whiteSpace: 'nowrap'
                 }}
               >
                 <span style={{ color: '#d97706' }}>NARASARAOPET</span>
-                <span>•</span>
+                <span aria-hidden="true">•</span>
                 <span className="tec-estd-tag">ESTD. 2008</span>
-                <span className="tec-estd-tag">•</span>
+                <span className="tec-estd-tag" aria-hidden="true">•</span>
                 <span style={{ color: '#15803d' }}>AUTONOMOUS</span>
               </div>
             </div>
@@ -706,7 +706,7 @@ export default function Navbar() {
             </span>
             <button 
               onClick={() => setMobileMenuOpen(false)}
-              style={{ background: 'none', border: 'none', padding: '0.25rem', color: '#64748b', cursor: 'pointer', display: 'flex' }}
+              style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '8px', minWidth: '40px', minHeight: '40px', color: '#475569', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
               aria-label="Close menu"
             >
               <X size={20} />
@@ -927,7 +927,7 @@ export default function Navbar() {
             min-width: 0 !important;
             flex: 1 1 auto !important;
             overflow: hidden !important;
-            gap: 0.45rem !important;
+            gap: 0.4rem !important;
           }
           .tec-brand-crest {
             width: 34px !important;
@@ -935,19 +935,17 @@ export default function Navbar() {
             flex-shrink: 0 !important;
           }
           .tec-brand-title {
-            font-size: clamp(0.72rem, 3.2vw, 0.92rem) !important;
+            font-size: clamp(0.68rem, 2.5vw, 0.9rem) !important;
             line-height: 1.15 !important;
             white-space: normal !important;
-            overflow: hidden !important;
-            text-overflow: ellipsis !important;
           }
           .tec-brand-subtitle {
-            font-size: clamp(0.47rem, 1.85vw, 0.62rem) !important;
-            margin-top: 0.1rem !important;
-            white-space: nowrap !important;
-            overflow: hidden !important;
-            text-overflow: ellipsis !important;
-            gap: 0.18rem !important;
+            font-size: clamp(0.48rem, 1.45vw, 0.6rem) !important;
+            margin-top: 0.12rem !important;
+            white-space: normal !important;
+            flex-wrap: wrap !important;
+            line-height: 1.2 !important;
+            gap: 0.15rem 0.22rem !important;
             max-width: 100% !important;
           }
           .tec-header-logos-desktop {
@@ -1008,9 +1006,13 @@ export default function Navbar() {
           }
           .student-login-btn,
           .tec-login-btn {
-            padding: 0.3rem 0.44rem !important;
-            min-height: 34px !important;
-            font-size: 0.69rem !important;
+            padding: 0.34rem 0.46rem !important;
+            min-height: 38px !important;
+            font-size: 0.67rem !important;
+          }
+          .mobile-nav-toggle {
+            min-width: 40px !important;
+            min-height: 40px !important;
           }
         }
 
@@ -1018,23 +1020,23 @@ export default function Navbar() {
           .tec-estd-tag { display: none !important; }
           .student-login-btn,
           .tec-login-btn {
-            padding: 0.28rem 0.42rem !important;
-            min-height: 34px !important;
-            font-size: 0.66rem !important;
+            padding: 0.3rem 0.38rem !important;
+            min-height: 36px !important;
+            font-size: 0.63rem !important;
           }
           .mobile-nav-toggle {
-            min-width: 36px !important;
-            min-height: 36px !important;
+            min-width: 38px !important;
+            min-height: 38px !important;
           }
           .tec-brand-crest {
-            width: 30px !important;
-            height: 30px !important;
+            width: 28px !important;
+            height: 28px !important;
           }
           .tec-brand-title {
-            font-size: 0.72rem !important;
+            font-size: 0.64rem !important;
           }
           .tec-brand-subtitle {
-            font-size: 0.52rem !important;
+            font-size: 0.43rem !important;
           }
         }
 
@@ -1058,6 +1060,7 @@ export default function Navbar() {
           right: 0;
           width: min(340px, 86vw);
           height: 100vh;
+          height: 100dvh;
           background: #ffffff;
           z-index: 999;
           box-shadow: -4px 0 25px rgba(0, 0, 0, 0.18);
@@ -1066,6 +1069,7 @@ export default function Navbar() {
           pointer-events: none;
           transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.24s;
           overflow-y: auto;
+          overscroll-behavior: contain;
           -webkit-overflow-scrolling: touch;
         }
 
@@ -1076,7 +1080,7 @@ export default function Navbar() {
         }
 
         .tec-mobile-drawer-content {
-          padding: 1.25rem 1rem 2rem 1rem;
+          padding: calc(1.1rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right)) calc(1.75rem + env(safe-area-inset-bottom)) 1rem;
           display: flex;
           flex-direction: column;
           min-height: 100%;

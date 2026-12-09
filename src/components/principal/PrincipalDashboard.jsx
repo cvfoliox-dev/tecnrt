@@ -38,30 +38,32 @@ export default function PrincipalDashboard() {
   ];
 
   return (
-    <div style={{ minHeight: '100vh', background: 'var(--color-bg-main)', display: 'flex', flexDirection: 'column' }}>
+    <div className="tec-portal-shell" style={{ background: 'var(--color-bg-main)', display: 'flex', flexDirection: 'column' }}>
       <PortalHeader />
 
-      <div className="container-wide" style={{ padding: '1.5rem', flex: 1, display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+      <div className="container-wide tec-portal-body" style={{ padding: 'clamp(0.85rem, 2.5vw, 1.5rem)', flex: 1, display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
         
         {/* Left Sidebar Navigation */}
-        <aside style={{ width: '270px', background: '#ffffff', borderRadius: '16px', border: '1px solid #e2e8f0', padding: '0.75rem', flexShrink: 0, position: 'sticky', top: '100px' }} className="portal-sidebar">
+        <aside style={{ width: '270px', background: '#ffffff', borderRadius: '16px', border: '1px solid #e2e8f0', padding: '0.75rem', flexShrink: 0, position: 'sticky', top: '96px', alignSelf: 'start' }} className="portal-sidebar">
           <div style={{ fontSize: '0.72rem', fontWeight: 700, textTransform: 'uppercase', color: '#94a3b8', letterSpacing: '0.05em', padding: '0.5rem 0.75rem 0.25rem' }}>
             Principal Executive
           </div>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem', marginTop: '0.25rem' }}>
+          <div className="portal-sidebar-nav" style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem', marginTop: '0.25rem' }}>
             {navItems.map(item => {
               const Icon = item.icon;
               const isActive = activeTab === item.id;
               return (
                 <button
                   key={item.id}
+                  type="button"
                   onClick={() => setActiveTab(item.id)}
                   style={{
                     display: 'flex',
                     alignItems: 'center',
-                    gap: '0.75rem',
-                    padding: '0.65rem 0.85rem',
+                    gap: '0.7rem',
+                    padding: '0.68rem 0.85rem',
+                    minHeight: '42px',
                     borderRadius: '8px',
                     fontSize: '0.85rem',
                     fontWeight: isActive ? 700 : 500,
@@ -74,7 +76,7 @@ export default function PrincipalDashboard() {
                     transition: 'all 0.15s ease'
                   }}
                 >
-                  <Icon size={17} style={{ color: isActive ? '#d97706' : '#64748b' }} />
+                  <Icon size={17} style={{ color: isActive ? '#d97706' : '#64748b', flexShrink: 0 }} />
                   <span>{item.label}</span>
                 </button>
               );
@@ -97,9 +99,16 @@ export default function PrincipalDashboard() {
       </div>
 
       <style>{`
+        .tec-portal-shell {
+          min-height: 100vh;
+          min-height: 100svh;
+        }
         @media (max-width: 900px) {
           .portal-sidebar { width: 100% !important; position: static !important; }
-          .container-wide { flex-direction: column !important; }
+          .tec-portal-body { flex-direction: column !important; }
+          .tec-portal-body > main { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
+          .portal-sidebar-nav { flex-direction: row !important; flex-wrap: nowrap !important; overflow-x: auto !important; gap: 0.45rem !important; padding-bottom: 0.25rem; }
+          .portal-sidebar-nav button { width: auto !important; white-space: nowrap !important; flex-shrink: 0 !important; border: 1px solid #e2e8f0 !important; }
         }
       `}</style>
     </div>

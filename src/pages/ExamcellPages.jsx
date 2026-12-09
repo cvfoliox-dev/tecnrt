@@ -1,5 +1,6 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   FileCheck2, 
   Calendar, 
@@ -34,89 +35,30 @@ export default function ExamcellPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>Examination Cell</span>
+    <InstitutionalLayout
+      breadcrumb="Examination Cell"
+      title="Examination Cell (Autonomous)"
+      subtitle="Confidential evaluation, continuous assessments, and autonomous examination administration."
+      sidebarTitle="Examcell Menu"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#eff6ff', borderRadius: '10px', border: '1px solid #bfdbfe' }}>
+          <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1e40af', marginBottom: '0.3rem' }}>
+            Controller of Exams (CE):
           </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Examination Cell (Autonomous)
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            Confidential evaluation, continuous assessments, and autonomous examination administration.
-          </p>
+          <div style={{ fontSize: '1rem', fontWeight: 900, color: '#0e2154' }}>
+            9121214725
+          </div>
+          <div style={{ fontSize: '0.84rem', fontWeight: 700, color: '#2563eb' }}>
+            9705518818
+          </div>
+          <div style={{ fontSize: '0.74rem', color: '#64748b', marginTop: '0.35rem' }}>
+            tec-ce@tecnrt.org
+          </div>
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="exam-layout-grid">
-          {/* Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              Examcell Menu
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1.25rem', background: '#eff6ff', borderRadius: '12px', border: '1px solid #bfdbfe' }}>
-              <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1e40af', marginBottom: '0.4rem' }}>
-                Controller of Exams (CE):
-              </div>
-              <div style={{ fontSize: '1rem', fontWeight: 900, color: '#0e2154' }}>
-                9121214725
-              </div>
-              <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#2563eb' }}>
-                9705518818
-              </div>
-              <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.4rem' }}>
-                tec-ce@tecnrt.org
-              </div>
-            </div>
-          </aside>
-
-          {/* Main Content */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+    >
             {/* 1. Notifications */}
             {currentSection === 'notifications' && (
               <div>
@@ -130,7 +72,7 @@ export default function ExamcellPages() {
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                   {examNotices.map((n, i) => (
                     <div key={i} style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem' }}>
-                      <div style={{ flex: 1, minWidth: '280px' }}>
+                      <div style={{ flex: 1, minWidth: 'min(260px, 100%)' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.35rem' }}>
                           <span style={{ background: '#eff6ff', color: '#1e40af', fontWeight: 800, fontSize: '0.75rem', padding: '0.2rem 0.5rem', borderRadius: '4px' }}>
                             {n.type}
@@ -170,10 +112,10 @@ export default function ExamcellPages() {
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>JNTUK Annual Examination Calendar 2025-26</div>
-                      <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Complete university timeline for UG & PG semester exams</div>
+                      <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Complete university timeline for UG &amp; PG semester exams</div>
                     </div>
                     <a href="/college_assets/docs/Academic Calendar.pdf" target="_blank" rel="noreferrer" className="btn btn-primary btn-sm">
                       <Download size={14} /> Download PDF
@@ -236,15 +178,6 @@ export default function ExamcellPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .exam-layout-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }

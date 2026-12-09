@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   Library, 
   Home, 
@@ -14,7 +15,8 @@ import {
   Download,
   Calendar,
   Phone,
-  Mail
+  Mail,
+  CheckCircle2
 } from 'lucide-react';
 
 export default function AmenitiesPages() {
@@ -48,80 +50,21 @@ export default function AmenitiesPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>Campus Amenities</span>
-          </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Campus Amenities & Student Life
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            A 16-acre campus supporting classroom learning, laboratory work, hostel living, and student activities.
-          </p>
+    <InstitutionalLayout
+      breadcrumb="Campus Amenities"
+      title="Campus Amenities & Student Life"
+      subtitle="A 16-acre campus supporting classroom learning, laboratory work, hostel living, and student activities."
+      sidebarTitle="Amenities Submenu"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>CAMPUS AREA</div>
+          <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#0e2154' }}>16 Acres</div>
+          <div style={{ fontSize: '0.7rem', color: '#16a34a', fontWeight: 700, marginTop: '0.2rem' }}>Lush Green Vista</div>
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="amenities-layout-grid">
-          {/* Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              Amenities Submenu
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>CAMPUS AREA</div>
-              <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#0e2154' }}>16 Acres</div>
-              <div style={{ fontSize: '0.7rem', color: '#16a34a', fontWeight: 700, marginTop: '0.2rem' }}>Lush Green Vista</div>
-            </div>
-          </aside>
-
-          {/* Main Content Area */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+    >
             {/* 1. Library */}
             {currentSection === 'library' && (
               <div>
@@ -294,9 +237,9 @@ export default function AmenitiesPages() {
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
-                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Comprehensive Lab Maintenance & Asset Register</div>
+                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Comprehensive Lab Maintenance &amp; Asset Register</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Complete list of calibrated machines, test benches, and software licenses</div>
                     </div>
                     <a href="/college_assets/docs/ALL LAB MAINTENANCE.pdf" target="_blank" rel="noreferrer" className="btn btn-primary btn-sm">
@@ -304,9 +247,9 @@ export default function AmenitiesPages() {
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
-                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Central Server Room & Network Core</div>
+                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Central Server Room &amp; Network Core</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Blade servers, firewall security, and 1 Gbps high-speed leased line internet</div>
                     </div>
                     <a href="/college_assets/docs/SERVER-ROOM.pdf" target="_blank" rel="noreferrer" className="btn btn-outline-primary btn-sm">
@@ -458,15 +401,6 @@ export default function AmenitiesPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .amenities-layout-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }

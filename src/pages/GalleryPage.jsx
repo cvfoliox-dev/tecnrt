@@ -43,40 +43,42 @@ export default function GalleryPage() {
     : galleryItems.filter(item => item.category === activeCategory);
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
+    <div className="tec-page-shell">
       {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
+      <div className="tec-page-hero">
+        <div className="tec-page-hero-inner">
+          <div className="tec-page-hero-crumb">
+            <Link to="/">Home</Link>
             <span>/</span>
             <span>Gallery</span>
           </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Campus Life & Events Photo Gallery
+          <h1 className="tec-page-hero-title">
+            Campus Life &amp; Events Photo Gallery
           </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
+          <p className="tec-page-hero-sub">
             Visual milestones celebrating academic honors, campus events, accreditations, and placement success.
           </p>
         </div>
       </div>
 
-      <div className="container" style={{ maxWidth: '1200px', margin: '2.5rem auto 0', padding: '0 1.5rem' }}>
+      <div className="tec-page-body">
         {/* Category Filters */}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '2.5rem', justifyContent: 'center' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '2rem', justifyContent: 'center' }}>
           {categories.map((c) => (
             <button
               key={c.id}
+              type="button"
               onClick={() => setActiveCategory(c.id)}
               style={{
                 background: activeCategory === c.id ? '#0e2154' : '#ffffff',
                 color: activeCategory === c.id ? '#ffffff' : '#475569',
                 border: '1px solid',
                 borderColor: activeCategory === c.id ? '#0e2154' : '#e2e8f0',
-                padding: '0.6rem 1.25rem',
+                padding: '0.6rem 1.15rem',
+                minHeight: '42px',
                 borderRadius: '999px',
                 fontWeight: 700,
-                fontSize: '0.85rem',
+                fontSize: '0.84rem',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
                 boxShadow: activeCategory === c.id ? '0 4px 10px rgba(14,33,84,0.2)' : 'none'
@@ -88,7 +90,7 @@ export default function GalleryPage() {
         </div>
 
         {/* Image Grid */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(260px, 100%), 1fr))', gap: '1.35rem' }}>
           {filteredItems.map((item, idx) => (
             <div 
               key={idx}
@@ -134,22 +136,28 @@ export default function GalleryPage() {
 
       {/* Modal Zoom View */}
       {selectedImage && (
-        <div style={{
-          position: 'fixed',
-          inset: 0,
-          background: 'rgba(0, 0, 0, 0.85)',
-          zIndex: 9999,
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          padding: '2rem'
-        }}
-        onClick={() => setSelectedImage(null)}
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={selectedImage.title}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            background: 'rgba(0, 0, 0, 0.85)',
+            zIndex: 9999,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: '1rem'
+          }}
+          onClick={() => setSelectedImage(null)}
         >
-          <div style={{ position: 'relative', maxWidth: '850px', maxHeight: '90vh', background: '#0e2154', borderRadius: '16px', overflow: 'hidden', padding: '1rem', border: '1px solid rgba(255,255,255,0.2)' }}
+          <div style={{ position: 'relative', maxWidth: '850px', width: '100%', maxHeight: '90dvh', background: '#0e2154', borderRadius: '16px', overflow: 'hidden', padding: '1rem', border: '1px solid rgba(255,255,255,0.2)' }}
             onClick={(e) => e.stopPropagation()}
           >
             <button 
+              type="button"
+              aria-label="Close photo preview"
               onClick={() => setSelectedImage(null)}
               style={{
                 position: 'absolute',
@@ -159,8 +167,8 @@ export default function GalleryPage() {
                 border: 'none',
                 color: '#ffffff',
                 borderRadius: '50%',
-                width: '36px',
-                height: '36px',
+                width: '40px',
+                height: '40px',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -174,7 +182,7 @@ export default function GalleryPage() {
             <img 
               src={selectedImage.image} 
               alt={selectedImage.title}
-              style={{ maxWidth: '100%', maxHeight: '70vh', objectFit: 'contain', display: 'block', margin: '0 auto', borderRadius: '8px' }}
+              style={{ maxWidth: '100%', maxHeight: '70dvh', objectFit: 'contain', display: 'block', margin: '0 auto', borderRadius: '8px' }}
             />
             <div style={{ color: '#ffffff', textAlign: 'center', marginTop: '1rem', fontWeight: 800, fontSize: '1.1rem' }}>
               {selectedImage.title}

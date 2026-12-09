@@ -59,16 +59,16 @@ export default function DepartmentDetailPage() {
   };
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
+    <div className="tec-page-shell">
       {/* Header Banner */}
       <div
+        className="tec-page-hero"
         style={{
           background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)',
           color: '#ffffff',
-          padding: '2.25rem 1.5rem 1.75rem',
         }}
       >
-        <div className="container" style={{ maxWidth: '1240px', margin: '0 auto' }}>
+        <div className="tec-page-hero-inner">
           {/* Top Bar: Breadcrumb + Degree Pill (Left) & Compact HOD Card (Top-Right) */}
           <div
             className="dept-header-top-row"
@@ -82,22 +82,10 @@ export default function DepartmentDetailPage() {
             }}
           >
             <div>
-              <div
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  flexWrap: 'wrap',
-                  gap: '0.5rem',
-                  color: '#fbbf24',
-                  fontSize: '0.84rem',
-                  fontWeight: 700,
-                  textTransform: 'uppercase',
-                  marginBottom: '0.6rem',
-                }}
-              >
-                <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
+              <div className="tec-page-hero-crumb">
+                <Link to="/">Home</Link>
                 <span>/</span>
-                <Link to="/departments/cse" style={{ color: '#93c5fd', textDecoration: 'none' }}>Departments</Link>
+                <Link to="/departments/cse">Departments</Link>
                 <span>/</span>
                 <span>{deptMeta.shortName}</span>
               </div>
@@ -166,18 +154,10 @@ export default function DepartmentDetailPage() {
 
           {/* Main Department Title */}
           <div>
-            <h1
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.65rem, 3.5vw, 2.4rem)',
-                fontWeight: 900,
-                color: '#ffffff',
-                marginBottom: '0.4rem',
-              }}
-            >
+            <h1 className="tec-page-hero-title">
               Department of {deptMeta.name}
             </h1>
-            <p style={{ color: '#cbd5e1', fontSize: '0.96rem', maxWidth: '720px', margin: 0 }}>
+            <p className="tec-page-hero-sub">
               Estd. {deptMeta.established} • Intake: {deptMeta.intake} {typeof deptMeta.intake === 'number' ? 'Seats' : ''} • Official Department Information
             </p>
           </div>
@@ -203,7 +183,10 @@ export default function DepartmentDetailPage() {
                   to={`/departments/${d.code}`}
                   aria-current={isSelected ? 'page' : undefined}
                   style={{
-                    padding: '0.45rem 0.9rem',
+                    padding: '0.5rem 0.9rem',
+                    minHeight: '38px',
+                    display: 'inline-flex',
+                    alignItems: 'center',
                     borderRadius: '8px',
                     fontSize: '0.82rem',
                     fontWeight: isSelected ? 800 : 600,
@@ -224,29 +207,12 @@ export default function DepartmentDetailPage() {
       </div>
 
       {/* Main Two-Column Section Layout */}
-      <div className="container" style={{ maxWidth: '1240px', margin: '1.75rem auto 0', padding: '0 1.5rem' }}>
-        <div
-          className="dept-layout-grid"
-          style={{
-            display: 'grid',
-            gridTemplateColumns: '280px minmax(0, 1fr)',
-            gap: '1.75rem',
-            alignItems: 'start',
-          }}
-        >
+      <div className="tec-page-body">
+        <div className="tec-subpage-grid">
           {/* LEFT SIDE – DEPARTMENT SECTION NAVIGATION */}
           <aside
             aria-label={`${deptMeta.shortName} section navigation`}
-            className="dept-left-sidebar"
-            style={{
-              background: '#ffffff',
-              borderRadius: '14px',
-              border: '1px solid #e2e8f0',
-              boxShadow: '0 4px 16px rgba(15, 23, 42, 0.04)',
-              overflow: 'hidden',
-              position: 'sticky',
-              top: '88px',
-            }}
+            className="tec-subpage-sidebar"
           >
             <div
               style={{
@@ -281,14 +247,14 @@ export default function DepartmentDetailPage() {
 
             {/* Desktop Vertical Navigation List */}
             <nav
-              className="dept-desktop-nav"
+              className="dept-desktop-nav tec-subpage-desktop-nav"
               role="tablist"
               aria-label="Department sections"
               style={{
-                display: 'flex',
-                flexDirection: 'column',
-                maxHeight: 'calc(100vh - 170px)',
+                maxHeight: 'calc(100svh - var(--tec-sticky-offset) - 3.5rem)',
                 overflowY: 'auto',
+                padding: 0,
+                gap: 0,
               }}
             >
               {(activeDeptData?.sections || []).map((sec) => {
@@ -327,7 +293,7 @@ export default function DepartmentDetailPage() {
             </nav>
 
             {/* Mobile Section Selector Dropdown + Quick Scroll Pills */}
-            <div className="dept-mobile-nav" style={{ padding: '0.85rem 1rem' }}>
+            <div className="tec-subpage-mobile-nav">
               <label
                 htmlFor="dept-mobile-section-select"
                 style={{ display: 'block', fontSize: '0.76rem', fontWeight: 700, color: '#475569', textTransform: 'uppercase', marginBottom: '0.4rem' }}
@@ -336,18 +302,9 @@ export default function DepartmentDetailPage() {
               </label>
               <select
                 id="dept-mobile-section-select"
+                className="tec-subpage-mobile-select"
                 value={activeSection?.id || ''}
                 onChange={(e) => handleSelectSection(e.target.value, true)}
-                style={{
-                  width: '100%',
-                  padding: '0.6rem 0.75rem',
-                  borderRadius: '8px',
-                  border: '1.5px solid #cbd5e1',
-                  fontSize: '0.9rem',
-                  fontWeight: 700,
-                  color: '#0e2154',
-                  background: '#f8fafc',
-                }}
               >
                 {(activeDeptData?.sections || []).map((sec) => (
                   <option key={sec.id} value={sec.id}>
@@ -396,17 +353,10 @@ export default function DepartmentDetailPage() {
           </aside>
 
           {/* RIGHT SIDE – DEPARTMENT CONTENT PANEL */}
-          <main
+          <section
             ref={contentPanelRef}
-            className="dept-content-panel"
-            style={{
-              background: '#ffffff',
-              borderRadius: '14px',
-              padding: '1.85rem 2rem',
-              border: '1px solid #e2e8f0',
-              boxShadow: '0 4px 20px rgba(15, 23, 42, 0.04)',
-              minWidth: 0,
-            }}
+            className="tec-subpage-content"
+            aria-label={`${deptMeta.name} section content`}
           >
             {loading || !activeDeptData ? (
               <div style={{ padding: '3rem 1rem', display: 'flex', justifyContent: 'center' }}>
@@ -479,7 +429,7 @@ export default function DepartmentDetailPage() {
                 />
               </div>
             ) : null}
-          </main>
+          </section>
         </div>
       </div>
 
@@ -494,26 +444,6 @@ export default function DepartmentDetailPage() {
         .dept-desktop-nav::-webkit-scrollbar-thumb {
           background: #cbd5e1;
           border-radius: 999px;
-        }
-        .dept-mobile-nav {
-          display: none;
-        }
-        @media (max-width: 900px) {
-          .dept-layout-grid {
-            grid-template-columns: minmax(0, 1fr) !important;
-          }
-          .dept-left-sidebar {
-            position: static !important;
-          }
-          .dept-desktop-nav {
-            display: none !important;
-          }
-          .dept-mobile-nav {
-            display: block !important;
-          }
-          .dept-content-panel {
-            padding: 1.25rem 1rem !important;
-          }
         }
       `}</style>
     </div>

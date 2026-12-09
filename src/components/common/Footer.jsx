@@ -19,12 +19,12 @@ export default function Footer() {
       style={{ 
         backgroundColor: '#051d3b', 
         color: '#d4cfc5', 
-        paddingTop: '4rem', 
-        paddingBottom: '2rem', 
+        paddingTop: 'clamp(2.5rem, 5vw, 4rem)', 
+        paddingBottom: 'calc(1.75rem + env(safe-area-inset-bottom))', 
         borderTop: '4px solid #f59e0b',
         position: 'relative',
         width: '100%',
-        overflowX: 'hidden'
+        overflowX: 'clip'
       }}
       aria-label="Website Footer"
     >
@@ -342,6 +342,7 @@ export default function Footer() {
           display: inline-flex;
           align-items: center;
           gap: 0.4rem;
+          padding-block: 0.15rem;
           text-decoration: none;
           transition: all 0.2s ease;
         }

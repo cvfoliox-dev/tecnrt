@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   BookOpen, 
   Calendar, 
@@ -51,80 +52,21 @@ export default function AcademicPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>Academics</span>
-          </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Academics & Curricular Excellence
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            Autonomous outcome-based education, continuous evaluation, and generous merit scholarships.
-          </p>
+    <InstitutionalLayout
+      breadcrumb="Academics"
+      title="Academics & Curricular Excellence"
+      subtitle="Autonomous outcome-based education, continuous evaluation, and generous merit scholarships."
+      sidebarTitle="Academic Submenus"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#fef3c7', borderRadius: '10px', border: '1px solid #fde68a' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#92400e' }}>MERIT SCHOLARSHIP CORPUS</div>
+          <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#b45309' }}>₹60 Lakhs / Year</div>
+          <div style={{ fontSize: '0.7rem', color: '#78350f', marginTop: '0.2rem' }}>Top 10 Rankers per Branch</div>
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="academics-layout-grid">
-          {/* Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              Academic Submenus
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#fef3c7', borderRadius: '10px', border: '1px solid #fde68a' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#92400e' }}>MERIT SCHOLARSHIP CORPUS</div>
-              <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#b45309' }}>₹60 Lakhs / Year</div>
-              <div style={{ fontSize: '0.7rem', color: '#78350f', marginTop: '0.2rem' }}>Top 10 Rankers per Branch</div>
-            </div>
-          </aside>
-
-          {/* Main Content Area */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+    >
             {/* 1. Academic Calendars */}
             {currentSection === 'calendar' && (
               <div>
@@ -140,17 +82,17 @@ export default function AcademicPages() {
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Autonomous Academic Calendar 2025-2026</div>
-                      <div style={{ fontSize: '0.8rem', color: '#64748b' }}>B.Tech II, III & IV Year All Engineering Branches</div>
+                      <div style={{ fontSize: '0.8rem', color: '#64748b' }}>B.Tech II, III &amp; IV Year All Engineering Branches</div>
                     </div>
                     <a href="/college_assets/docs/Academic Calendar.pdf" target="_blank" rel="noreferrer" className="btn btn-primary btn-sm">
                       <Download size={14} /> Download Calendar PDF
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Semester-I Academic Schedule (2022-2023)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Archive schedule for odd semester</div>
@@ -160,7 +102,7 @@ export default function AcademicPages() {
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Semester-II Academic Schedule (2022-2023)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Archive schedule for even semester</div>
@@ -317,9 +259,9 @@ export default function AcademicPages() {
                 </div>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
-                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Curricular Planning & Implementation Document</div>
+                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Curricular Planning &amp; Implementation Document</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Official BOS and CAC curricular execution guidelines</div>
                     </div>
                     <a href="/college_assets/docs/Curricular Planning and Implementation.docx" target="_blank" rel="noreferrer" className="btn btn-outline-primary btn-sm">
@@ -327,9 +269,9 @@ export default function AcademicPages() {
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
-                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Quality Factors & Parameters (IQAC Compliance)</div>
+                      <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Quality Factors &amp; Parameters (IQAC Compliance)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Assessment metrics for laboratory, lecture, and student outcomes</div>
                     </div>
                     <a href="/college_assets/docs/Quality factors.pdf" target="_blank" rel="noreferrer" className="btn btn-primary btn-sm">
@@ -339,15 +281,6 @@ export default function AcademicPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .academics-layout-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }

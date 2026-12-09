@@ -94,10 +94,9 @@ export default function TecLoginPage() {
 
   return (
     <div
-      className="tec-fullpage-portal"
+      className={`tec-fullpage-portal ${selectedRole ? 'has-selected-role' : ''}`}
       style={{
         position: 'relative',
-        minHeight: '100vh',
         width: '100%',
         backgroundColor: '#f1f5f9',
         backgroundImage: "url('/campus_panorama.png')",
@@ -108,8 +107,9 @@ export default function TecLoginPage() {
         flexDirection: 'column',
         justifyContent: 'space-between',
         padding: 'clamp(0.85rem, 2.5vw, 1.75rem)',
+        paddingBottom: 'calc(clamp(0.85rem, 2.5vw, 1.75rem) + env(safe-area-inset-bottom))',
         boxSizing: 'border-box',
-        overflowX: 'hidden',
+        overflowX: 'clip',
       }}
     >
       {/* Light Translucent Overlay — Keeps Campus Backdrop Bright & Readable */}
@@ -844,6 +844,10 @@ export default function TecLoginPage() {
       </footer>
 
       <style>{`
+        .tec-fullpage-portal {
+          min-height: 100vh;
+          min-height: 100svh;
+        }
         .tec-split-shell {
           grid-template-columns: 400px minmax(0, 1fr);
         }
@@ -946,6 +950,18 @@ export default function TecLoginPage() {
           .tec-sidebar-role-desc,
           .tec-sidebar-footer-note {
             display: none;
+          }
+        }
+        @media (max-width: 768px) {
+          .tec-fullpage-portal.has-selected-role .tec-split-sidebar {
+            display: none !important;
+          }
+          .tec-fullpage-portal:not(.has-selected-role) .tec-split-content {
+            display: none !important;
+          }
+          .tec-sidebar-role-desc,
+          .tec-sidebar-footer-note {
+            display: block !important;
           }
         }
         @media (max-width: 560px) {

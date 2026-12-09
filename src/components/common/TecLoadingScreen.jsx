@@ -145,15 +145,16 @@ export default function TecLoadingScreen({ onComplete }) {
         type="button"
         style={{
           position: 'absolute',
-          bottom: '2rem',
+          bottom: 'calc(1.5rem + env(safe-area-inset-bottom))',
           background: 'none',
           border: 'none',
           color: '#94a3b8',
-          fontSize: '0.78rem',
+          fontSize: '0.82rem',
           fontWeight: 500,
           cursor: 'pointer',
-          padding: '0.4rem 0.8rem',
-          borderRadius: '4px',
+          padding: '0.6rem 1rem',
+          minHeight: '42px',
+          borderRadius: '6px',
           transition: 'color 0.2s ease',
           outline: 'none'
         }}

@@ -68,8 +68,9 @@ export default function LatestNewsSection() {
         backgroundColor: '#faf9f6',
         borderTop: '1px solid #e5e2dc',
         borderBottom: '1px solid #e5e2dc',
-        padding: 'clamp(3.5rem, 6vw, 5.5rem) 0',
-        position: 'relative'
+        padding: 'var(--space-section) 0',
+        position: 'relative',
+        scrollMarginTop: 'var(--tec-sticky-offset)'
       }}
       aria-label="Latest News and Updates"
     >
@@ -79,7 +80,7 @@ export default function LatestNewsSection() {
           <h2
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(1.85rem, 3.6vw, 2.6rem)',
+              fontSize: 'var(--text-section-title)',
               fontWeight: 800,
               color: '#0a3d78',
               letterSpacing: '-0.02em',
@@ -141,7 +142,6 @@ export default function LatestNewsSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{
-                      display: 'block',
                       borderRadius: '10px',
                       overflow: 'hidden',
                       border: '1px solid #e5e2dc',
@@ -799,17 +799,17 @@ export default function LatestNewsSection() {
         }
 
         /* Responsive Breakpoints */
-        @media (max-width: 992px) {
+        @media (max-width: 1080px) {
           .tec-news-grid {
-            grid-template-columns: 1fr;
-            gap: 2rem;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.5rem;
           }
           .tec-news-card {
             height: auto;
             max-height: none;
           }
           .tec-scroll-container {
-            max-height: 480px;
+            max-height: 460px;
           }
         }
       `}</style>

@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   Building2, 
   Users, 
@@ -57,81 +58,21 @@ export default function AboutPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>About TEC</span>
-          </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            About Tirumala Engineering College
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            Established in 2008 by the founders of Tirumala Milk Products Pvt. Ltd. under Venkata Ramana Charitable Trust.
-          </p>
+    <InstitutionalLayout
+      breadcrumb="About TEC"
+      title="About Tirumala Engineering College"
+      subtitle="Established in 2008 by the founders of Tirumala Milk Products Pvt. Ltd. under Venkata Ramana Charitable Trust."
+      sidebarTitle="About Navigation"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
+          <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>EAPCET / ECET CODE</div>
+          <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#0e2154' }}>TMLN</div>
+          <div style={{ fontSize: '0.7rem', color: '#10b981', fontWeight: 700, marginTop: '0.2rem' }}>Autonomous Institution</div>
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="about-layout-grid">
-          {/* Left Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              About Navigation
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none',
-                      transition: 'all 0.15s ease'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0', textAlign: 'center' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748b' }}>EAPCET / ECET CODE</div>
-              <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#0e2154' }}>TMLN</div>
-              <div style={{ fontSize: '0.7rem', color: '#10b981', fontWeight: 700, marginTop: '0.2rem' }}>Autonomous Institution</div>
-            </div>
-          </aside>
-
-          {/* Right Main Content Panel */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+    >
             {/* 1. Society & Founders */}
             {currentSection === 'society' && (
               <div>
@@ -155,9 +96,9 @@ export default function AboutPages() {
                   The Five Founders of the College
                 </h3>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.25rem' }}>
                   {founders.map((f, i) => (
-                    <div key={i} style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem', display: 'flex', gap: '1rem', background: '#ffffff' }}>
+                    <div key={i} style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.25rem', display: 'flex', flexWrap: 'wrap', gap: '1rem', background: '#ffffff', alignItems: 'center' }}>
                       <img 
                         src={f.image} 
                         alt={f.name}
@@ -410,7 +351,7 @@ export default function AboutPages() {
                   In what way is TEC different? What makes it the preferred destination for EAPCET rankers and career-conscious faculty?
                 </p>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.5rem' }}>
                   <div style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem', background: '#ffffff' }}>
                     <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1.1rem', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                       <Award size={20} style={{ color: '#d97706' }} />
@@ -600,7 +541,7 @@ export default function AboutPages() {
                   </h2>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.5rem' }}>
                   <div style={{ padding: '1.5rem', background: '#f0fdf4', borderRadius: '12px', border: '1px solid #bbf7d0' }}>
                     <h3 style={{ color: '#166534', fontWeight: 800, fontSize: '1.15rem', marginBottom: '0.75rem' }}>
                       Strengths (S)
@@ -746,16 +687,17 @@ export default function AboutPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
       <style>{`
-        @media (max-width: 900px) {
-          .about-layout-grid { grid-template-columns: 1fr !important; }
-          .principal-profile-grid { grid-template-columns: 1fr !important; }
+        .principal-profile-grid {
+          grid-template-columns: 240px minmax(0, 1fr) !important;
+        }
+        @media (max-width: 760px) {
+          .principal-profile-grid {
+            grid-template-columns: minmax(0, 1fr) !important;
+            gap: 1.5rem !important;
+          }
         }
       `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }

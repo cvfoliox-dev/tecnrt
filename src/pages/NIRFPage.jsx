@@ -10,39 +10,39 @@ export default function NIRFPage() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
+    <div className="tec-page-shell">
       {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
+      <div className="tec-page-hero">
+        <div className="tec-page-hero-inner">
+          <div className="tec-page-hero-crumb">
+            <Link to="/">Home</Link>
             <span>/</span>
             <span>NIRF</span>
           </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
+          <h1 className="tec-page-hero-title">
             National Institutional Ranking Framework (NIRF)
           </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
+          <p className="tec-page-hero-sub">
             Ministry of Education, Government of India: Official Institutional Data Disclosures.
           </p>
         </div>
       </div>
 
-      <div className="container" style={{ maxWidth: '1000px', margin: '2.5rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ background: '#ffffff', borderRadius: '16px', padding: '2.5rem', border: '1px solid #e2e8f0', boxShadow: '0 4px 20px rgba(0,0,0,0.03)' }}>
-          <div style={{ background: '#f8fafc', padding: '1.5rem', borderRadius: '12px', borderLeft: '4px solid #2563eb', marginBottom: '2rem', lineHeight: 1.7, color: '#334155' }}>
+      <div className="tec-page-body" style={{ maxWidth: '1000px' }}>
+        <div className="tec-subpage-content">
+          <div style={{ background: '#f8fafc', padding: 'var(--space-card)', borderRadius: '12px', borderLeft: '4px solid #2563eb', marginBottom: '2rem', lineHeight: 1.7, color: '#334155' }}>
             <p style={{ margin: 0 }}>
-              The National Institutional Ranking Framework (NIRF) was approved by the MHRD and launched by the Hon'ble Minister of Human Resource Development. In compliance with the transparency norms, Tirumala Engineering College submits comprehensive institutional metrics covering Teaching, Learning & Resources (TLR), Research and Professional Practice (RPC), Graduation Outcomes (GO), Outreach and Inclusivity (OI), and Peer Perception.
+              The National Institutional Ranking Framework (NIRF) was approved by the MHRD and launched by the Hon'ble Minister of Human Resource Development. In compliance with the transparency norms, Tirumala Engineering College submits comprehensive institutional metrics covering Teaching, Learning &amp; Resources (TLR), Research and Professional Practice (RPC), Graduation Outcomes (GO), Outreach and Inclusivity (OI), and Peer Perception.
             </p>
           </div>
 
-          <h3 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#0e2154', marginBottom: '1.25rem' }}>
-            NIRF Annual Submissions & Data Disclosures
+          <h3 style={{ fontSize: 'var(--text-sub-title)', fontWeight: 800, color: '#0e2154', marginBottom: '1.25rem' }}>
+            NIRF Annual Submissions &amp; Data Disclosures
           </h3>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
             {reports.map((r, i) => (
-              <div key={i} style={{ padding: '1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
+              <div key={i} className="tec-doc-row">
                 <div>
                   <span style={{ background: '#eff6ff', color: '#1e40af', fontWeight: 800, fontSize: '0.78rem', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
                     {r.year}

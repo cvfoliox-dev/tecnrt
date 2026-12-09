@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { COLLEGE_AUDIT_DATA } from '../data/collegeAuditData';
+import InstitutionalLayout from '../components/common/InstitutionalLayout';
 import { 
   GraduationCap, 
   CheckCircle2, 
@@ -35,89 +36,30 @@ export default function AdmissionPages() {
   ];
 
   return (
-    <div style={{ background: '#f8fafc', minHeight: '85vh', paddingBottom: '4rem' }}>
-      {/* Header Banner */}
-      <div style={{ background: 'linear-gradient(135deg, #0e2154 0%, #1e3a8a 100%)', color: '#ffffff', padding: '3.5rem 1.5rem 2.5rem' }}>
-        <div className="container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#fbbf24', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
-            <Link to="/" style={{ color: '#93c5fd', textDecoration: 'none' }}>Home</Link>
-            <span>/</span>
-            <span>Admissions</span>
+    <InstitutionalLayout
+      breadcrumb="Admissions"
+      title="Admissions 2026 - 2027"
+      subtitle="Admissions information for undergraduate and postgraduate engineering programs. AP EAPCET / ECET Counseling Code: TMLN."
+      sidebarTitle="Admissions Submenu"
+      navItems={navItems}
+      currentSection={currentSection}
+      sidebarFooter={
+        <div style={{ marginTop: '1rem', padding: '1rem', background: '#eff6ff', borderRadius: '10px', border: '1px solid #bfdbfe' }}>
+          <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1e40af', marginBottom: '0.3rem' }}>
+            Admissions Helpline:
           </div>
-          <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', fontWeight: 900, color: '#ffffff' }}>
-            Admissions 2026 - 2027
-          </h1>
-          <p style={{ color: '#cbd5e1', fontSize: '1.05rem', maxWidth: '750px', marginTop: '0.5rem' }}>
-            Admissions information for undergraduate and postgraduate engineering programs. AP EAPCET / ECET Counseling Code: <strong>TMLN</strong>.
-          </p>
+          <div style={{ fontSize: '1rem', fontWeight: 900, color: '#0e2154' }}>
+            9133300228
+          </div>
+          <div style={{ fontSize: '0.84rem', fontWeight: 700, color: '#2563eb' }}>
+            8985298550
+          </div>
+          <div style={{ fontSize: '0.74rem', color: '#64748b', marginTop: '0.35rem' }}>
+            Jonnalagadda, Narasaraopet
+          </div>
         </div>
-      </div>
-
-      <div className="container" style={{ maxWidth: '1200px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '280px 1fr', gap: '2rem' }} className="admissions-layout-grid">
-          {/* Subnav Sidebar */}
-          <aside style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 15px rgba(0,0,0,0.03)',
-            height: 'fit-content',
-            position: 'sticky',
-            top: '90px'
-          }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#0e2154', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '0.5rem 0.75rem', borderBottom: '1px solid #f1f5f9', marginBottom: '0.5rem' }}>
-              Admissions Submenu
-            </div>
-            <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-              {navItems.map((item) => {
-                const isActive = currentSection === item.id;
-                return (
-                  <Link
-                    key={item.id}
-                    to={item.path}
-                    style={{
-                      display: 'block',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '8px',
-                      fontSize: '0.88rem',
-                      fontWeight: isActive ? 700 : 500,
-                      color: isActive ? '#0e2154' : '#475569',
-                      background: isActive ? '#eff6ff' : 'transparent',
-                      borderLeft: isActive ? '3px solid #2563eb' : '3px solid transparent',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    {item.label}
-                  </Link>
-                );
-              })}
-            </nav>
-
-            <div style={{ marginTop: '1.5rem', padding: '1.25rem', background: '#eff6ff', borderRadius: '12px', border: '1px solid #bfdbfe' }}>
-              <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1e40af', marginBottom: '0.4rem' }}>
-                Admissions Helpline:
-              </div>
-              <div style={{ fontSize: '1rem', fontWeight: 900, color: '#0e2154' }}>
-                9133300228
-              </div>
-              <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#2563eb' }}>
-                8985298550
-              </div>
-              <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.5rem' }}>
-                Jonnalagadda, Narasaraopet
-              </div>
-            </div>
-          </aside>
-
-          {/* Main Content Area */}
-          <main style={{
-            background: '#ffffff',
-            borderRadius: '16px',
-            padding: '2.5rem',
-            border: '1px solid #e2e8f0',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
-          }}>
+      }
+    >
             {/* 1. Admission Procedure */}
             {currentSection === 'procedure' && (
               <div>
@@ -221,7 +163,7 @@ export default function AdmissionPages() {
                 </p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Approved Student List (Academic Year 2024-2025)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Ratified lists for B.Tech CSE, ECE, EEE, MECH, CIVIL, IT, AIML</div>
@@ -231,7 +173,7 @@ export default function AdmissionPages() {
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Approved Student List (Academic Year 2023-2024)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Official council admission records</div>
@@ -241,7 +183,7 @@ export default function AdmissionPages() {
                     </a>
                   </div>
 
-                  <div style={{ padding: '1.25rem 1.5rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div className="tec-doc-row">
                     <div>
                       <div style={{ fontWeight: 800, color: '#0e2154', fontSize: '1rem' }}>Approved Student List (Academic Year 2022-2023)</div>
                       <div style={{ fontSize: '0.8rem', color: '#64748b' }}>Official council admission records</div>
@@ -336,15 +278,6 @@ export default function AdmissionPages() {
                 </div>
               </div>
             )}
-          </main>
-        </div>
-      </div>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .admissions-layout-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </div>
+    </InstitutionalLayout>
   );
 }
