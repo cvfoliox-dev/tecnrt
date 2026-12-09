@@ -1,0 +1,3104 @@
+{
+  "code": "ash",
+  "name": "Applied Science & Humanities",
+  "shortName": "AS&H",
+  "degrees": "Foundation Courses for All B.Tech Branches",
+  "established": 2008,
+  "intake": "Common to All B.Tech Branches",
+  "sourceUrl": "https://www.tecnrt.org/ash_dept.php",
+  "sectionsCount": 10,
+  "sections": [
+    {
+      "id": "about-department",
+      "label": "About Department",
+      "sourceIndex": 0,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "ABOUT DEPARTMENT OF AS&H"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Department of Applied Sciences and Humanities is the base of Tirumala Engineering College. The department consists of 42 committed faculty who are well-known for their intellectual vitality,versatility, creativity and dedicate themselves to the highest levels of excellence in the cultivation of learning and the creation of knowledge across a broad spectrum of disciplines like English, Mathematics, Physics, Chemistry, Environmental Sciences and Management. They support the core Engineering Departments by providing students with a means to expand their understanding of and engagement with the technological and scientific society and culture in which they live, and to obtain the skills that will lead to successful and enriching careers.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " The Department of Applied Sciences and Humanities is the base of Tirumala Engineering College. The department consists of 42 committed faculty who are well-known for their intellectual vitality,versatility, creativity and dedicate themselves to the highest levels of excellence in the cultivation of learning and the creation of knowledge across a broad spectrum of disciplines like English, Mathematics, Physics, Chemistry, Environmental Sciences and Management. They support the core Engineering Departments by providing students with a means to expand their understanding of and engagement with the technological and scientific society and culture in which they live, and to obtain the skills that will lead to successful and enriching careers. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Department is fortunate enough to have five Doctorates and well experienced faculty. Majority of the faculty members are actively involved in research and development activities. The college management encourages the faculty members to attend workshops, conferences, seminars to update their knowledge to meet the current needs of the student. The faculty has attended many training programs conducted by various reputed organizations.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " The Department is fortunate enough to have five Doctorates and well experienced faculty. Majority of the faculty members are actively involved in research and development activities. The college management encourages the faculty members to attend workshops, conferences, seminars to update their knowledge to meet the current needs of the student. The faculty has attended many training programs conducted by various reputed organizations. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The faculty members has extend their services in providing the students with all sorts of academic requirements apart from the university designed curriculum. The faculty strives hard for the welfare of the students not only in the academics but also in the co-curricular and extra-curricular activities.The faculty extends theirs free hands to the allround development of the student by providing all provisions to meet the students needs.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " The faculty members has extend their services in providing the students with all sorts of academic requirements apart from the university designed curriculum. The faculty strives hard for the welfare of the students not only in the academics but also in the co-curricular and extra-curricular activities.The faculty extends theirs free hands to the allround development of the student by providing all provisions to meet the students needs. "
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "HOD Profile"
+        },
+        {
+          "type": "figure",
+          "img": "/college_assets/departments/ash/about_department/vijay.JPG",
+          "alt": "AS&H Hod",
+          "captionLines": [
+            "Mr. M.V. VIJAYA KUMAR",
+            "M.Sc, M.Phil"
+          ],
+          "link": {
+            "text": "Complete Profile",
+            "href": "/college_assets/departments/ash/about_department/M_V_VIJAY_KUMAR.pdf",
+            "isAvailable": true
+          }
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Vision Of The Department"
+        },
+        {
+          "type": "paragraph",
+          "text": "To create a centre of excellence in Humanities and Basic Sciences such as Mathematics, Physics and Chemistry that are provide foundation for engineering studies and also in communication skills that helps students to express themselves effectively and to generate skillful engineers who can be globally challenged in engineering fundamentals - analytical, experimental, computational and designing abilities.",
+          "segments": [
+            {
+              "type": "text",
+              "text": "To create a centre of excellence in Humanities and Basic Sciences such as Mathematics, Physics and Chemistry that are provide foundation for engineering studies and also in communication skills that helps students to express themselves effectively and to generate skillful engineers who can be globally challenged in engineering fundamentals - analytical, experimental, computational and designing abilities. "
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Mission Of The Department"
+        },
+        {
+          "type": "paragraph",
+          "text": "Keeping the core objectives to create academic excellence in fundamental sciences, the Department aims to encourage advanced teaching learning process and quality research at individual, department and institutional level. It also endeavours to build quality based knowledge and human resource capacity.",
+          "segments": [
+            {
+              "type": "text",
+              "text": "Keeping the core objectives to create academic excellence in fundamental sciences, the Department aims to encourage advanced teaching learning process and quality research at individual, department and institutional level. It also endeavours to build quality based knowledge and human resource capacity."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Prospects:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Continuous learning organization 2. Pure meritocracy 3. Uphold true and enabling Indian &value systems. 4. Unrelenting discipline tempered with a human approach 5. Promote organizational culture of empathy, empowerment , responsibility and reliability at sustainable quality standard.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " 1. Continuous learning organization 2. Pure meritocracy 3. Uphold true and enabling Indian &value systems. 4. Unrelenting discipline tempered with a human approach 5. Promote organizational culture of empathy, empowerment , responsibility and reliability at sustainable quality standard. "
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "PROGAMME EDUCATIONAL OBJECTIVES (PEO's)"
+        },
+        {
+          "type": "paragraph",
+          "text": "1.Preparation:The learners of computer Science and Engineering can be able to apply the knowledge of Mathematics, Applied Science, Computing, Basic Engineering field to identify, analyze, formulate, design, simulate and develop the practical solutions for hardware and software problems in industry and academia.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "1.Preparation:"
+            },
+            {
+              "type": "text",
+              "text": "The learners of computer Science and Engineering can be able to apply the knowledge of Mathematics, Applied Science, Computing, Basic Engineering field to identify, analyze, formulate, design, simulate and develop the practical solutions for hardware and software problems in industry and academia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Core Competence: To enable the learners with core curriculum knowledge in theory and practical experiments of computer Science and Engineering to develop the innovative skills in design, simulation, investigation of complex problems, critical reasoning, development and testing knowledge for offering solutions to real life problems related to globally evolving techno-corridor requirements of computer Science and Engineering Field.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "2. Core Competence:"
+            },
+            {
+              "type": "text",
+              "text": " To enable the learners with core curriculum knowledge in theory and practical experiments of computer Science and Engineering to develop the innovative skills in design, simulation, investigation of complex problems, critical reasoning, development and testing knowledge for offering solutions to real life problems related to globally evolving techno-corridor requirements of computer Science and Engineering Field."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Breadth Knowledge: To provide the learners with breadth knowledge to build the Computer Science and engineering professionals to have the team work and skills for developing communicative abilities, lifelong learning, and aptitude of project management, finance with entrepreneurial values for rural development.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "3. Breadth Knowledge:"
+            },
+            {
+              "type": "text",
+              "text": " To provide the learners with breadth knowledge to build the Computer Science and engineering professionals to have the team work and skills for developing communicative abilities, lifelong learning, and aptitude of project management, finance with entrepreneurial values for rural development."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Advanced Professional knowledge: To practice using a system of multi-faceted, multi-disciplinary approach to develop R&D skills by MOUs with premier industries and institutions interacting with training sessions and industrial visits for the learners to have awareness on the latest trends, Modern software tools and programming techniques of Computer Science and Engineering to cater the escalating needs of society.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "4. Advanced Professional knowledge:"
+            },
+            {
+              "type": "text",
+              "text": " To practice using a system of multi-faceted, multi-disciplinary approach to develop R&D skills by MOUs with premier industries and institutions interacting with training sessions and industrial visits for the learners to have awareness on the latest trends, Modern software tools and programming techniques of Computer Science and Engineering to cater the escalating needs of society."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Career Development and ethics: To build the learners with the aptitude of competitive knowledge of real time requirement of cutting edge technologies by promoting employability and higher education with a blend of ethical, social and eco-friendly.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "5. Career Development and ethics: "
+            },
+            {
+              "type": "text",
+              "text": "To build the learners with the aptitude of competitive knowledge of real time requirement of cutting edge technologies by promoting employability and higher education with a blend of ethical, social and eco-friendly."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "PROGRAM SPECIFIC OUTCOMES (PSO's)"
+        },
+        {
+          "type": "paragraph",
+          "text": "PSO1: Ability to design and develop applications using various software tools.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PSO1:"
+            },
+            {
+              "type": "text",
+              "text": " Ability to design and develop applications using various software tools."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PSO2:The learners will be able to develop the knowledge of the competitive environment in success of globally acclaimed tests like GRE, TOEFL, IELTS, IES, GMAT, CAT, PSUs, and GATE etc.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PSO2:"
+            },
+            {
+              "type": "text",
+              "text": "The learners will be able to develop the knowledge of the competitive environment in success of globally acclaimed tests like GRE, TOEFL, IELTS, IES, GMAT, CAT, PSUs, and GATE etc."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "PROGRAM OUTCOME (PO's)"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "Engineering Graduates will be able to:"
+        },
+        {
+          "type": "paragraph",
+          "text": "PO1: Engineering Knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO1: Engineering Knowledge:"
+            },
+            {
+              "type": "text",
+              "text": " Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO2: Problem Analysis: Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO2: Problem Analysis:"
+            },
+            {
+              "type": "text",
+              "text": " Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO3: Design/development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO3: Design/development of solutions:"
+            },
+            {
+              "type": "text",
+              "text": " Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO4: Conduct investigations of complex problems:"
+            },
+            {
+              "type": "text",
+              "text": " Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO5: Modern tool usage:"
+            },
+            {
+              "type": "text",
+              "text": " Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO6: The engineer and society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO6: The engineer and society:"
+            },
+            {
+              "type": "text",
+              "text": " Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO7: Environment and sustainability: : Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO7: Environment and sustainability:"
+            },
+            {
+              "type": "text",
+              "text": " : Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO8: Ethics:"
+            },
+            {
+              "type": "text",
+              "text": " Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO9: Individual and team work:"
+            },
+            {
+              "type": "text",
+              "text": " Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO10: Communication: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO10: Communication:"
+            },
+            {
+              "type": "text",
+              "text": " Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one's own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO11: Project management and finance:"
+            },
+            {
+              "type": "text",
+              "text": " Demonstrate knowledge and understanding of the engineering and management principles and apply these to one's own work, as a member and leader in a team, to manage projects and in multidisciplinary environments. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PO12: Life-long learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PO12: Life-long learning:"
+            },
+            {
+              "type": "text",
+              "text": " Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faculty-profile",
+      "label": "Faculty Profile",
+      "sourceIndex": 1,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "AS&H Department Faculty Details",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "S.No"
+              },
+              {
+                "tag": "td",
+                "text": "Name of the faculty members"
+              },
+              {
+                "tag": "td",
+                "text": "Qualifications"
+              },
+              {
+                "tag": "td",
+                "text": "Current Designation"
+              },
+              {
+                "tag": "td",
+                "text": "Date of Joining"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.V.Vijaya Kumar",
+                "links": [
+                  {
+                    "text": "Mr.M.V.Vijaya Kumar",
+                    "href": "/college_assets/departments/ash/about_department/M_V_VIJAY_KUMAR.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M%20V%20VIJAY%20KUMAR.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,M.Phil."
+              },
+              {
+                "tag": "td",
+                "text": "Assoc.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "23-08-2011"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.D.Reddy Babu",
+                "links": [
+                  {
+                    "text": "Dr.D.Reddy Babu",
+                    "href": "/college_assets/departments/ash/faculty_profile/DR._D._REDDY_BABU.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/DR.%20D.%20REDDY%20BABU.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,M.Phil.,Ph.D.,"
+              },
+              {
+                "tag": "td",
+                "text": "Professor"
+              },
+              {
+                "tag": "td",
+                "text": "6/5/2019"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K.Anil Kumar",
+                "links": [
+                  {
+                    "text": "Dr.K.Anil Kumar",
+                    "href": "/college_assets/departments/ash/faculty_profile/DR._K._ANIL_KUMAR.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/DR.%20K.%20ANIL%20KUMAR.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,B.Ed.,M.Phil.,Ph.D.,"
+              },
+              {
+                "tag": "td",
+                "text": "Professor"
+              },
+              {
+                "tag": "td",
+                "text": "10/6/2019"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Sk.Mahamood",
+                "links": [
+                  {
+                    "text": "Dr.Sk.Mahamood",
+                    "href": "/college_assets/departments/ash/faculty_profile/DR_SK._MOHIMOOD_PROFILE.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/DR%20SK.%20MOHIMOOD%20PROFILE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.A., Ph.D.,"
+              },
+              {
+                "tag": "td",
+                "text": "Professor"
+              },
+              {
+                "tag": "td",
+                "text": "2/7/2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Y.N.Bhaskara Rao",
+                "links": [
+                  {
+                    "text": "Dr.Y.N.Bhaskara Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/Dr.Y.N.BHASKAR_RAO_TEC_FP_1_.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/Dr.Y.N.BHASKAR%20RAO%20TEC%20FP%20(1).pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,Ph.D.,"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "1/7/2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. P. Ravi sankar",
+                "links": [
+                  {
+                    "text": "Dr. P. Ravi sankar",
+                    "href": "/college_assets/departments/ash/faculty_profile/Dr._Ravishanka.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/Dr.%20Ravishanka.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MBA, Ph.D.,"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "11-09-2024"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.T.Venkata Rao",
+                "links": [
+                  {
+                    "text": "Mr.T.Venkata Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/T.VENKATARAO_PROFILE.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/T.VENKATARAO%20PROFILE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.A.(Litt)"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "18-06-2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.Ch.V.L.Padmavathi",
+                "links": [
+                  {
+                    "text": "Mr.Ch.V.L.Padmavathi",
+                    "href": "/college_assets/departments/ash/faculty_profile/CHVL_PADMAVATHI.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/CHVL%20PADMAVATHI.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "5/8/2011"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.Srinivasa Rao",
+                "links": [
+                  {
+                    "text": "Mr.M.Srinivasa Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/M._SRINIVASA_RAO.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M.%20SRINIVASA%20RAO.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc."
+              },
+              {
+                "tag": "td",
+                "text": "Assoc.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "12/12/2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.D.Hanumantha Rao",
+                "links": [
+                  {
+                    "text": "Mr.D.Hanumantha Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/D._HANUMANTHA_RAO.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/D.%20HANUMANTHA%20RAO.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "18-06-2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "11"
+              },
+              {
+                "tag": "td",
+                "text": "Mrs. D. Hari Priya",
+                "links": [
+                  {
+                    "text": "Mrs. D. Hari Priya",
+                    "href": "/college_assets/departments/ash/faculty_profile/HARIPRIYA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/HARIPRIYA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "11-07-2024"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "12"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M. Sambhasiva Rao",
+                "links": [
+                  {
+                    "text": "Mr.M. Sambhasiva Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/M._SAMBASIVA_RAO.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M.%20SAMBASIVA%20RAO.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.C.A."
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "7/6/2019"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "13"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.D.R.Murthy",
+                "links": [
+                  {
+                    "text": "Mr.P.D.R.Murthy",
+                    "href": "/college_assets/departments/ash/faculty_profile/P.D._R._MURTHY.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/P.D.%20R.%20MURTHY.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.B.A."
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "5/6/2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "14"
+              },
+              {
+                "tag": "td",
+                "text": "Ch.Nageswara Rao",
+                "links": [
+                  {
+                    "text": "Ch.Nageswara Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/CH._NAGESWARA_RAO.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/CH.%20NAGESWARA%20RAO.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.B.A."
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "7/6/2019"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "15"
+              },
+              {
+                "tag": "td",
+                "text": "Mrs.K.Geetha Prasanthi",
+                "links": [
+                  {
+                    "text": "Mrs.K.Geetha Prasanthi",
+                    "href": "/college_assets/departments/ash/faculty_profile/GEETHA_TEC_FP.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/GEETHA%20TEC%20FP.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "12/6/2019"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "16"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.M.Joseph Kumar",
+                "links": [
+                  {
+                    "text": "Mr.M.M.Joseph Kumar",
+                    "href": "/college_assets/departments/ash/faculty_profile/M._JOSEPH_KUMAR.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M.%20JOSEPH%20KUMAR.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc.,"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "23-11-2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "17"
+              },
+              {
+                "tag": "td",
+                "text": "M. MADHAVI LATHA",
+                "links": [
+                  {
+                    "text": "M. MADHAVI LATHA",
+                    "href": "/college_assets/departments/ash/faculty_profile/M._MADHAVI_LATHA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M.%20MADHAVI%20LATHA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "18-01-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "18"
+              },
+              {
+                "tag": "td",
+                "text": "CH. NIROSHA",
+                "links": [
+                  {
+                    "text": "CH. NIROSHA",
+                    "href": "/college_assets/departments/ash/faculty_profile/CH._NIROSHA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/CH.%20NIROSHA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "01-02-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "19"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.V.Hanumantha Rao",
+                "links": [
+                  {
+                    "text": "Mr.V.Hanumantha Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/V.HANUMANTHARAO.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/V.HANUMANTHARAO.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.A.,M.P.Ed.,"
+              },
+              {
+                "tag": "td",
+                "text": "Physical Director"
+              },
+              {
+                "tag": "td",
+                "text": "4/9/2008"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "20"
+              },
+              {
+                "tag": "td",
+                "text": "M. PAVAN KUMAR",
+                "links": [
+                  {
+                    "text": "M. PAVAN KUMAR",
+                    "href": "/college_assets/departments/ash/faculty_profile/M._PAVAN_KUMAR.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M.%20PAVAN%20KUMAR.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.A, M.A"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "16-12-2020"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "21"
+              },
+              {
+                "tag": "td",
+                "text": "B. SUMAN KUMAR",
+                "links": [
+                  {
+                    "text": "B. SUMAN KUMAR",
+                    "href": "/college_assets/departments/ash/faculty_profile/B._SUMAN_KUMAR.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/B.%20SUMAN%20KUMAR.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.A, MBA"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "24-03-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "22"
+              },
+              {
+                "tag": "td",
+                "text": "G. RAMESH BABU",
+                "links": [
+                  {
+                    "text": "G. RAMESH BABU",
+                    "href": "/college_assets/departments/ash/faculty_profile/G._RAMESH.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/G.%20RAMESH.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.A, M.A, M.PHIL"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "29-11-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "23"
+              },
+              {
+                "tag": "td",
+                "text": "A. Indra Priyadarshani",
+                "links": [
+                  {
+                    "text": "A. Indra Priyadarshani",
+                    "href": "/college_assets/departments/ash/faculty_profile/Indira_priyadarsini.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/Indira%20priyadarsini.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MA, Mphil"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2024"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "24"
+              },
+              {
+                "tag": "td",
+                "text": "M. Srinivasa Rao",
+                "links": [
+                  {
+                    "text": "M. Srinivasa Rao",
+                    "href": "/college_assets/departments/ash/faculty_profile/m.srinivasa_rao.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/m.srinivasa%20rao.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2024"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "25"
+              },
+              {
+                "tag": "td",
+                "text": "M. Rajesh",
+                "links": [
+                  {
+                    "text": "M. Rajesh",
+                    "href": "/college_assets/departments/ash/faculty_profile/RAJESH.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/RAJESH.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "26"
+              },
+              {
+                "tag": "td",
+                "text": "M. JOSEPH SAGAR",
+                "links": [
+                  {
+                    "text": "M. JOSEPH SAGAR",
+                    "href": "/college_assets/departments/ash/faculty_profile/M._JOSEPH_SAGAR.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/M.%20JOSEPH%20SAGAR.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.SC, M.SC"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "17-08-2020"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "27"
+              },
+              {
+                "tag": "td",
+                "text": "G. VENKATAPPAIAH",
+                "links": [
+                  {
+                    "text": "G. VENKATAPPAIAH",
+                    "href": "/college_assets/departments/ash/faculty_profile/G._VENKATAPPAIAH.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/G.%20VENKATAPPAIAH.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.Sc, M.Sc"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "14-03-2022"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "28"
+              },
+              {
+                "tag": "td",
+                "text": "P.VENKATESWARA RAO",
+                "links": [
+                  {
+                    "text": "P.VENKATESWARA RAO",
+                    "href": "/college_assets/departments/ash/faculty_profile/P.VENKATESWARA_RAO.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/P.VENKATESWARA%20RAO.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.Sc, M.Sc"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2022"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "29"
+              },
+              {
+                "tag": "td",
+                "text": "D.KESHAV NAIK",
+                "links": [
+                  {
+                    "text": "D.KESHAV NAIK",
+                    "href": "/college_assets/departments/ash/faculty_profile/D.KESAVA_NAIK.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/D.KESAVA%20NAIK.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.Sc, MBA"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2022"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "30"
+              },
+              {
+                "tag": "td",
+                "text": "N.NAGA SWETHA",
+                "links": [
+                  {
+                    "text": "N.NAGA SWETHA",
+                    "href": "/college_assets/departments/ash/faculty_profile/NAGA_SWETHA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/NAGA%20SWETHA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.A,M.A"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "28-10-2022"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "31"
+              },
+              {
+                "tag": "td",
+                "text": "D. Pravallika",
+                "links": [
+                  {
+                    "text": "D. Pravallika",
+                    "href": "/college_assets/departments/ash/faculty_profile/PRAVALLIKA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/PRAVALLIKA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "32"
+              },
+              {
+                "tag": "td",
+                "text": "D. Krishna Kanth",
+                "links": [
+                  {
+                    "text": "D. Krishna Kanth",
+                    "href": "/college_assets/departments/ash/faculty_profile/krishna_kanth.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/krishna%20kanth.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "33"
+              },
+              {
+                "tag": "td",
+                "text": "Sk. Ameer Rizwana",
+                "links": [
+                  {
+                    "text": "Sk. Ameer Rizwana",
+                    "href": "/college_assets/departments/ash/faculty_profile/Rizwana.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/Rizwana.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "34"
+              },
+              {
+                "tag": "td",
+                "text": "K.SIRISHA",
+                "links": [
+                  {
+                    "text": "K.SIRISHA",
+                    "href": "/college_assets/departments/ash/faculty_profile/K._SIREESHA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/K.%20SIREESHA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "B.A,M.A"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "01-07-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "35"
+              },
+              {
+                "tag": "td",
+                "text": "SK.MOULALI",
+                "links": [
+                  {
+                    "text": "SK.MOULALI",
+                    "href": "/college_assets/departments/ash/faculty_profile/SK._MOULALI.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/SK.%20MOULALI.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.A,MLS,M.PHIL"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "09-06-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "36"
+              },
+              {
+                "tag": "td",
+                "text": "K. Ranga Lakshmi",
+                "links": [
+                  {
+                    "text": "K. Ranga Lakshmi",
+                    "href": "/college_assets/departments/ash/faculty_profile/rangalakshmi.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/rangalakshmi.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MA"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "05-06-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "37"
+              },
+              {
+                "tag": "td",
+                "text": "Ch. Sathya Anusha",
+                "links": [
+                  {
+                    "text": "Ch. Sathya Anusha",
+                    "href": "/college_assets/departments/ash/faculty_profile/Satya_Anusha.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/Satya%20Anusha.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "M.Sc"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "05-06-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "38"
+              },
+              {
+                "tag": "td",
+                "text": "B.SAILAJA",
+                "links": [
+                  {
+                    "text": "B.SAILAJA",
+                    "href": "/college_assets/departments/ash/faculty_profile/B.SILAJA.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/B.SILAJA.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "BCA,MBA"
+              },
+              {
+                "tag": "td",
+                "text": "ASST.PROF"
+              },
+              {
+                "tag": "td",
+                "text": "20-07-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "39"
+              },
+              {
+                "tag": "td",
+                "text": "P. Venkata Lakshmi",
+                "links": [
+                  {
+                    "text": "P. Venkata Lakshmi",
+                    "href": "/college_assets/departments/ash/faculty_profile/Venkata_lakshmi.pdf",
+                    "originalHref": "https://www.tecnrt.org/faculty_profiles/ASH/Venkata%20lakshmi.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "MSC"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": "01-08-2022"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "AS&H Department Adjunct Faculty Details",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "S.No."
+              },
+              {
+                "tag": "td",
+                "text": "Name of the Adjunct Faculty"
+              },
+              {
+                "tag": "td",
+                "text": "Designation & Company"
+              },
+              {
+                "tag": "td",
+                "text": "Location"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. G. Subbarao"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc. Prof."
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. Ch. Siva Prasad"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof."
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. M. Roja Raman"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc. Prof."
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. D. Pavan Kumar"
+              },
+              {
+                "tag": "td",
+                "text": "Assoc. Prof."
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laboratories",
+      "label": "Laboratories",
+      "sourceIndex": 2,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/laboratories/1.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/2.jpg",
+              "alt": "ash labs",
+              "caption": "ash labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/3.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/4.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/5.jpg",
+              "alt": "ash labs",
+              "caption": "ash labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/1_2.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/2_2.jpg",
+              "alt": "ash labs",
+              "caption": "ash labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/3_2.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/4_2.jpg",
+              "alt": "labs",
+              "caption": "labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/5_2.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            },
+            {
+              "src": "/college_assets/departments/ash/laboratories/6.jpg",
+              "alt": "ash dept labs",
+              "caption": "ash dept labs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syllabus",
+      "label": "Syllabus",
+      "sourceIndex": 3,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Syllabus",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "R20 Syllabus"
+              },
+              {
+                "tag": "th",
+                "text": "R19 Syllabus"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 Civil Syllabus",
+                "links": [
+                  {
+                    "text": "R20 Civil Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/Civil_Engg_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/Civil%20Engg_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "R19 Civil Syllabus",
+                "links": [
+                  {
+                    "text": "R19 Civil",
+                    "href": "/college_assets/departments/ash/syllabus/R19_CE.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_CE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 EEE Syllabus",
+                "links": [
+                  {
+                    "text": "R20 EEE Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "R19 EEE Syllabus",
+                "links": [
+                  {
+                    "text": "R19 EEE",
+                    "href": "/college_assets/departments/ash/syllabus/R19_EEE.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_EEE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 ME Syllabus",
+                "links": [
+                  {
+                    "text": "R20 ME",
+                    "href": "/college_assets/departments/ash/syllabus/Mech_Engg_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/Mech%20Engg_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "R19 ME Syllabus",
+                "links": [
+                  {
+                    "text": "R19 ME",
+                    "href": "/college_assets/departments/ash/syllabus/R19_ME.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_ME.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 ECE Syllabus",
+                "links": [
+                  {
+                    "text": "R20 ECE",
+                    "href": "/college_assets/departments/ash/syllabus/R19_ECE.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_ECE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "R19 ECE Syllabus",
+                "links": [
+                  {
+                    "text": "R19 ECE",
+                    "href": "/college_assets/departments/ash/syllabus/R19_ECE.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_ECE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 CSE Syllabus",
+                "links": [
+                  {
+                    "text": "R20 CSE",
+                    "href": "/college_assets/departments/ash/syllabus/Main_CSE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/Main%20CSE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "R19 CSE Syllabus",
+                "links": [
+                  {
+                    "text": "R19 CSE",
+                    "href": "/college_assets/departments/ash/syllabus/R19_CSE.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_CSE.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 IT Syllabus",
+                "links": [
+                  {
+                    "text": "R20 IT",
+                    "href": "/college_assets/departments/ash/syllabus/IT_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/IT_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "R19 IT Syllabus",
+                "links": [
+                  {
+                    "text": "R19 IT",
+                    "href": "/college_assets/departments/ash/syllabus/R19_IT.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R19_IT.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  },
+                  {
+                    "text": "Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/EEE_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/EEE_CS%20&%20Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R20 CSE(AI&ML) Syllabus",
+                "links": [
+                  {
+                    "text": "R20 CSE(AI&ML) Syllabus",
+                    "href": "/college_assets/departments/ash/syllabus/CSE-AI_ML_1_2_YEARS_CS_Syllabus_UG_R20.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/ash/R20/cse(AI&ML)/CSE-AI&ML_1&2%20YEARS%20_CS&Syllabus_UG_R20.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "label": "Result",
+      "sourceIndex": 4,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year:2023-2024"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2023 BATCH 1 ST YEAR I SEM RESULT ANALYSIS"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/2023_sem_I_RESULT.PNG",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2023 BATCH 1 ST YEAR II SEM RESULT ANALYSIS"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/2023_sem_II_RESULT.PNG",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year:2022-2023"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2022 BATCH 1 ST YEAR I SEM RESULT ANALYSIS, MAY-2023"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/ash_sem_1.JPG",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "2022 BATCH 1 ST YEAR II SEM RESULT ANALYSIS"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/ash_sem_2.JPG",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year:2021-2022"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/2021-22sem1.png",
+              "alt": "AS&H results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/ash/result/2021-22sem2.png",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year:2020-2021"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/202111.png",
+              "alt": "AS&H results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/ash/result/202112.png",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year:2019-2020"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/ASH1.png",
+              "alt": "AS&H results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/ash/result/192012.png",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year:2016-2017 TO 2018-2019"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/result5.jpg",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year: 2015-2016, Semester: II Sem"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/result1.gif",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year: 2015-2016 Semester: I Sem"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/result2.gif",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year: 2014-2015 Semester: II Sem"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/result3.gif",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Academic Year: 2014-2015 Semester: I Sem"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/result/result4.gif",
+              "alt": "AS&H results",
+              "caption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "university-exam-papers",
+      "label": "University Exam Papers",
+      "sourceIndex": 5,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "I YEAR I SEMESTER",
+              "href": "/college_assets/departments/ash/university_exam_papers/I-I.rar",
+              "originalHref": "https://www.tecnrt.org/docs/ash/I-I.rar",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "I YEAR II SEMESTER",
+              "href": "/college_assets/departments/ash/university_exam_papers/I-II.rar",
+              "originalHref": "https://www.tecnrt.org/docs/ash/I-II.rar",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faculty-achievements",
+      "label": "Faculty Achivements",
+      "sourceIndex": 6,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Best Faculty Awards"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Name Of The Faculty"
+              },
+              {
+                "tag": "th",
+                "text": "Designation"
+              },
+              {
+                "tag": "th",
+                "text": "Year Of Award"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Ch.Nageswar Rao"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2023-2024"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "M.Pavan Kumar"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2022-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "M.Madhavi Latha"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2022-2023"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "P.Posu Babu"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2021-2022"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.D.Reddy Babu"
+              },
+              {
+                "tag": "td",
+                "text": "professor"
+              },
+              {
+                "tag": "td",
+                "text": "2021-2022"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "K.GEETHA PRASANTHI"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2020-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7"
+              },
+              {
+                "tag": "td",
+                "text": "CH.RAJESH"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2020-2021"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8"
+              },
+              {
+                "tag": "td",
+                "text": "B.YASWANTH RAJU"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "2019-2020"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Faculty Achievements"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Name Of The Faculty"
+              },
+              {
+                "tag": "th",
+                "text": "Designation"
+              },
+              {
+                "tag": "th",
+                "text": "Achievement/Name of the Award"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. D.Reddy Babu"
+              },
+              {
+                "tag": "td",
+                "text": "Professor."
+              },
+              {
+                "tag": "td",
+                "text": "Best Researcher Award"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "sourceIndex": 7,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "I Year Inaugural Function - 2021"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/1.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/3.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/4.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Yoga and meditation organised by Art of Living"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/5.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/6.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/7.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/8.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Motivational Classes by Principal Sir - 2021"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/9.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/12.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/13.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/14.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Blood Donation Camp - 2021"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/10.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/11.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "A one day Workshop conducted on \"Skill Development Programme\" on 9th Jan 2017"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/1_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/2_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "A one day Workshop conducted on \"TECH TALENTZ EXPO\" on 7th Jan 2017"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/3_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/4_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/5_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Technology Entrepreneurship Programme On 3rd, Jan, 2017"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/7_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/8_2.jpg",
+              "alt": "ash",
+              "caption": "ash"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/9_2.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/10_2.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "A One Day Workshop on Entrepreneurship on 27th, Dec, 2016"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/11_2.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/12_2.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/13_2.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/14_2.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/15.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/16.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "A Two Day Workshop on \"WEB ENTREPRENEURSHIP\" 26th, Feb, 2016 to 27th, Feb.2016."
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/ash/gallery/17.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/18.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/19.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/20.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/21.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/22.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/23.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            },
+            {
+              "src": "/college_assets/departments/ash/gallery/24.jpg",
+              "alt": "ash Dept seminar",
+              "caption": "ash Dept seminar"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Mr./Ms. Chanukya Competition conducted by Dept of AS&H"
+        },
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "WIll Be Updted Soon"
+        }
+      ]
+    },
+    {
+      "id": "best-practices",
+      "label": "Best Practices",
+      "sourceIndex": 8,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Student monitoring"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Displaying motivational quotations in class room on black board"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Displaying new English words in class room on black board"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Quoting Birthday wishes to the students"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Encouraging merit students by giving merit certificates"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Rewards to students having 100% attendance"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7"
+              },
+              {
+                "tag": "td",
+                "text": "Providing facilities to faculty to attend/participate in seminars/workshops/conferences"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8"
+              },
+              {
+                "tag": "td",
+                "text": "Providing Department library facilities to students and faculty"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9"
+              },
+              {
+                "tag": "td",
+                "text": "Incentives to faculty for outstanding contribution"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "Academic leave for thesis preparation"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-tables",
+      "label": "Time Tables",
+      "sourceIndex": 9,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2024-2025 I SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/24-25_ash_tt.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/24-25%20ash%20tt.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2023-2024 II SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/TIME_TABLE_23-24_SEM_2.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/TIME%20TABLE%2023-24%20SEM%202.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2023-2024 I SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/TIME_TABLE_23-24_SEM_1.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/TIME%20TABLE%2023-24%20SEM%201.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2021-2022 II SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/2021-22SEM2.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/2021-22SEM2.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2021-2022 I SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/21-22_1-1.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/21-22%201-1.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2020-2021 II SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/20-21_1-2.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/20-21%201-2.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2020-2021 I SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/20-21_1-1.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/20-21%201-1.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View 2019-2020 II SEM Time Table",
+              "href": "/college_assets/departments/ash/time_tables/Branch_wise_2019-20_II_Semester.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/Branch%20wise%202019-20,%20%20II%20Semester.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "View Time Table",
+              "href": "/college_assets/departments/ash/time_tables/ash_timetables.pdf",
+              "originalHref": "https://www.tecnrt.org/docs/ash/ash_timetables.pdf",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

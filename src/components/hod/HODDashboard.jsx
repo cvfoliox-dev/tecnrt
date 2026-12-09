@@ -92,6 +92,7 @@ export default function HODDashboard() {
         @media (max-width: 900px) {
           .portal-sidebar { width: 100% !important; position: static !important; }
           .container-wide { flex-direction: column !important; }
+          .container-wide > main { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
         }
       `}</style>
     </div>

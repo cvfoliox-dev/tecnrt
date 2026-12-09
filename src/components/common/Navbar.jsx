@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
-import { 
-  Menu, 
-  X, 
-  ChevronDown 
+import {
+  Menu,
+  X,
+  ChevronDown,
+  GraduationCap,
+  ShieldCheck,
 } from 'lucide-react';
 
 export default function Navbar() {
@@ -13,11 +15,18 @@ export default function Navbar() {
   const [openDropdown, setOpenDropdown] = useState(null);
   const [openAccordion, setOpenAccordion] = useState(null);
   const location = useLocation();
+  const navigate = useNavigate();
 
-  const handleOpenLogin = (role = 'student') => {
-    setLoginModalRole(role);
-    setLoginModalOpen(true);
+  const handleOpenTecLogin = () => {
     setMobileMenuOpen(false);
+    setOpenDropdown(null);
+    navigate('/tec-login', { state: { from: location.pathname } });
+  };
+
+  const handleOpenStudentLogin = () => {
+    setMobileMenuOpen(false);
+    setLoginModalRole('student');
+    setLoginModalOpen(true);
   };
 
   // Close mobile drawer on route change
@@ -182,6 +191,7 @@ export default function Navbar() {
     location.pathname === '/index.php';
 
   return (
+    <>
     <header className="tec-site-header" style={{ position: 'sticky', top: 0, zIndex: 900, background: '#ffffff', boxShadow: '0 2px 10px rgba(0,0,0,0.06)' }}>
       {/* 1. Desktop Top Micro-bar: Verified College Contact Info & EAPCET Badge without decorative icons */}
       <div className="tec-top-contact-bar" style={{ background: '#0e2154', color: '#e5e2dc', fontSize: '0.78rem', padding: '0.35rem 0', borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
@@ -328,7 +338,7 @@ export default function Navbar() {
             />
           </div>
 
-          {/* Header Actions (Portal Login & Mobile Hamburger) */}
+          {/* Header Actions (Student Login, TEC Login & Mobile Hamburger) */}
           <div 
             className="tec-header-actions"
             style={{ 
@@ -338,31 +348,60 @@ export default function Navbar() {
               flexShrink: 0 
             }}
           >
-            {/* Portal Login Button */}
-            <button 
-              onClick={() => handleOpenLogin('student')}
-              className="btn btn-outline-primary portal-login-btn"
-              style={{ 
-                display: 'inline-flex', 
-                alignItems: 'center', 
+            {/* Separate Student Login Button */}
+            <button
+              type="button"
+              onClick={handleOpenStudentLogin}
+              className="btn student-login-btn"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
                 justifyContent: 'center',
-                fontWeight: 700, 
-                whiteSpace: 'nowrap', 
-                padding: '0.45rem 0.95rem', 
-                minHeight: '44px',
+                gap: '0.38rem',
+                fontWeight: 700,
+                whiteSpace: 'nowrap',
+                padding: '0.45rem 0.85rem',
+                minHeight: '42px',
                 fontSize: '0.82rem',
                 color: '#0e2154',
-                borderColor: '#0e2154',
-                borderWidth: '1.5px',
+                border: '1.5px solid #0e2154',
                 borderRadius: '8px',
-                backgroundColor: 'transparent',
-                transition: 'all 0.15s ease'
+                backgroundColor: '#ffffff',
+                cursor: 'pointer',
+                transition: 'all 0.15s ease',
               }}
-              title="Access College Management Portals"
-              aria-label="Student & HOD Portal Login"
+              aria-label="Student Login"
             >
-              <span className="portal-btn-label">Portal Login</span>
-              <span className="portal-btn-label-mobile">Portal</span>
+              <GraduationCap size={15} className="tec-header-btn-icon" />
+              <span>Student Login</span>
+            </button>
+
+            {/* TEC Login Button (Replaces Portal Login) */}
+            <button
+              type="button"
+              onClick={handleOpenTecLogin}
+              className="btn tec-login-btn"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '0.38rem',
+                fontWeight: 700,
+                whiteSpace: 'nowrap',
+                padding: '0.45rem 0.9rem',
+                minHeight: '42px',
+                fontSize: '0.82rem',
+                color: '#ffffff',
+                border: '1.5px solid #0e2154',
+                borderRadius: '8px',
+                backgroundColor: '#0e2154',
+                cursor: 'pointer',
+                transition: 'all 0.15s ease',
+              }}
+              aria-label="TEC Login"
+            >
+              <ShieldCheck size={15} className="tec-header-btn-icon" style={{ color: '#fbbf24' }} />
+              <span>TEC Login</span>
             </button>
 
             {/* Mobile Hamburger Menu Toggle */}
@@ -754,23 +793,50 @@ export default function Navbar() {
               Contact
             </Link>
 
-            {/* Portal CTA at Drawer Base */}
-            <div style={{ marginTop: '0.85rem', paddingTop: '0.85rem', borderTop: '1px solid #e2e8f0' }}>
-              <button 
-                onClick={() => handleOpenLogin('student')}
+            {/* Portal CTAs at Drawer Base */}
+            <div style={{ marginTop: '0.85rem', paddingTop: '0.85rem', borderTop: '1px solid #e2e8f0', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+              <button
+                type="button"
+                onClick={handleOpenTecLogin}
                 className="btn btn-primary"
-                style={{ 
-                  width: '100%', 
-                  padding: '0.75rem 1rem', 
-                  fontSize: '0.88rem', 
+                style={{
+                  width: '100%',
+                  padding: '0.72rem 1rem',
+                  fontSize: '0.88rem',
                   fontWeight: 700,
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  gap: '0.5rem'
+                  gap: '0.5rem',
+                  background: '#0e2154',
+                  borderColor: '#0e2154',
+                  color: '#ffffff',
                 }}
               >
-                Open College Portal
+                <ShieldCheck size={16} style={{ color: '#fbbf24' }} />
+                <span>TEC Login</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleOpenStudentLogin}
+                className="btn"
+                style={{
+                  width: '100%',
+                  padding: '0.7rem 1rem',
+                  fontSize: '0.88rem',
+                  fontWeight: 700,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '0.5rem',
+                  background: '#ffffff',
+                  border: '1.5px solid #0e2154',
+                  color: '#0e2154',
+                  borderRadius: '8px',
+                }}
+              >
+                <GraduationCap size={16} />
+                <span>Student Login</span>
               </button>
             </div>
           </div>
@@ -876,12 +942,12 @@ export default function Navbar() {
             text-overflow: ellipsis !important;
           }
           .tec-brand-subtitle {
-            font-size: clamp(0.52rem, 2.2vw, 0.65rem) !important;
+            font-size: clamp(0.47rem, 1.85vw, 0.62rem) !important;
             margin-top: 0.1rem !important;
             white-space: nowrap !important;
             overflow: hidden !important;
             text-overflow: ellipsis !important;
-            gap: 0.2rem !important;
+            gap: 0.18rem !important;
             max-width: 100% !important;
           }
           .tec-header-logos-desktop {
@@ -893,14 +959,13 @@ export default function Navbar() {
             gap: 0.35rem !important;
             flex-shrink: 0 !important;
           }
-          .portal-btn-label { display: none !important; }
-          .portal-btn-label-mobile { display: inline !important; }
           .tec-estd-tag { display: none !important; }
-          .portal-login-btn {
-            padding: 0.35rem 0.55rem !important;
-            min-height: 38px !important;
-            font-size: 0.76rem !important;
-            gap: 0.25rem !important;
+          .student-login-btn,
+          .tec-login-btn {
+            padding: 0.34rem 0.52rem !important;
+            min-height: 36px !important;
+            font-size: 0.72rem !important;
+            gap: 0.24rem !important;
             border-radius: 6px !important;
             flex-shrink: 0 !important;
           }
@@ -937,12 +1002,25 @@ export default function Navbar() {
           }
         }
 
+        @media (max-width: 480px) {
+          .tec-header-btn-icon {
+            display: none !important;
+          }
+          .student-login-btn,
+          .tec-login-btn {
+            padding: 0.3rem 0.44rem !important;
+            min-height: 34px !important;
+            font-size: 0.69rem !important;
+          }
+        }
+
         @media (max-width: 370px) {
-          .portal-btn-label-mobile { display: none !important; }
-          .portal-login-btn {
-            padding: 0.35rem !important;
-            min-width: 36px !important;
-            justify-content: center !important;
+          .tec-estd-tag { display: none !important; }
+          .student-login-btn,
+          .tec-login-btn {
+            padding: 0.28rem 0.42rem !important;
+            min-height: 34px !important;
+            font-size: 0.66rem !important;
           }
           .mobile-nav-toggle {
             min-width: 36px !important;
@@ -1023,9 +1101,17 @@ export default function Navbar() {
         .tec-mobile-accordion-btn:focus-visible,
         .tec-mobile-sublink:focus-visible,
         .mobile-nav-toggle:focus-visible,
-        .portal-login-btn:focus-visible {
+        .student-login-btn:focus-visible,
+        .tec-login-btn:focus-visible {
           outline: 2px solid #f59e0b;
           outline-offset: 2px;
+        }
+        .student-login-btn:hover {
+          background-color: #eff6ff !important;
+        }
+        .tec-login-btn:hover {
+          background-color: #1e3a8a !important;
+          border-color: #1e3a8a !important;
         }
 
         .tec-mobile-accordion-group {
@@ -1091,5 +1177,6 @@ export default function Navbar() {
         }
       `}</style>
     </header>
+    </>
   );
 }

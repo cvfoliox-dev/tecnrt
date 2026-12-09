@@ -24,6 +24,7 @@ const NIRFPage = lazy(() => import('./pages/NIRFPage'));
 const GalleryPage = lazy(() => import('./pages/GalleryPage'));
 const FeedbackPage = lazy(() => import('./pages/FeedbackPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
+const TecLoginPage = lazy(() => import('./pages/TecLoginPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 // Internal Portal Suites (Code-Split / Lazy-Loaded Only on Authentication)
@@ -61,6 +62,7 @@ export default function App() {
   const { currentUser, quickSwitchRole, toasts, removeToast } = useAuth();
   const location = useLocation();
   const navigate = useNavigate();
+  const isTecLoginRoute = location.pathname === '/tec-login' || location.pathname.startsWith('/tec-login/');
 
   // Scroll to top on route change
   useEffect(() => {
@@ -93,8 +95,17 @@ export default function App() {
         {currentUser.role === 'hod' && <HODDashboard />}
       </Suspense>
 
-      {/* 2. Primary Public Website Routes */}
-      {currentUser.role === 'public' && (
+      {/* 2. Full-Page TEC Institutional Login Portal vs Primary Public Website */}
+      {currentUser.role === 'public' && isTecLoginRoute && (
+        <Suspense fallback={<PageLoadingFallback />}>
+          <Routes>
+            <Route path="/tec-login" element={<TecLoginPage />} />
+            <Route path="/tec-login/:roleId" element={<TecLoginPage />} />
+          </Routes>
+        </Suspense>
+      )}
+
+      {currentUser.role === 'public' && !isTecLoginRoute && (
         <>
           <a href="#main-content" className="skip-link">
             Skip to main content
@@ -156,13 +167,22 @@ export default function App() {
               <Route path="/departments" element={<DepartmentDetailPage />} />
               <Route path="/departments/:deptCode" element={<DepartmentDetailPage />} />
               <Route path="/cse_dept.html" element={<Navigate to="/departments/cse" replace />} />
+              <Route path="/cse_dept.php" element={<Navigate to="/departments/cse" replace />} />
               <Route path="/aiml_dept.html" element={<Navigate to="/departments/aiml" replace />} />
+              <Route path="/aiml_dept.php" element={<Navigate to="/departments/aiml" replace />} />
               <Route path="/ece_dept.html" element={<Navigate to="/departments/ece" replace />} />
+              <Route path="/ece_dept.php" element={<Navigate to="/departments/ece" replace />} />
               <Route path="/eee_dept.html" element={<Navigate to="/departments/eee" replace />} />
+              <Route path="/eee_dept.php" element={<Navigate to="/departments/eee" replace />} />
               <Route path="/mech_dept.html" element={<Navigate to="/departments/mech" replace />} />
+              <Route path="/mech_dept.php" element={<Navigate to="/departments/mech" replace />} />
               <Route path="/civil_dept.html" element={<Navigate to="/departments/civil" replace />} />
+              <Route path="/civil_dept.php" element={<Navigate to="/departments/civil" replace />} />
               <Route path="/IT_dept.html" element={<Navigate to="/departments/it" replace />} />
+              <Route path="/IT_dept.php" element={<Navigate to="/departments/it" replace />} />
+              <Route path="/it_dept.php" element={<Navigate to="/departments/it" replace />} />
               <Route path="/ash_dept.html" element={<Navigate to="/departments/ash" replace />} />
+              <Route path="/ash_dept.php" element={<Navigate to="/departments/ash" replace />} />
 
               {/* Examination Cell */}
               <Route path="/examination" element={<Navigate to="/examination/notifications" replace />} />

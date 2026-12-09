@@ -1,5 +1,13 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { 
+  authApi, 
+  studentApi, 
+  hodApi, 
+  adminApi, 
+  setAuthToken, 
+  getAuthToken 
+} from '../services/api';
+import { 
   INITIAL_STUDENTS, 
   FACULTY_MEMBERS, 
   DEPARTMENTS, 
@@ -118,16 +126,156 @@ export function AuthProvider({ children }) {
     }
   };
 
-  // Explicit login with credentials simulation
-  const loginWithCredentials = ({ role, username, password, branch }) => {
+  // Authentication with Backend integration and local state management
+  const loginWithCredentials = async ({ role, username, password, branch }) => {
     if (role === 'faculty') {
       return { success: false, message: "Faculty Portal has been permanently discontinued." };
     }
 
+    const cleanUsername = username ? username.trim() : '';
+    const cleanPassword = password ? password.trim() : '';
+
+    // 1. Attempt Real Backend API Authentication
+    try {
+      const authData = await authApi.login(cleanUsername, cleanPassword);
+      if (authData?.token) {
+        setAuthToken(authData.token);
+        const userRole = (authData.user?.role || role).toLowerCase();
+
+        if (userRole === 'student') {
+          let studentProfile = null;
+          try {
+            const [profileRes, dashRes] = await Promise.all([
+              studentApi.getProfile(),
+              studentApi.getDashboard()
+            ]);
+            studentProfile = {
+              rollNumber: authData.user.username,
+              name: profileRes.fullName || dashRes.name,
+              department: profileRes.departmentId || dashRes.department,
+              year: profileRes.year || dashRes.year,
+              semester: profileRes.semester || dashRes.semester,
+              section: profileRes.section || dashRes.section,
+              admissionNumber: profileRes.admissionNumber,
+              course: profileRes.course || 'B.Tech',
+              cgpa: profileRes.cgpa || dashRes.cgpa,
+              profileCompletion: profileRes.profileCompletion || 100,
+              profileStatus: profileRes.profileStatus || 'Complete',
+              attendanceOverall: dashRes.attendanceOverall || 0,
+              status: profileRes.status || 'Active',
+              accountStatus: profileRes.accountStatus || 'ACTIVE',
+              dob: profileRes.dob || '',
+              gender: profileRes.gender || '',
+              bloodGroup: profileRes.bloodGroup || '',
+              phone: profileRes.studentMobile || '',
+              email: `${authData.user.username.toLowerCase()}@tecnrt.org`,
+              fatherName: profileRes.fatherName || '',
+              fatherPhone: profileRes.fatherPhone || '',
+              fatherEmail: profileRes.fatherEmail || '',
+              fatherOccupation: profileRes.fatherOccupation || '',
+              motherName: profileRes.motherName || '',
+              motherOccupation: profileRes.motherOccupation || '',
+              guardianName: profileRes.guardianName || '',
+              guardianContact: profileRes.guardianContact || '',
+              currentAddress: profileRes.currentAddress || '',
+              permanentAddress: profileRes.permanentAddress || '',
+              admissionType: profileRes.admissionType || 'Convener Quota (EAPCET)',
+              admissionQuota: profileRes.admissionQuota || 'Convener Quota',
+              casteCategory: profileRes.casteCategory || '',
+              scholarshipStatus: 'Verified',
+              feeReimbursementStatus: 'Eligible',
+              mustChangePassword: authData.user.mustChangePassword
+            };
+            // Add or update in students state
+            setStudents(prev => {
+              const idx = prev.findIndex(s => s.rollNumber.toUpperCase() === studentProfile.rollNumber.toUpperCase());
+              if (idx >= 0) {
+                const next = [...prev];
+                next[idx] = { ...next[idx], ...studentProfile };
+                return next;
+              }
+              return [studentProfile, ...prev];
+            });
+          } catch (e) {
+            console.warn("Could not fetch full student details from backend:", e);
+          }
+
+          const finalProfile = studentProfile || {
+            rollNumber: authData.user.username,
+            name: authData.user.username,
+            department: 'CSE',
+            year: '4th Year',
+            semester: 'Sem 4-1',
+            section: 'A'
+          };
+
+          setCurrentUser({
+            role: 'student',
+            isAuthenticated: true,
+            profile: finalProfile,
+            mustChangePassword: authData.user.mustChangePassword
+          });
+          setActiveTab('overview');
+          setLoginModalOpen(false);
+          logAction({
+            action: "STUDENT_LOGIN",
+            details: `Student logged in via backend: ${finalProfile.rollNumber}`,
+            affectedClass: `${finalProfile.year} ${finalProfile.department}-${finalProfile.section}`
+          });
+          showToast(`Welcome back, ${finalProfile.name}!`, "success");
+          return { success: true, mustChange: authData.user.mustChangePassword };
+        }
+
+        if (userRole === 'hod') {
+          const deptId = authData.user.departmentId || branch || 'CSE';
+          const dept = DEPARTMENTS.find(d => d.id === deptId) || DEPARTMENTS[0];
+
+          let hodOverview = null;
+          try {
+            hodOverview = await hodApi.getOverview();
+          } catch (e) {
+            console.warn("Could not fetch HOD overview from backend:", e);
+          }
+
+          const hodProfile = {
+            name: dept.hod,
+            email: authData.user.username,
+            department: deptId,
+            departmentName: dept.name,
+            designation: `Head of Department (${deptId})`,
+            overview: hodOverview
+          };
+
+          setCurrentUser({
+            role: 'hod',
+            isAuthenticated: true,
+            profile: hodProfile,
+            mustChangePassword: authData.user.mustChangePassword
+          });
+          setActiveTab('department-overview');
+          setLoginModalOpen(false);
+          logAction({
+            action: "HOD_LOGIN",
+            details: `HOD logged in via backend: ${dept.hod} (${deptId} Dept)`,
+            affectedClass: `${deptId} Department`
+          });
+          showToast(`Welcome Dr. ${dept.hod} (${deptId})!`, "success");
+          return { success: true };
+        }
+      }
+    } catch (apiError) {
+      console.warn("Backend auth failed, evaluating fallback:", apiError);
+      if (apiError.status === 401 || apiError.status === 400) {
+        showToast(apiError.message || "Invalid username or password.", "error");
+        return { success: false, message: apiError.message || "Invalid credentials." };
+      }
+    }
+
+    // 2. Fallback simulation (for offline demo accounts)
     if (role === 'student') {
-      const found = students.find(s => s.rollNumber.toUpperCase() === username.trim().toUpperCase());
+      const found = students.find(s => s.rollNumber.toUpperCase() === cleanUsername.toUpperCase());
       if (!found) {
-        showToast(`Roll Number ${username} not found in registered records.`, "error");
+        showToast(`Roll Number ${cleanUsername} not found in registered records.`, "error");
         return { success: false, message: "Student roll number not registered in college records." };
       }
 
@@ -137,20 +285,15 @@ export function AuthProvider({ children }) {
         return { success: false, message: "Account pending institutional provisioning by HOD." };
       }
 
-      // Check credentials:
-      // 1. Permanent private password set by student
-      const isCustomPassword = found.password && password.trim() === found.password;
-      // 2. Temporary password issued through the provisioning process
-      const isTempPassword = found.tempPassword && password.trim() === found.tempPassword;
-      // 3. Fallback to roll number if provisioned with default key
-      const isInitialPassword = password.trim().toUpperCase() === found.rollNumber.toUpperCase();
+      const isCustomPassword = found.password && cleanPassword === found.password;
+      const isTempPassword = found.tempPassword && cleanPassword === found.tempPassword;
+      const isInitialPassword = cleanPassword.toUpperCase() === found.rollNumber.toUpperCase();
 
       if (!isCustomPassword && !isTempPassword && !isInitialPassword) {
         showToast("Incorrect password or temporary access key.", "error");
         return { success: false, message: "Invalid credentials." };
       }
 
-      // First login requires setting a private password
       const mustChange = (found.mustChangePassword !== false && (isTempPassword || isInitialPassword)) || found.accountStatus !== 'ACTIVE';
       
       setCurrentUser({
@@ -178,7 +321,7 @@ export function AuthProvider({ children }) {
         isAuthenticated: true,
         profile: {
           name: dept.hod,
-          email: username.trim() || dept.hodEmail,
+          email: cleanUsername || dept.hodEmail,
           department: dept.id,
           departmentName: dept.name,
           designation: `Head of Department (${dept.id})`
@@ -198,6 +341,7 @@ export function AuthProvider({ children }) {
   };
 
   const logout = () => {
+    setAuthToken(null);
     logAction({
       action: "USER_LOGOUT",
       details: `${currentUser.profile?.name || "User"} signed out`
@@ -213,7 +357,15 @@ export function AuthProvider({ children }) {
   };
 
   // Change password method
-  const updatePassword = (newPassword) => {
+  const updatePassword = async (newPassword) => {
+    try {
+      if (getAuthToken()) {
+        await authApi.changePassword(currentUser.profile?.password || currentUser.profile?.rollNumber || "", newPassword);
+      }
+    } catch (e) {
+      console.warn("Backend change-password notice:", e);
+    }
+
     if (currentUser.role === 'student' && currentUser.profile) {
       const roll = currentUser.profile.rollNumber;
       setStudents(prev => prev.map(s => 
@@ -242,13 +394,39 @@ export function AuthProvider({ children }) {
   };
 
   // Student creation by Faculty or HOD (PRD 5.2 & 7.1)
-  const createStudent = (newStudentData) => {
+  const createStudent = async (newStudentData) => {
     // Uniqueness check
     const rollClean = newStudentData.rollNumber.trim().toUpperCase();
     const exists = students.some(s => s.rollNumber.toUpperCase() === rollClean);
     if (exists) {
       showToast(`Roll Number ${newStudentData.rollNumber} already exists in the institutional registry!`, "error");
       return { success: false, message: "Duplicate Roll Number" };
+    }
+
+    try {
+      if (getAuthToken() && currentUser.role === 'hod') {
+        await hodApi.createStudent({
+          rollNumber: rollClean,
+          fullName: newStudentData.name.trim(),
+          shortName: newStudentData.shortName || "",
+          year: newStudentData.year || "4th Year",
+          semester: newStudentData.semester || "Sem 4-1",
+          section: newStudentData.section || "A",
+          course: "B.Tech",
+          admissionNumber: newStudentData.admissionNumber || `ADM-2024-${rollClean.slice(-4) || '0001'}`,
+          dob: newStudentData.dob || null,
+          gender: newStudentData.gender || "Not Specified",
+          bloodGroup: newStudentData.bloodGroup || "Not Specified",
+          studentMobile: newStudentData.phone || "",
+          fatherName: newStudentData.fatherName || "",
+          fatherPhone: newStudentData.fatherPhone || "",
+          fatherEmail: newStudentData.fatherEmail || "",
+          currentAddress: newStudentData.currentAddress || "",
+          permanentAddress: newStudentData.permanentAddress || ""
+        });
+      }
+    } catch (e) {
+      console.warn("Backend createStudent notice:", e);
     }
 
     const tempPass = `TEC#${rollClean.slice(-4) || '2026'}@2026`;
@@ -319,7 +497,28 @@ export function AuthProvider({ children }) {
   };
 
   // Update Student Profile (Student enters permitted info, saves immediately without HOD review)
-  const updateStudentProfile = (rollNumber, updatedFields) => {
+  const updateStudentProfile = async (rollNumber, updatedFields) => {
+    try {
+      if (getAuthToken() && currentUser.role === 'student') {
+        await studentApi.updateProfile({
+          studentMobile: updatedFields.phone || updatedFields.studentMobile,
+          currentAddress: updatedFields.currentAddress,
+          permanentAddress: updatedFields.permanentAddress,
+          bloodGroup: updatedFields.bloodGroup,
+          dob: updatedFields.dob,
+          fatherPhone: updatedFields.fatherPhone,
+          fatherEmail: updatedFields.fatherEmail,
+          fatherOccupation: updatedFields.fatherOccupation,
+          motherName: updatedFields.motherName,
+          motherOccupation: updatedFields.motherOccupation,
+          guardianName: updatedFields.guardianName,
+          guardianContact: updatedFields.guardianContact
+        });
+      }
+    } catch (e) {
+      console.warn("Backend updateProfile notice:", e);
+    }
+
     let updatedStudent = null;
     let isComplete = false;
 

@@ -1,0 +1,4924 @@
+{
+  "code": "mech",
+  "name": "Mechanical Engineering",
+  "shortName": "MECH",
+  "degrees": "B.Tech (Mechanical Engineering)",
+  "established": 2010,
+  "intake": 30,
+  "sourceUrl": "https://www.tecnrt.org/mech_dept.php",
+  "sectionsCount": 18,
+  "sections": [
+    {
+      "id": "about-department",
+      "label": "About Department",
+      "sourceIndex": 0,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "DEPARTMENT OF MECHANICAL"
+        },
+        {
+          "type": "figure",
+          "img": "/college_assets/departments/mech/about_department/mech_hod.jpg",
+          "alt": "Mech HOD",
+          "captionLines": [],
+          "link": {
+            "text": "Mr. Ch. Rajani Kumar - HOD ME",
+            "href": "/college_assets/departments/mech/about_department/Mr.RajaniKumar.pdf",
+            "isAvailable": true
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The core department offers B. Tech in Mechanical Engineering with thorough and well decorated academic planning structure for theoretical understanding and their practical applications. The intuition of the department is to develop leaders of tomorrow and conduct translational research to address major technological bottlenecks.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " The core department offers B. Tech in Mechanical Engineering with thorough and well decorated academic planning structure for theoretical understanding and their practical applications. The intuition of the department is to develop leaders of tomorrow and conduct translational research to address major technological bottlenecks. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The department has efficiently combined the traditional and futuristic laboratories to inculcate technological skills among the pursuing students. In a broad sense we have an Applied Robot Control labcollaborated with Indo-Euro Synchronization-APS GmbH–European Centre for Mechatronics-Germany, CAD/CAM lab, CNC milling lab, Thermal Engineering Lab,Machine Tools Lab, Theory of Machines Lab, Heat Transfer Lab, Metrology & Instrumentation Lab, Fluid Mechanics & Hydraulic MachinesLab, Production Technology Lab, Mechanics of Solids lab and Metallurgy Lab facilities.This creates potential career opportunities in diverse areas viz. in railways, automotive industries,powergeneration plants, medical and manufacturing industries.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " The department has efficiently combined the traditional and futuristic laboratories to inculcate technological skills among the pursuing students. In a broad sense we have an Applied Robot Control labcollaborated with Indo-Euro Synchronization-APS GmbH–European Centre for Mechatronics-Germany, CAD/CAM lab, CNC milling lab, Thermal Engineering Lab,Machine Tools Lab, Theory of Machines Lab, Heat Transfer Lab, Metrology & Instrumentation Lab, Fluid Mechanics & Hydraulic MachinesLab, Production Technology Lab, Mechanics of Solids lab and Metallurgy Lab facilities.This creates potential career opportunities in diverse areas viz. in railways, automotive industries,powergeneration plants, medical and manufacturing industries. "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The department is being nourished by dedicated teaching and research professionals and the highly skilled lab staff. Faculties of the departments are also working curiously on diverse domains of research projects. We strive to contribute towards national progress by welding together the zeal and enthusiasm of the undergraduates by reciprocating.",
+          "segments": [
+            {
+              "type": "text",
+              "text": " The department is being nourished by dedicated teaching and research professionals and the highly skilled lab staff. Faculties of the departments are also working curiously on diverse domains of research projects. We strive to contribute towards national progress by welding together the zeal and enthusiasm of the undergraduates by reciprocating. "
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Vision Of The Department"
+        },
+        {
+          "type": "paragraph",
+          "text": "To become a centre for academic excellence in building the multi-skilled mechanical engineering professionals as globally competitive leaders empowered by technical expertise, innovation, research, the knowledge of cutting edge technologies, employability and higher education with socio-ethical and entrepreneurial values for the rural development.",
+          "segments": [
+            {
+              "type": "text",
+              "text": "To become a centre for academic excellence in building the multi-skilled mechanical engineering professionals as globally competitive leaders empowered by technical expertise, innovation, research, the knowledge of cutting edge technologies, employability and higher education with socio-ethical and entrepreneurial values for the rural development."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Mission Of The Department"
+        },
+        {
+          "type": "paragraph",
+          "text": "To develop the high quality mechanical engineers with in-depth fundamentals , intellectuality adopt, professionally deft, innovative research capabilities , exemplary skills and competence to use cutting edge technology for the progress of mankind, training and adoption to changing technological environment by providing high quality instruction, infra, faculty, modern teaching and learning methods by imbibing the socio-ethical and entrepreneurial values as the inner strength for the rural development.",
+          "segments": [
+            {
+              "type": "text",
+              "text": "To develop the high quality mechanical engineers with in-depth fundamentals , intellectuality adopt, professionally deft, innovative research capabilities , exemplary skills and competence to use cutting edge technology for the progress of mankind, training and adoption to changing technological environment by providing high quality instruction, infra, faculty, modern teaching and learning methods by imbibing the socio-ethical and entrepreneurial values as the inner strength for the rural development."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "PROGAMME EDUCATIONAL OBJECTIVES (PEO ‘s)"
+        },
+        {
+          "type": "paragraph",
+          "text": "1.Preparation: To strengthen the learners with cognizant knowledge in fundamental concepts of Engineering Mathematics, Applied Sciences and basic engineering subjects for problem analysis, comprehend to develop solutions for hardware, software and other tools in the area of Mechanical Engineering.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "1.Preparation:"
+            },
+            {
+              "type": "text",
+              "text": " To strengthen the learners with cognizant knowledge in fundamental concepts of Engineering Mathematics, Applied Sciences and basic engineering subjects for problem analysis, comprehend to develop solutions for hardware, software and other tools in the area of Mechanical Engineering."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Core Competence: To enable the learners with core curriculum knowledge in theory and practical of mechanical engineering to develop the innovative skills in design, critical analysis, simulation, investigation of complex problems, reasoning, manufacturing, development & testing knowledge for offering solutions to real life problems related to the field of Mechanical Engineering.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "2. Core Competence:"
+            },
+            {
+              "type": "text",
+              "text": " To enable the learners with core curriculum knowledge in theory and practical of mechanical engineering to develop the innovative skills in design, critical analysis, simulation, investigation of complex problems, reasoning, manufacturing, development & testing knowledge for offering solutions to real life problems related to the field of Mechanical Engineering."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Breadth Knowledge: To mould the learners with breadth knowledge in mechanical engineering to lead the team work in developing field exposure, operation, maintenance of machines along with lifelong learning, communicative abilities and aptitude of project management & finance with entrepreneurial values for the industrial development.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "3. Breadth Knowledge:"
+            },
+            {
+              "type": "text",
+              "text": " To mould the learners with breadth knowledge in mechanical engineering to lead the team work in developing field exposure, operation, maintenance of machines along with lifelong learning, communicative abilities and aptitude of project management & finance with entrepreneurial values for the industrial development."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Advanced Professional knowledge: Incorporating a system of multi-disciplinary approach and development of R&D skills by MOUs with premier industries and institutions, interacting with training sessions and visits to renowned industries for the learners to have awareness in the latest trends of Modern Tools of Mechanics, Mechatronics, Robotics etc… to cater the escalating needs of society.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "4. Advanced Professional knowledge:"
+            },
+            {
+              "type": "text",
+              "text": " Incorporating a system of multi-disciplinary approach and development of R&D skills by MOUs with premier industries and institutions, interacting with training sessions and visits to renowned industries for the learners to have awareness in the latest trends of Modern Tools of Mechanics, Mechatronics, Robotics etc… to cater the escalating needs of society."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Career Development and ethics: To enable the learners with the aptitude of competitive knowledge of real time requirement of cutting edge technologies of intellectually adept to promote employability, higher education and imbibing ethical, social and eco-friendly atmosphere.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "5. Career Development and ethics: "
+            },
+            {
+              "type": "text",
+              "text": "To enable the learners with the aptitude of competitive knowledge of real time requirement of cutting edge technologies of intellectually adept to promote employability, higher education and imbibing ethical, social and eco-friendly atmosphere."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "PROGRAM SPECIFIC OUTCOMES (PSO’s)"
+        },
+        {
+          "type": "paragraph",
+          "text": "PSO1: The students will be able to apply principles of thermal engineering, product design and development including applications appropriate to the mechanical engineering discipline.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PSO1:"
+            },
+            {
+              "type": "text",
+              "text": " The students will be able to apply principles of thermal engineering, product design and development including applications appropriate to the mechanical engineering discipline."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PSO2: The students will be able to get an employment in mechanical engineering and related industry and be able to participate and succeed in all competitive examinations like PGECET, GATE, CAT, GRE and TOEFL.",
+          "segments": [
+            {
+              "type": "strong",
+              "text": "PSO2:"
+            },
+            {
+              "type": "text",
+              "text": " The students will be able to get an employment in mechanical engineering and related industry and be able to participate and succeed in all competitive examinations like PGECET, GATE, CAT, GRE and TOEFL."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faculty-profile",
+      "label": "Faculty Profile",
+      "sourceIndex": 1,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "MECHANICAL Department Faculty Details",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "Sl. No."
+              },
+              {
+                "tag": "td",
+                "text": "Name of the Faculty"
+              },
+              {
+                "tag": "td",
+                "text": "Designation"
+              },
+              {
+                "tag": "td",
+                "text": "Exp. in years"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "CHANDAVOLU RAJANI KUMAR"
+              },
+              {
+                "tag": "td",
+                "text": "Professor"
+              },
+              {
+                "tag": "td",
+                "text": "20"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "PEREPI VENKATESWARA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Asso.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "8"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "NIMMAGADDA SURESH"
+              },
+              {
+                "tag": "td",
+                "text": "Asso.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "10"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "SATRASUPALLI NAGARAJU"
+              },
+              {
+                "tag": "td",
+                "text": "Asso.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "10"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "KAMINENI SRINIVASARAO"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "6"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "SANKURI MANOHAR"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "8"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7"
+              },
+              {
+                "tag": "td",
+                "text": "SHAIK MADARSA"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "8"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8"
+              },
+              {
+                "tag": "td",
+                "text": "SHAIK MOOSA"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "6"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9"
+              },
+              {
+                "tag": "td",
+                "text": "RAMESH BABU SREEPATHI"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "8"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "KALYAN EDARA KALYAN EDARA"
+              },
+              {
+                "tag": "td",
+                "text": "Asso.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "12"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "11"
+              },
+              {
+                "tag": "td",
+                "text": "DORADLA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Asst.Prof"
+              },
+              {
+                "tag": "td",
+                "text": "6"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laboratories",
+      "label": "Laboratories",
+      "sourceIndex": 2,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Theory of Machines Lab"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0030.jpg",
+              "alt": "mech dept g2",
+              "caption": "mech dept g2"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0031.jpg",
+              "alt": "mech labs",
+              "caption": "mech labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0032.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0033.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0034.jpg",
+              "alt": "mech labs",
+              "caption": "mech labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0035.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0036.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0037.jpg",
+              "alt": "mech labs",
+              "caption": "mech labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/IMG-20191218-WA0038.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Mechanical Laboratories"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/laboratories/1.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/2.jpg",
+              "alt": "mech labs",
+              "caption": "mech labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/3.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/4.jpg",
+              "alt": "labs",
+              "caption": "labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/5.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/6.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/7.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/8.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/9.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            },
+            {
+              "src": "/college_assets/departments/mech/laboratories/10.jpg",
+              "alt": "mech dept labs",
+              "caption": "mech dept labs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "label": "Result",
+      "sourceIndex": 3,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/result/Mech_Result_19.png",
+              "alt": "mech results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/mech/result/mech_result1.jpg",
+              "alt": "mech results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/mech/result/mech_result2.jpg",
+              "alt": "mech results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/mech/result/mech_result3.jpg",
+              "alt": "mech results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/mech/result/mech_result4.jpg",
+              "alt": "mech results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/mech/result/mech_results_2016.jpg",
+              "alt": "mech results",
+              "caption": ""
+            },
+            {
+              "src": "/college_assets/departments/mech/result/mech_results2_2016.jpg",
+              "alt": "mech results",
+              "caption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-tables",
+      "label": "Time Tables",
+      "sourceIndex": 4,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/time_tables/Mech_TT.jpg",
+              "alt": "",
+              "caption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syllabus",
+      "label": "Syllabus",
+      "sourceIndex": 5,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Click Download Button to Download the Syllabus",
+          "headerRowCount": 0,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "Department of MECHANICAL",
+                "rowspan": 3
+              },
+              {
+                "tag": "td",
+                "text": "R19 I Year SYLLABUS"
+              },
+              {
+                "tag": "td",
+                "text": "",
+                "links": [
+                  {
+                    "text": "Download",
+                    "href": "/college_assets/departments/mech/syllabus/R19_ME.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/mech/R19_ME.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R16 SYLLABUS"
+              },
+              {
+                "tag": "td",
+                "text": "",
+                "links": [
+                  {
+                    "text": "Download",
+                    "href": "/college_assets/departments/mech/syllabus/R16_MECH.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/mech/R16_MECH.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "R13 SYLLABUS"
+              },
+              {
+                "tag": "td",
+                "text": "",
+                "links": [
+                  {
+                    "text": "Download",
+                    "href": "/college_assets/departments/mech/syllabus/R13_MECH.pdf",
+                    "originalHref": "https://www.tecnrt.org/docs/mech/R13_MECH.pdf",
+                    "isAvailable": true,
+                    "status": 200
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "university-exam-papers",
+      "label": "University Exam Papers",
+      "sourceIndex": 6,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "2018-19",
+              "href": "/college_assets/departments/eee/university_exam_papers/2018.rar",
+              "originalHref": "https://www.tecnrt.org/docs/eee/2018.rar",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "2019-20",
+              "href": "/college_assets/departments/eee/university_exam_papers/2019.rar",
+              "originalHref": "https://www.tecnrt.org/docs/eee/2019.rar",
+              "isAvailable": true,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "I YEAR I SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/I-I.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "I YEAR II SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/I-II.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "II YEAR I SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/II-I.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "II YEAR II SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/II-II.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "III YEAR I SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/III-I.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "III YEAR II SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/III-II.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "IV YEAR I SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/IV-I.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        },
+        {
+          "type": "downloads",
+          "items": [
+            {
+              "text": "IV YEAR II SEMESTER",
+              "href": null,
+              "originalHref": "https://www.tecnrt.org/docs/mech/IV-II.rar",
+              "isAvailable": false,
+              "status": 404
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "professional-body",
+      "label": "Professional Body",
+      "sourceIndex": 7,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "IEI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tirumala Engineering College has Inaugurated IEI student forum on 25-04-2013. We invited Dr. Naveen Ravela, Director of VVIT Colleges as chief guest. He gave some techniques to our students to develop in their technical and personal life. He also mentioned that of they got membership in this forum students will get a special preference in their future studies and in jobs.",
+          "segments": [
+            {
+              "type": "text",
+              "text": "Tirumala Engineering College has Inaugurated IEI student forum on 25-04-2013. We invited Dr. Naveen Ravela, Director of VVIT Colleges as chief guest. He gave some techniques to our students to develop in their technical and personal life. He also mentioned that of they got membership in this forum students will get a special preference in their future studies and in jobs."
+            }
+          ]
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/professional_body/img.gif",
+              "alt": "mechanical",
+              "caption": "mechanical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faculty-achievements",
+      "label": "Faculty Achivements",
+      "sourceIndex": 8,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Journal's"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.NO"
+              },
+              {
+                "tag": "th",
+                "text": "Faculty name"
+              },
+              {
+                "tag": "th",
+                "text": "Title"
+              },
+              {
+                "tag": "th",
+                "text": "Authors"
+              },
+              {
+                "tag": "th",
+                "text": "Journal Name/ISSN NO"
+              },
+              {
+                "tag": "th",
+                "text": "Volume/YEAR"
+              },
+              {
+                "tag": "th",
+                "text": "Page no s"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "01"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Effect of heat treatment on wear behaviour of duplex coatings on Ti6Al4V"
+              },
+              {
+                "tag": "td",
+                "text": "K. Raghu Ram Mohan Reddy , Dr. M. M. M. Sarcar, Dr. N. Ramanaiah"
+              },
+              {
+                "tag": "td",
+                "text": "ELSEVIER Procedia Engineering"
+              },
+              {
+                "tag": "td",
+                "text": "2013"
+              },
+              {
+                "tag": "td",
+                "text": "888-895"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "02"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Tribological behaviour of WC Co/NiCrAlY coatings on Ti6Al4V"
+              },
+              {
+                "tag": "td",
+                "text": "K. Raghu Ram Mohan Reddy , Dr. M. M. M. Sarcar , Dr. N. Ramanaiah"
+              },
+              {
+                "tag": "td",
+                "text": "International Journal of Advanced Science and Technology"
+              },
+              {
+                "tag": "td",
+                "text": "2013"
+              },
+              {
+                "tag": "td",
+                "text": "37-44"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "03"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Microstructural evolution of the WC-Co/NiCrAlY duplex coating system on Ti6Al4V and its influence on mechanical properties"
+              },
+              {
+                "tag": "td",
+                "text": "K. Raghu Ram Mohan Reddy , Dr. N. Ramanaiah, Dr. M. M. M. Sarcar"
+              },
+              {
+                "tag": "td",
+                "text": "ELSEVIER Procedia Engineering"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              },
+              {
+                "tag": "td",
+                "text": "326-334"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "04"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Corrosion behaviour of duplex coatings"
+              },
+              {
+                "tag": "td",
+                "text": "K. Raghu Ram Mohan Reddy , Dr. N. Ramanaiah, Dr. M. M. M.Sarcar"
+              },
+              {
+                "tag": "td",
+                "text": "Journal of King Saud University- Engineering Sciences, In Press DOI: 10.1016/j.jksues"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "05"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Effect of heat treatment on corrosion behaviour of duplex coatings"
+              },
+              {
+                "tag": "td",
+                "text": "K. Raghu Ram Mohan Reddy , Dr. N. Ramanaiah, Dr. M. M. M. Sarcar"
+              },
+              {
+                "tag": "td",
+                "text": "Journal of King Saud University - Engineering Sciences, In Press DOI: 10.1016/j.jksues.2014.08.002."
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "06"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Selection of optimal lighting conditions for surface texture measurement on inclined machined surfaces"
+              },
+              {
+                "tag": "td",
+                "text": "Balla Srinivasa Prasad, S Phani Kumar, K Ragu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "International Journal of Advanced Engineering Applications, 2, (2013),"
+              },
+              {
+                "tag": "td",
+                "text": "2013"
+              },
+              {
+                "tag": "td",
+                "text": "8-16"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "07"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "Optimization Of Surface Roughness In Face Turning Operation In Machining Of EN-8"
+              },
+              {
+                "tag": "td",
+                "text": "K. Adarsh Kumar ,Ch.Ratnam , BSN Murthy, B.Satish Ben , K. Raghu Ram Mohan Reddy"
+              },
+              {
+                "tag": "td",
+                "text": "International Journal Of Engineering Science Advanced Technology"
+              },
+              {
+                "tag": "td",
+                "text": "Volume-2, Issue-4,(2012)"
+              },
+              {
+                "tag": "td",
+                "text": "807 812"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "08"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.V. V. Kondaiah"
+              },
+              {
+                "tag": "td",
+                "text": "Parameter Estimation of solid cylindrical electromagnetic actuator using Radial Basis Function Neural Networks’"
+              },
+              {
+                "tag": "td",
+                "text": "V. V. Kondaiah, J. S. Rao, V. V. S. Rao"
+              },
+              {
+                "tag": "td",
+                "text": "Springer journal of LNEE"
+              },
+              {
+                "tag": "td",
+                "text": "DOI 10.1007/978-81-322-2728-1_31"
+              },
+              {
+                "tag": "td",
+                "text": "349-364"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "09"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.Anil kumar Garikapati"
+              },
+              {
+                "tag": "td",
+                "text": "Devlopment of software using mat lab for design optimisation of brake for mini bike"
+              },
+              {
+                "tag": "td",
+                "text": "Anil kumar Garikapati"
+              },
+              {
+                "tag": "td",
+                "text": "IOSR"
+              },
+              {
+                "tag": "td",
+                "text": "12,Issue 6"
+              },
+              {
+                "tag": "td",
+                "text": "24-29"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": ""
+              },
+              {
+                "tag": "td",
+                "text": "Mr.Anil kumar Garikapati"
+              },
+              {
+                "tag": "td",
+                "text": "Evaluation of Optimum Pattern of Blow Holes to enhance Damping in Casting Structures"
+              },
+              {
+                "tag": "td",
+                "text": "Anil kumar Garikapati"
+              },
+              {
+                "tag": "td",
+                "text": "International Journal of Engineering Research Technology (IJERT) ISSN: 2278-0181:"
+              },
+              {
+                "tag": "td",
+                "text": "Vol. 5 Issue 02, February-2016 http://dx.doi.org/10.17577/IJERTV5IS020295"
+              },
+              {
+                "tag": "td",
+                "text": "297-303"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.Nasar Shaik,"
+              },
+              {
+                "tag": "td",
+                "text": "Analysis of Performance and Emission Characteristics of a LHR CIEngine Fuelled with Biodiesel Derived from Neem Oil at Various InjectionPressures."
+              },
+              {
+                "tag": "td",
+                "text": "N. Malleswara Rao, Gosangi Narasa Raju, Alapati Ramakrishna, Nasar Shaik,"
+              },
+              {
+                "tag": "td",
+                "text": "IJERT ISSN: 2278- 0181 (ISO 3297:2007)"
+              },
+              {
+                "tag": "td",
+                "text": "JAN 2014"
+              },
+              {
+                "tag": "td",
+                "text": "50-55"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "11"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.K.V.Siva rao"
+              },
+              {
+                "tag": "td",
+                "text": "Detection of misalignment using motor current signature analysis"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.K.V.Siva rao"
+              },
+              {
+                "tag": "td",
+                "text": "IJERT ISSN: 2278- 0181 (ISO 3297:2007)"
+              },
+              {
+                "tag": "td",
+                "text": "Oct 2014"
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "FDP"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Faculty name"
+              },
+              {
+                "tag": "th",
+                "text": "Title"
+              },
+              {
+                "tag": "th",
+                "text": "Venue"
+              },
+              {
+                "tag": "th",
+                "text": "Dates"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "01"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.CH.Rajani kumar"
+              },
+              {
+                "tag": "td",
+                "text": "Instructional design and delivery systems"
+              },
+              {
+                "tag": "td",
+                "text": "Tirumala engineering college Narasarao petGuntur"
+              },
+              {
+                "tag": "td",
+                "text": "29/02/2016 To 5/03/2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "02"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.K.Venkata siva rao"
+              },
+              {
+                "tag": "td",
+                "text": "Instructional design and delivery systems"
+              },
+              {
+                "tag": "td",
+                "text": "Tirumala engineering college Narasarao petGuntur"
+              },
+              {
+                "tag": "td",
+                "text": "29/02/2016 To 5/03/2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "03"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.B.Yedukondalu"
+              },
+              {
+                "tag": "td",
+                "text": "Instructional design and delivery systems"
+              },
+              {
+                "tag": "td",
+                "text": "Tirumala engineering college Narasarao petGuntur"
+              },
+              {
+                "tag": "td",
+                "text": "29/02/2016 To 5/03/2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "04"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.Vijaya sagar"
+              },
+              {
+                "tag": "td",
+                "text": "Instructional design and delivery systems"
+              },
+              {
+                "tag": "td",
+                "text": "Tirumala engineering college Narasarao petGuntur"
+              },
+              {
+                "tag": "td",
+                "text": "29/02/2016 To 5/03/2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "05"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.A.Srinivas"
+              },
+              {
+                "tag": "td",
+                "text": "Instructional design and delivery systems"
+              },
+              {
+                "tag": "td",
+                "text": "Tirumala engineering college Narasarao petGuntur"
+              },
+              {
+                "tag": "td",
+                "text": "29/02/2016 To 5/03/2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "06"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.A.Srinivas"
+              },
+              {
+                "tag": "td",
+                "text": "Fundamentals of Fluid Mechanics and CFD software"
+              },
+              {
+                "tag": "td",
+                "text": "VVIT, Namboor"
+              },
+              {
+                "tag": "td",
+                "text": "29/04/2018 To 03/05/2018"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "LIST OF RATIFIED FACULTY from 2012-2016"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.NO."
+              },
+              {
+                "tag": "th",
+                "text": "NAME OF THE FACULTY"
+              },
+              {
+                "tag": "th",
+                "text": "Desigantion"
+              },
+              {
+                "tag": "th",
+                "text": "Year"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHU RAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Associate professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Mr.V.V. kONDAIAH"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. P.NAGESWARA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. T.NARASIMHA SURI"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. P.SURESH BABU"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. SK.NASAR"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. M.BALAJI NAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. E.KALYAN"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. CH.RAJANI KUMAR"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. B.YEDUKONDALA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "11."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. HUSSAIN AHAMMAD SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "12."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. A.SRINIVAS"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "13."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. K.VENKATA SIVA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Existing Ratified Faculty"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.NO."
+              },
+              {
+                "tag": "th",
+                "text": "NAME OF THE FACULTY"
+              },
+              {
+                "tag": "th",
+                "text": "Desigantion"
+              },
+              {
+                "tag": "th",
+                "text": "Year"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHU RAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Associate professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Mr.V.V. kONDAIAH"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. CH.RAJANI KUMAR"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. M.BALAJI NAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. E.KALYAN"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. SK.NASAR"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. K.VENKATA SIVA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. B.YEDUKONDALA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. HUSSAIN AHAMMAD SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. A.SRINIVAS"
+              },
+              {
+                "tag": "td",
+                "text": "Assistant professor"
+              },
+              {
+                "tag": "td",
+                "text": "2015"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Conferences/ WORKSHOPS"
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.NO"
+              },
+              {
+                "tag": "th",
+                "text": "Faculty name"
+              },
+              {
+                "tag": "th",
+                "text": "Title"
+              },
+              {
+                "tag": "th",
+                "text": "Authors"
+              },
+              {
+                "tag": "th",
+                "text": "Conferences/WORKSHOP"
+              },
+              {
+                "tag": "th",
+                "text": "Venue"
+              },
+              {
+                "tag": "th",
+                "text": "Dates"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Microstructural evolution of the WC-Co/NiCrAlY duplex coating system on Ti6Al4V and its influence on mechanical properties"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Conference on Advances in Manufacturing and Materials Engineering (ICAMME -2014)"
+              },
+              {
+                "tag": "td",
+                "text": "Departmentof mechanical engineering, NITK. Surathkal"
+              },
+              {
+                "tag": "td",
+                "text": "during 27-29 March, 2014."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "E-Foundry: Casting Design and Simulation (using the course material provided by E-Foundry Lab, IIT Bombay, Mumbai) held on 17ThFebruary, 2014"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Workshop Organised by Department of Mechanical Engineering, GITAM University,"
+              },
+              {
+                "tag": "td",
+                "text": "GITAM University, Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "17Th February, 2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Effect of heat treatment on wear behaviour of duplex coatings on Ti6Al4V"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "International Conference on Design and Manufacturing (IConDM -2013)"
+              },
+              {
+                "tag": "td",
+                "text": "Department of Mechanical Engineering, IIITD M Kancheepuram, Chennai"
+              },
+              {
+                "tag": "td",
+                "text": "18-20 July, 2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Recent Advances in Welding Metals (RAWM-2013)"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Two day National Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Department of Mechanical Engineering, Andhra University, Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "during 29-30 April, 2013."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Dry sliding wear behaviour of duplex coatings on Ti6Al4V in the conducted by the"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "One day National Conference on Latest Innovations In Mechanical Engineering (LIME -2013)"
+              },
+              {
+                "tag": "td",
+                "text": "Department of Mechanical Engineering , Andhra University, Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "on 28Th April , 2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Fatigue, Fracture and Creep of Materials and Components"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "conducted by the Department of Mechanical Engineering , Andhra University, Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "23-25 March , 2009."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "Optimisation Methods For Enginering Design"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. K.RAGHURAM MOHAN REDDY"
+              },
+              {
+                "tag": "td",
+                "text": "workshop"
+              },
+              {
+                "tag": "td",
+                "text": "orgnanised by College of Engineering , GITAM, Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "during 5-10 March, 2002"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. V.V.KONDAIAH"
+              },
+              {
+                "tag": "td",
+                "text": "Validation of thrust capacity of active magnetic bearing"
+              },
+              {
+                "tag": "td",
+                "text": "V. V. Kondaiah, J. S. Rao, V. V. S. Rao"
+              },
+              {
+                "tag": "td",
+                "text": "International CONFERENCE mechanical engineering, automation and intelligent computing"
+              },
+              {
+                "tag": "td",
+                "text": ", Bhopal,(2014) 108-112."
+              },
+              {
+                "tag": "td",
+                "text": "2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. V.V.KONDAIAH"
+              },
+              {
+                "tag": "td",
+                "text": "Estimation of Loss Factor and System Parameters of Active Magnetic Thrust Bearing using RBF Neural Networks and Differential Evolution’"
+              },
+              {
+                "tag": "td",
+                "text": "V. V. Kondaiah, J. S. Rao, V. V. S. Rao"
+              },
+              {
+                "tag": "td",
+                "text": "organized by IEEE"
+              },
+              {
+                "tag": "td",
+                "text": "IIT Kanpur"
+              },
+              {
+                "tag": "td",
+                "text": "December 2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. V.V.KONDAIAH"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. V.V.KONDAIAH"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "11."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. CH.RAJANI KUMAR"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. CH.RAJANI KUMAR"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "12."
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.BALAJI NAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.BALAJI NAIK"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "13."
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.BALAJI NAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Pressure drop analysis for a large air conditioner condenser"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.BALAJI NAIK"
+              },
+              {
+                "tag": "td",
+                "text": "National level Conference"
+              },
+              {
+                "tag": "td",
+                "text": "GVR S COLLEGE OF ENGINEERING, GUNTUR."
+              },
+              {
+                "tag": "td",
+                "text": "29/01/2016, 30/01/2016."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "14."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. NASAR SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Pressure drop analysis for a large air conditioner condenser"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. NASAR SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "National level Conference"
+              },
+              {
+                "tag": "td",
+                "text": "GVR S COLLEGE OF ENGINEERING, GUNTUR."
+              },
+              {
+                "tag": "td",
+                "text": "29/01/2016, 30/01/2016."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "15."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. NASAR SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. NASAR SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "16."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. E.KALYAN"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. E.KALYAN"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "17."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. HUSSAIN AHAMMAD SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. HUSSAIN AHAMMAD SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "18."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. HUSSAIN AHAMMAD SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "Pressure drop analysis for a large air conditioner condenser"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. HUSSAIN AHAMMAD SHAIK"
+              },
+              {
+                "tag": "td",
+                "text": "National level Conference"
+              },
+              {
+                "tag": "td",
+                "text": "GVR S COLLEGE OF ENGINEERING, GUNTUR."
+              },
+              {
+                "tag": "td",
+                "text": "29/01/2016, 30/01/2016."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "19."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. B.YEDUKONDALA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "MAT LAB"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. B.YEDUKONDALA RAO"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": ""
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "20."
+              },
+              {
+                "tag": "td",
+                "text": "Mr. P.VIJAYA SAGAR"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in mechanicalengineering"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. P.VIJAYA SAGAR"
+              },
+              {
+                "tag": "td",
+                "text": "WORKSHOP"
+              },
+              {
+                "tag": "td",
+                "text": "TEC"
+              },
+              {
+                "tag": "td",
+                "text": "27/02/2015 To 28/02/2015"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "student-achievements",
+      "label": "Student Achivements",
+      "sourceIndex": 9,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "STUDENTS ACHIEVEMENTS"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prizes won by students in various curricular /co-curricular and extra-curricular activities:",
+          "segments": [
+            {
+              "type": "text",
+              "text": "Prizes won by students in various curricular /co-curricular and extra-curricular activities:"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "SL.NO"
+              },
+              {
+                "tag": "th",
+                "text": "NAME OF STUDENT"
+              },
+              {
+                "tag": "th",
+                "text": "ACHIEVEMENT"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.T.Subba rao"
+              },
+              {
+                "tag": "td",
+                "text": "III Prize in JNTUK central zone in the event Javelin- throw"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. D. sree harsha"
+              },
+              {
+                "tag": "td",
+                "text": "Best project award in IIT jodhpur"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.A.bhargav"
+              },
+              {
+                "tag": "td",
+                "text": "Played for JNTUK central zone in volleyball"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.Mahesh"
+              },
+              {
+                "tag": "td",
+                "text": "Played for JNTUK ZONE-D in kho-kho"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. K.Krishna chaitanya"
+              },
+              {
+                "tag": "td",
+                "text": "Secured runner in the jntuk ZONE-D in Volley Ball during the year 2014-15."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. K.Krishna chaitanya team"
+              },
+              {
+                "tag": "td",
+                "text": "Played for sport carnival-2015 and stands at second place in cricket."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. K.Krishnachaitanya team"
+              },
+              {
+                "tag": "td",
+                "text": "Secured I place in state level sports competition held in Chalapathi institute of technology during the year 2016."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. P.Afzal Khan"
+              },
+              {
+                "tag": "td",
+                "text": "Received I Prize in PPT at NarasaraopetaEngineering College in the year2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. P.Afzal Khan"
+              },
+              {
+                "tag": "td",
+                "text": "Received II Prize in PPT at KHIT,Gunturheld in the year 2015."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.Pavan Teja"
+              },
+              {
+                "tag": "td",
+                "text": "Received I Prize in PPT at NarasaraopetaEngineering College held in the year 2016."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.Pavan Teja"
+              },
+              {
+                "tag": "td",
+                "text": "Received II Prize in PPT at atKHIT,Guntur held in the year 2015."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "11"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.Pavan Teja"
+              },
+              {
+                "tag": "td",
+                "text": "Received II Prize in PPT at at SaiTirumala Engineering college held in the year 2015."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "12"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.Pavan Teja"
+              },
+              {
+                "tag": "td",
+                "text": "Got I prize in the Spot Event (CAD) at Narasaraopeta Engineering College held in the year 2016."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "13"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.P.Pavan Teja Mr. P.Afzal Khan"
+              },
+              {
+                "tag": "td",
+                "text": "Presented a paper on Mg. alloys in VIT, Chennai."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specific-achievements",
+      "label": "Specific Achivements",
+      "sourceIndex": 10,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Mechanical Dept Specific Achievements"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Department have two doctorates."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "One faculty is going to get Ph.D degree at present"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Four members are registered into Ph.D degree"
+        }
+      ]
+    },
+    {
+      "id": "workshop-seminars",
+      "label": "Workshop & Seminars",
+      "sourceIndex": 11,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Workshop Details Dept Of Mech"
+        },
+        {
+          "type": "table",
+          "caption": "2019-20",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "SNo"
+              },
+              {
+                "tag": "td",
+                "text": "Workshops/Guest Lectures"
+              },
+              {
+                "tag": "td",
+                "text": "Topic"
+              },
+              {
+                "tag": "td",
+                "text": "ResourcePerson"
+              },
+              {
+                "tag": "td",
+                "text": "Date"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Positive Psychology"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. B.K.C. Ganesh, Professor, SV college of Engineering, Tirupati."
+              },
+              {
+                "tag": "td",
+                "text": "20th September 2019"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Lost Foam Casting"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. K. Chiranjeevi, Indian Metal Works"
+              },
+              {
+                "tag": "td",
+                "text": "17th December 2019"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2018-19",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "SNo"
+              },
+              {
+                "tag": "td",
+                "text": "Workshops/Guest Lectures"
+              },
+              {
+                "tag": "td",
+                "text": "Topic"
+              },
+              {
+                "tag": "td",
+                "text": "ResourcePerson"
+              },
+              {
+                "tag": "td",
+                "text": "Date"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "workshop"
+              },
+              {
+                "tag": "td",
+                "text": "NDT"
+              },
+              {
+                "tag": "td",
+                "text": "BITSNDT-VIZAG"
+              },
+              {
+                "tag": "td",
+                "text": "27th & 28th September 2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Challenges in Power Plants"
+              },
+              {
+                "tag": "td",
+                "text": "Mr. Siva Yellapu"
+              },
+              {
+                "tag": "td",
+                "text": "04th August 2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "FDP"
+              },
+              {
+                "tag": "td",
+                "text": "Applications of CFD & MATLAB in Mechanical Engineering"
+              },
+              {
+                "tag": "td",
+                "text": "N. Sunitha"
+              },
+              {
+                "tag": "td",
+                "text": "12th to 18th November, 2018"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Introduction And Advancements In Robotics"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. V. Pandu Ranga, Assistant Professor IIT Bhubaneswar."
+              },
+              {
+                "tag": "td",
+                "text": "18th December 2018"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2017-18",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "SNo"
+              },
+              {
+                "tag": "td",
+                "text": "Workshops/Guest Lectures"
+              },
+              {
+                "tag": "td",
+                "text": "Topic"
+              },
+              {
+                "tag": "td",
+                "text": "ResourcePerson"
+              },
+              {
+                "tag": "td",
+                "text": "Date"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Robotics"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. Y. Seha Rao"
+              },
+              {
+                "tag": "td",
+                "text": "5th August 2017"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Mechatronics"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. S. Rama Rao"
+              },
+              {
+                "tag": "td",
+                "text": "3rd February 2018"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2016-17",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "SNo"
+              },
+              {
+                "tag": "td",
+                "text": "Workshops/Guest Lectures"
+              },
+              {
+                "tag": "td",
+                "text": "Topic"
+              },
+              {
+                "tag": "td",
+                "text": "ResourcePerson"
+              },
+              {
+                "tag": "td",
+                "text": "Date"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "workshop"
+              },
+              {
+                "tag": "td",
+                "text": "NDT"
+              },
+              {
+                "tag": "td",
+                "text": "BITSNDT-VIZAG"
+              },
+              {
+                "tag": "td",
+                "text": "12th August 2016"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Operations and Maintenance of Thermal Power Plant"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. CH. Chittaranjan das, Addl. D.E., VTPS"
+              },
+              {
+                "tag": "td",
+                "text": "10th January 2017"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2015-16",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "SNo"
+              },
+              {
+                "tag": "td",
+                "text": "Workshops/Guest Lectures"
+              },
+              {
+                "tag": "td",
+                "text": "Topic"
+              },
+              {
+                "tag": "td",
+                "text": "ResourcePerson"
+              },
+              {
+                "tag": "td",
+                "text": "Date"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "FEM Applications and analysis."
+              },
+              {
+                "tag": "td",
+                "text": "Prof. Ch.Ratnam Principal, University college of Engineering for women Andhra University,Visakhapatnam."
+              },
+              {
+                "tag": "td",
+                "text": "17-06-2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Hybrid Vehicles"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Sudeer Prem Kumar Prof. Director of Academic Affairs, JNTUH."
+              },
+              {
+                "tag": "td",
+                "text": "20-07-2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Advances in FEM."
+              },
+              {
+                "tag": "td",
+                "text": "Dr.B.Bala Krishna murthy Professor,V.R Siddhartah Engineering College,Vijayawada"
+              },
+              {
+                "tag": "td",
+                "text": "21-09-2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Smart materials"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Ravindra Kommineni Professor HOD, Mechanical Department, RVR JC, Guntur."
+              },
+              {
+                "tag": "td",
+                "text": "14-12-2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "A FDP on Instructional design and delivery system. ."
+              },
+              {
+                "tag": "td",
+                "text": "NITTTR, Chennai"
+              },
+              {
+                "tag": "td",
+                "text": "29-02-2016 To 05-03-2016"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2014-15",
+          "headerRowCount": 0,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Recent Advances in Mechanical Engineering"
+              },
+              {
+                "tag": "td",
+                "text": "1.Mr.A.V.S. Chary(NSTL) 2.Dr.S.Kalyan Kamal(DMRL) Scientist-D 3.Dr.N.Vara Prasad(DRDO) Scientist-G 4.Dr.V.V.Subbarao, Professor,JNTUK"
+              },
+              {
+                "tag": "td",
+                "text": "27-02-2015 to 28-02-2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Advanced Finite Element Methods"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. Gupta, Professor,JNTUH ,Hyderabad."
+              },
+              {
+                "tag": "td",
+                "text": "16-06-2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Condition Monitoring"
+              },
+              {
+                "tag": "td",
+                "text": "Prof. M.R.S.Satyanarayana HOD, Dept.of Mechanical Engineering GITAM.Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "22-09-2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Nano Technology."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. J.Babu Rao Professor HOD. Dept. of Nanotechnology, AU."
+              },
+              {
+                "tag": "td",
+                "text": "17-11-2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Metal Forming"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.R.NarasimhaRao Assoc. professor,NIT Warangal,"
+              },
+              {
+                "tag": "td",
+                "text": "27-02-2015"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Recent advances in Composite Materials."
+              },
+              {
+                "tag": "td",
+                "text": "Dr.N.Ratna Prasad, Prof H.O.D,Mechanical engineering dept,VRSiddhartha engineering college"
+              },
+              {
+                "tag": "td",
+                "text": "30-03-2015"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2013-14",
+          "headerRowCount": 0,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "1."
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Applications of Thermal Engineering"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.N.V.V.S.Sudheer,Professor RVRJC College"
+              },
+              {
+                "tag": "td",
+                "text": "9-11-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Composite Materials"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.V.V.Subba Rao Professor, JNTUK, Kakinada"
+              },
+              {
+                "tag": "td",
+                "text": "24-06-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Powder Metallurgy"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Kalyan Kamal Scientist-F, DMRL, Hyderabad."
+              },
+              {
+                "tag": "td",
+                "text": "22-07-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4."
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Fracture Mechanics of composites ."
+              },
+              {
+                "tag": "td",
+                "text": "Prof. K.Ramji Director, Board of Studies, Andhra University,Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "30-08-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5."
+              },
+              {
+                "tag": "td",
+                "text": "FDP"
+              },
+              {
+                "tag": "td",
+                "text": "Metal Forming"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.R.NarasimhaRao Assoc. professor,NIT Warangal,"
+              },
+              {
+                "tag": "td",
+                "text": "18-09-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6."
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Advances in Internal Combustion Engines"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.V.Ganesan Dept. of Mechanical Engineering, IIT Madras."
+              },
+              {
+                "tag": "td",
+                "text": "21-10-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Hybrid Vehicles"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Sudeer Prem Kumar Prof. Director of Academic Affairs, JNTUH."
+              },
+              {
+                "tag": "td",
+                "text": "30-11-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Sheet Metal Forming."
+              },
+              {
+                "tag": "td",
+                "text": "Dr.N.Ravi, Professor, Department of Mechanical Engineering, IIT Delhi."
+              },
+              {
+                "tag": "td",
+                "text": "25-01-2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Advances in Materials and Processing."
+              },
+              {
+                "tag": "td",
+                "text": "Dr. Moorthy Professor, Department of Metallurgy Material Science Engineering, IISc Bangalore."
+              },
+              {
+                "tag": "td",
+                "text": "18-03-2014"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Software for FEM Applications and Analysis"
+              },
+              {
+                "tag": "td",
+                "text": "Prof. Ch.Ratnam Principal, University College of Engineering for Women Andhra University, Visakhapatnam."
+              },
+              {
+                "tag": "td",
+                "text": "21-04-2014"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2012-13",
+          "headerRowCount": 0,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "1."
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "DMMI"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.D.Srinivasulu,AssociateProfessor,KHIT"
+              },
+              {
+                "tag": "td",
+                "text": "6-10-2012."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "DMMII"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.D.Srinivasulu,AssociateProfessor,KHIT"
+              },
+              {
+                "tag": "td",
+                "text": "9-3-2013"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3."
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "DMMI"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.M.RajaRai,AssociateProfessor,ANITS College, Visakhapatnam."
+              },
+              {
+                "tag": "td",
+                "text": "3-8-2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4."
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Thermal Engineering-I"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.D.Siva Reddy,MIC College"
+              },
+              {
+                "tag": "td",
+                "text": "3-3-2013."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5."
+              },
+              {
+                "tag": "td",
+                "text": "Guest Lecture"
+              },
+              {
+                "tag": "td",
+                "text": "Material Science Metallurgy"
+              },
+              {
+                "tag": "td",
+                "text": "Mr.K.Krishna Kishore,ANU"
+              },
+              {
+                "tag": "td",
+                "text": "9-10-2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Honey Comb Structures ."
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Janardhan, Scientist-F,DRDO"
+              },
+              {
+                "tag": "td",
+                "text": "24-09-2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7."
+              },
+              {
+                "tag": "td",
+                "text": "FDP"
+              },
+              {
+                "tag": "td",
+                "text": "Nano Technology"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. J.Babu Rao Professor HOD. Dept. of Nanotechnology, AU, Visakhapatnam"
+              },
+              {
+                "tag": "td",
+                "text": "20-10-2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8."
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Smart Materials"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Ravindra Kommineni Professor HOD, Mechanical Department, RVR JC, Guntur"
+              },
+              {
+                "tag": "td",
+                "text": "29-11-2012"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "Metrology for Defence."
+              },
+              {
+                "tag": "td",
+                "text": "Dr.Hari Prasad.B Scientist-G Head of Advanced Metrology Division, HRDL, Hyderabad"
+              },
+              {
+                "tag": "td",
+                "text": "22-12-2012"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "2011-12",
+          "headerRowCount": 0,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "1."
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Advances in Manufacturing Methods"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.K.Mallikarjuna Rao Professor,JNTU Kakinda Dr . Madhusudhan Rao AU College of Engineering."
+              },
+              {
+                "tag": "td",
+                "text": "18-07-2011 To 23-07-2011"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2."
+              },
+              {
+                "tag": "td",
+                "text": "Workshop"
+              },
+              {
+                "tag": "td",
+                "text": "Bio-diesel"
+              },
+              {
+                "tag": "td",
+                "text": "Dr.D.Srinivas,Principal KHIT,Guntur"
+              },
+              {
+                "tag": "td",
+                "text": "28-10-2011 To 29-10-2011"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3."
+              },
+              {
+                "tag": "td",
+                "text": "Seminar"
+              },
+              {
+                "tag": "td",
+                "text": "MEMS"
+              },
+              {
+                "tag": "td",
+                "text": "Dr. Krishna Mohana Rao Professsor, Dept. of Mech, JNTUH."
+              },
+              {
+                "tag": "td",
+                "text": "21-11-2011"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "label": "Press",
+      "sourceIndex": 12,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/press/Mech_Press1.png",
+              "alt": "cse press",
+              "caption": "cse press"
+            },
+            {
+              "src": "/college_assets/departments/mech/press/Mech_Press2.png",
+              "alt": "cse press",
+              "caption": "cse press"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "placements",
+      "label": "Placements",
+      "sourceIndex": 13,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CONGRATULATIONS for MECHANICAL students for getting selected at MNC software companies From management, principal and staff",
+          "segments": [
+            {
+              "type": "text",
+              "text": " CONGRATULATIONS for MECHANICAL students for getting selected at MNC software companies From management, principal and staff "
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headerRowCount": 0,
+          "rows": [
+            [
+              {
+                "tag": "td",
+                "text": "",
+                "imgs": [
+                  {
+                    "src": "/college_assets/departments/mech/placements/15NE1A0309.JPG",
+                    "alt": ""
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "",
+                "imgs": [
+                  {
+                    "src": "/college_assets/departments/mech/placements/15NE1A0335.jpg",
+                    "alt": ""
+                  }
+                ]
+              },
+              {
+                "tag": "td",
+                "text": "",
+                "imgs": [
+                  {
+                    "src": "/college_assets/departments/mech/placements/16NE5A0304.JPG",
+                    "alt": ""
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "CYIENT"
+              },
+              {
+                "tag": "td",
+                "text": "CTS"
+              },
+              {
+                "tag": "td",
+                "text": "INFOSYS"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Placements for the ACADEMIC YEAR 2018-2019",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Name of Company"
+              },
+              {
+                "tag": "th",
+                "text": "Number of students selected"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "INFOSYS TECHNOLOGIES"
+              },
+              {
+                "tag": "td",
+                "text": "1"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "CYIENT"
+              },
+              {
+                "tag": "td",
+                "text": "1"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "CTS"
+              },
+              {
+                "tag": "td",
+                "text": "1"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "SURYA TECH PVT LTD"
+              },
+              {
+                "tag": "td",
+                "text": "18"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "VARUN MOTORS PVT LTD"
+              },
+              {
+                "tag": "td",
+                "text": "17"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "TEXMO"
+              },
+              {
+                "tag": "td",
+                "text": "15"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "7"
+              },
+              {
+                "tag": "td",
+                "text": "EOS GLOBLE"
+              },
+              {
+                "tag": "td",
+                "text": "5"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "8"
+              },
+              {
+                "tag": "td",
+                "text": "SUTHERLAND"
+              },
+              {
+                "tag": "td",
+                "text": "2"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "9"
+              },
+              {
+                "tag": "td",
+                "text": "ALLAINCE GROUP"
+              },
+              {
+                "tag": "td",
+                "text": "2"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "10"
+              },
+              {
+                "tag": "td",
+                "text": "MISHUBHA"
+              },
+              {
+                "tag": "td",
+                "text": "2"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": ""
+              },
+              {
+                "tag": "td",
+                "text": "Total"
+              },
+              {
+                "tag": "td",
+                "text": "64"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "sourceIndex": 14,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Guest lecture on Lost Foam Casting by K.Chiranjeevi"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0006.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0008.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0009.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0010.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0014.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0016.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0017.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0020.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/IMG-20191218-WA0026.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Guest lecture on thermal power plant maintenance and operations by Ch.chittaranjan das"
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/gallery/1.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/2.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Two Day workshop on \"Non Destructive Testing\""
+        },
+        {
+          "type": "imageGallery",
+          "items": [
+            {
+              "src": "/college_assets/departments/mech/gallery/3.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/4.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/5.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/6.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/7.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/8.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/9.jpg",
+              "alt": "mech dept ",
+              "caption": "mech dept "
+            },
+            {
+              "src": "/college_assets/departments/mech/gallery/10.jpg",
+              "alt": "mech dept",
+              "caption": "mech dept"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alumni-feedback",
+      "label": "Alumni Feedback",
+      "sourceIndex": 15,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Alumni Student Feedback"
+        },
+        {
+          "type": "quotes",
+          "items": [
+            {
+              "quote": "College infrastructure is excellent. Organization is providing sound knowledge.",
+              "author": "Sk.Mansoor"
+            },
+            {
+              "quote": "College is provided with experienced faculty members.Library is Excellent.",
+              "author": "P.Fazzal Mohamad Khan"
+            },
+            {
+              "quote": "College infrastructure is good. Campus placements are excellent.",
+              "author": "A. Ashok kumar"
+            },
+            {
+              "quote": "Sports facilities are good. Campus placements are excellent.",
+              "author": "M.Hari Srinivasarao"
+            },
+            {
+              "quote": "Sports facilities are good. Library is excellent.",
+              "author": "A.Srinivas"
+            },
+            {
+              "quote": "College infrastructure is good. Faculties are good & they are providing sound knowledge.",
+              "author": "M.Ramu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parent-feedback",
+      "label": "Parent Feedback",
+      "sourceIndex": 16,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "Parent Name"
+              },
+              {
+                "tag": "th",
+                "text": "Feedback"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "V.N.V.Prasad Father of V.L.V.S.Satyanarayana(15NE1A0377)"
+              },
+              {
+                "tag": "td",
+                "text": "Computing and Internet Facilities : Excellent, Transport Facilities : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "N.Durga Prasad Father of N.Manikumar(15NE1A0346)"
+              },
+              {
+                "tag": "td",
+                "text": "Mess/Canteen Facilities : Excellent, Sports, Extra Curricular Facilities : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "SK.Mahabuboob Subani Father of SK.Mahabuboob Basha(15NE1A0367)"
+              },
+              {
+                "tag": "td",
+                "text": "Discipline standards in the College : Excellent, Faculties helpfulness : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "V.Sambireddy Father of V.Srikanth reddy(14NE1A0356)"
+              },
+              {
+                "tag": "td",
+                "text": "Department Resources : Excellent, Discipline standards in the College : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "Sk.Akbar Basha Father of Sk.Mansoor Vali(14NE1A0346)"
+              },
+              {
+                "tag": "td",
+                "text": "Teaching imparted to your ward : Excellent, Mess/Canteen Facilities : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "Sk.Akbar Basha Father of Sk.Mansoor Vali(14NE1A0346)"
+              },
+              {
+                "tag": "td",
+                "text": "Teaching imparted to your ward : Excellent, Mess/Canteen Facilities : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "Ch.Srinivasa Reddy Father of Ch.Venu Gopal Reddy(13NE1A0320)"
+              },
+              {
+                "tag": "td",
+                "text": "Teaching imparted to your ward : Excellent, Mess/Canteen Facilities : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "G.HariBabu G.Venugopal (13NE1A0331)"
+              },
+              {
+                "tag": "td",
+                "text": "Computing and Internet Facilities: Excellent, Discipline standards in the College : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "Patan.Moulali Khan Father of Patan.Afzal Khan (13NE1A0366)"
+              },
+              {
+                "tag": "td",
+                "text": "Personality/Communications Skills Development Facilities : Excellent, Discipline standards in the College : Excellent"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "P.Gopi Krishna, Father of P.Pavan Teja (13NE1A0367)"
+              },
+              {
+                "tag": "td",
+                "text": "Faculties helpfulness : Excellent , Feedback on ward’s Progress : Excellent"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "best-practices",
+      "label": "Best Practices",
+      "sourceIndex": 17,
+      "sourceStatus": "official",
+      "blocks": [
+        {
+          "type": "table",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Accentuation is given on Research exercises and publication of papers by the students and the faculty"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "College formed various clubs like green club,painting club,sports &games committee,Literary club,yoga & meditation clubs etc. for all overall development of the students"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "College has been maintaining CC cameras to maintain proper discipline & attitude. Birth day wishes to students are published on notice board."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "Mobile phones and bikes are not allowed for students inside the college campus"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Academic Year: 2015-2016",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Inorder to cultivate patriotrism towards the country,our college plays National song Vandemataram in the morning ,and National anthem Janaganamana in the evening."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "College introduced Art of living classes to the students and the faculty to maintain peace,hormony and stress management and formed MOU with Art of living."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "The college has adopted measures to save electricity."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "The college provides paid leaves for faculty for thesis preparation."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "QUAD Bike: Most convenient on un even roads comparatively it less cost"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Multi Way Hack Saw Machine: At a time four pieces cut and reducing time"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Academic Year: 2014-2015",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Regular feedback is also collected from faculty, parents and alumni for the effective functioning of the institution"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Self – appraisals are also submitted by faculty to the management and appropriate action is initiated based on the reports"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Training in soft skills and aptitude is provided to students for making them placement fit."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "An academic review committee surveys all the academic exercises for further advancement of the college"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Segway Vehicle: In industry travel on place to another place"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Foot step Power Generation Project used in shopping malls"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Academic Year: 2013-2014",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Regular evaluation, monitoring and review of faculty performance are alone based on feedback system and pass percentage in subjects handled by them"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "The college has made a strong e-learning feasibility for the students of all branches through the digital library. Individual lectures by famous teachers from different IITs, NPTEL video addresses and learning materials given by JNTU –Kakinada through the e-learning activity called CoEeRD (Center of Excellence for e-Resource Development and Deployment) are kept accessible in the digital library. Students of all divisions can get access to this e-learning material through web"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Best teacher awards are instituted and given every year to encourage and motivate the faculty."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "A few innovative approaches, like role play, quiz, brain storming, real time demonstration, group discussions are made part of classrooms to make the complicated concepts easy."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Students innovative project Water Lifting with help of Cyclic Operation"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Power Generation by Wind Mill project"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Academic Year: 2012-2013",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "Motivational quotations are displayed in the classrooms, on the floors & the college ground"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "The college gives Best student awards based on their academic and extracurricular performance"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "3"
+              },
+              {
+                "tag": "td",
+                "text": "Every day new English words with their meanings are written on the board by students, to enrich the vocabulary of the students."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "4"
+              },
+              {
+                "tag": "td",
+                "text": "The college gives rewards for students with 100% attendance & marks."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "5"
+              },
+              {
+                "tag": "td",
+                "text": "Fabrication of Wind Energy Vehicle(Proto Type)"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "6"
+              },
+              {
+                "tag": "td",
+                "text": "Vapour Absorption Refrigeration with Aid of Solar Energy"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Academic Year: 2011-2012",
+          "headerRowCount": 1,
+          "rows": [
+            [
+              {
+                "tag": "th",
+                "text": "S.No"
+              },
+              {
+                "tag": "th",
+                "text": "Best Practice"
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "1"
+              },
+              {
+                "tag": "td",
+                "text": "TEC Talk show."
+              }
+            ],
+            [
+              {
+                "tag": "td",
+                "text": "2"
+              },
+              {
+                "tag": "td",
+                "text": "Deputing the faculty for participation in faculty development programmes (FDP)."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
