@@ -65,10 +65,12 @@ export default function HomePage() {
 
     let revealTimer;
     const triggerCampusReveal = () => {
-      // 350ms delay gives time for initial paint / brand loader fade before pulling back
+      // Wait slightly longer if initial splash screen is present so users see the close zoom-in first
+      const hasSplash = Boolean(document.querySelector('.tec-loading-screen'));
+      const delayMs = hasSplash ? 1100 : 420;
       revealTimer = setTimeout(() => {
         setCampusRevealed(true);
-      }, 350);
+      }, delayMs);
     };
 
     const img = heroImgRef.current;
@@ -117,26 +119,29 @@ export default function HomePage() {
         }}
         aria-label="Tirumala Engineering College Campus Panorama"
       >
-        {/* Single primary campus panorama image with balanced framing & clarity */}
-        <img
-          ref={heroImgRef}
-          src="/campus_panorama.png"
-          alt="Tirumala Engineering College Campus Panorama"
-          className="tec-hero-panorama-img"
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            objectPosition: '38% 30%',
-            display: 'block',
-            margin: 0,
-            padding: 0,
-            border: 'none',
-            zIndex: 1
-          }}
-        />
+        {/* Responsive campus photography: wide panorama on desktop, dedicated vertical/square campus framing on mobile */}
+        <picture style={{ display: 'contents' }}>
+          <source media="(max-width: 768px)" srcSet="/campus_mobile_hero.jpg" />
+          <img
+            ref={heroImgRef}
+            src="/campus_panorama.png"
+            alt="Tirumala Engineering College Campus Panorama"
+            className="tec-hero-panorama-img"
+            style={{
+              position: 'absolute',
+              inset: 0,
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              objectPosition: '38% 30%',
+              display: 'block',
+              margin: 0,
+              padding: 0,
+              border: 'none',
+              zIndex: 1
+            }}
+          />
+        </picture>
 
         {/* Directional gradient overlay ensuring readability while keeping the building & sunlight sunny and clear */}
         <div 
@@ -1234,7 +1239,7 @@ export default function HomePage() {
             overflow: clip !important;
           }
 
-          /* Full-background campus panorama on mobile: starts zoomed into main white building and smoothly zooms out */
+          /* Full-background campus photo on mobile: starts zoomed close into the main building and smoothly zooms out */
           .tec-hero-panorama-img {
             position: absolute !important;
             inset: 0 !important;
@@ -1242,14 +1247,14 @@ export default function HomePage() {
             height: 100% !important;
             max-height: none !important;
             object-fit: cover !important;
-            object-position: 42% 36% !important;
+            object-position: 46% 48% !important;
             display: block !important;
             z-index: 1 !important;
-            filter: contrast(1.06) saturate(1.06) brightness(1.02) !important;
-            transform-origin: 42% 38% !important;
-            transform: scale(1.68) translate3d(0, 0, 0) !important;
+            filter: contrast(1.04) saturate(1.04) brightness(1.01) !important;
+            transform-origin: 42% 48% !important;
+            transform: scale(2.15) translate3d(0, 0, 0) !important;
             will-change: transform;
-            transition: transform 2s cubic-bezier(0.22, 1, 0.36, 1) !important;
+            transition: transform 2.6s cubic-bezier(0.16, 1, 0.3, 1) !important;
             -webkit-mask-image: none !important;
             mask-image: none !important;
           }
@@ -1265,9 +1270,9 @@ export default function HomePage() {
             z-index: 2 !important;
             pointer-events: none !important;
             background: linear-gradient(180deg, 
-              rgba(4, 20, 44, 0.52) 0%, 
-              rgba(4, 20, 44, 0.32) 45%, 
-              rgba(4, 20, 44, 0.64) 100%) !important;
+              rgba(4, 20, 44, 0.42) 0%, 
+              rgba(4, 20, 44, 0.46) 46%, 
+              rgba(4, 20, 44, 0.62) 100%) !important;
           }
 
           /* Mobile Accreditation Display: sleek, compact institutional recognition strip */
